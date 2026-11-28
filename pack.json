@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-11-28 09:50",
+ "packVersion": "2026-11-28 21:10",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
@@ -631,9 +631,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/531e19ea03f1-aiguardian-1.0.0.jar",
-   "sha1": "531e19ea03f1b968a20f9077fa22de463f8beb3f",
-   "size": 38643371
+   "url": "mods/592d388f5d6f-aiguardian-1.0.0.jar",
+   "sha1": "592d388f5d6f8a07796562e30b70410747a4eda7",
+   "size": 38700716
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
