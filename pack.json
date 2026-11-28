@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-11-28 21:10",
+ "packVersion": "2026-11-28 21:33",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
@@ -16,8 +16,8 @@
  "news": [
   {
    "date": "29 novembre 2026",
-   "title": "Portes tenues, hordes plus petites",
-   "text": "Mod fait maison. Un zombie collé à une porte fermée ne frappe plus les gens derrière : il frappe la porte. Les PNJ n'ouvrent plus une porte quand des monstres attendent de l'autre côté, et l'IA n'ouvre plus une porte qu'on force, même pour un des siens. Grosses portes blindées : 30 minutes à main nue ou pour les zombies, quel que soit leur nombre ; 10 minutes au plus avec un outil, 8 à la hache en fer. Les hordes de The Hordes sont plus petites (10 par vague, 40 en même temps au plus) et ne contiennent plus que des zombies : plus de zoglins ni de piglins."
+   "title": "L'IA apprend de ses journées",
+   "text": "Mod fait maison. Chaque matin, l'IA relit la journée qui vient de passer : morts, blessés, ordres ratés, portes forcées, ce qui a marché. Elle en tire au plus trois leçons, chacune prouvée par un fait réel de la journée, et les relit à chaque décision. Une leçon qu'elle ne confirme plus pendant trois jours s'oublie. Le bilan apparaît dans le journal de la colonie."
   },
   {
    "date": "28 novembre 2026",
@@ -43,6 +43,11 @@
    "date": "24 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Skinlayers3d. Retirés : Forgematica, Immersive weathering, Jei. Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "29 novembre 2026",
+   "title": "Portes tenues, hordes plus petites",
+   "text": "Mod fait maison. Un zombie collé à une porte fermée ne frappe plus les gens derrière : il frappe la porte. Les PNJ n'ouvrent plus une porte quand des monstres attendent de l'autre côté, et l'IA n'ouvre plus une porte qu'on force, même pour un des siens. Grosses portes blindées : 30 minutes à main nue ou pour les zombies, quel que soit leur nombre ; 10 minutes au plus avec un outil, 8 à la hache en fer. Les hordes de The Hordes sont plus petites (10 par vague, 40 en même temps au plus) et ne contiennent plus que des zombies : plus de zoglins ni de piglins."
   },
   {
    "date": "29 novembre 2026",
