@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-11-28 21:33",
+ "packVersion": "2026-11-30 15:15",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
@@ -18,6 +18,11 @@
    "date": "29 novembre 2026",
    "title": "L'IA apprend de ses journées",
    "text": "Mod fait maison. Chaque matin, l'IA relit la journée qui vient de passer : morts, blessés, ordres ratés, portes forcées, ce qui a marché. Elle en tire au plus trois leçons, chacune prouvée par un fait réel de la journée, et les relit à chaque décision. Une leçon qu'elle ne confirme plus pendant trois jours s'oublie. Le bilan apparaît dans le journal de la colonie."
+  },
+  {
+   "date": "30 novembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison)."
   },
   {
    "date": "28 novembre 2026",
@@ -38,11 +43,6 @@
    "date": "25 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
-  },
-  {
-   "date": "24 novembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Ajoutés : Skinlayers3d. Retirés : Forgematica, Immersive weathering, Jei. Mis à jour : AI Guardian (mod fait maison)."
   },
   {
    "date": "29 novembre 2026",
@@ -636,9 +636,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/592d388f5d6f-aiguardian-1.0.0.jar",
-   "sha1": "592d388f5d6f8a07796562e30b70410747a4eda7",
-   "size": 38700716
+   "url": "mods/f1af4e29ec95-aiguardian-1.0.0.jar",
+   "sha1": "f1af4e29ec9570d6d4ade37be3937d854b6bf7cd",
+   "size": 38700807
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
