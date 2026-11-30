@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-11-30 15:15",
+ "packVersion": "2026-11-30 17:28",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
@@ -607,6 +607,15 @@
  },
  "maps": [
   {
+   "name": "Mosslorn",
+   "credit": "Milkshake___ (minecraftmaps.com)",
+   "source": "https://www.minecraftmaps.com/51271-mosslorn",
+   "url": "https://github.com/Shiiroww/apocalypse-pack/releases/download/mosslorn-v4.0/Mosslorn-launcher.zip",
+   "sha1": "14ef043c36d9b97ae6a0530248999e20ab252a5c",
+   "size": 553530112,
+   "folder": "Mosslorn"
+  },
+  {
    "name": "Maahkay Revamped",
    "credit": "qouilian (Planet Minecraft)",
    "source": "https://www.planetminecraft.com/project/maahkay-vacation-island---crafting-dead-wip-zombie-outbreak-island/",
@@ -618,8 +627,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/662a293ce77f.zip",
-  "sha1": "662a293ce77f4fb8fe15c8c21afc42fb4a6143be"
+  "url": "overrides/849345f6b181.zip",
+  "sha1": "849345f6b18183e0de8f91ca6c40ed50a82d2eed"
  },
  "files": [
   {
@@ -636,9 +645,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/f1af4e29ec95-aiguardian-1.0.0.jar",
-   "sha1": "f1af4e29ec9570d6d4ade37be3937d854b6bf7cd",
-   "size": 38700807
+   "url": "mods/7565f69d4107-aiguardian-1.0.0.jar",
+   "sha1": "7565f69d4107f8a40132115be0991ebb6d07f5c5",
+   "size": 38158818
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
