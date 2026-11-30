@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-11-30 18:05",
+ "packVersion": "2026-11-30 21:41",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
@@ -16,8 +16,8 @@
  "news": [
   {
    "date": "30 novembre 2026",
-   "title": "Un vrai sac de départ",
-   "text": "Mod fait maison. Chaque nouveau personnage part avec 4 biscuits de riz, 2 bouteilles d'eau purifiée et une conserve, de quoi tenir environ deux jours. L'ancien soldat reçoit un Glock 17 chargé et un chargeur de rechange. Le chasseur reçoit un fusil Kar98 chargé et 12 balles."
+   "title": "Après une mort, on arrive par la ville",
+   "text": "Mod fait maison. La première arrivée reste celle de Mosslorn, dans le labo. Après une mort, le nouveau personnage entre dans la ville par une rue au hasard : toujours au sol, jamais sur un toit ni dans l'eau, loin des monstres, des bases et de l'endroit où l'ancien est tombé. Les PNJ morts, eux, ne reviennent jamais."
   },
   {
    "date": "30 novembre 2026",
@@ -43,6 +43,11 @@
    "date": "25 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "30 novembre 2026",
+   "title": "Un vrai sac de départ",
+   "text": "Mod fait maison. Chaque nouveau personnage part avec 4 biscuits de riz, 2 bouteilles d'eau purifiée et une conserve, de quoi tenir environ deux jours. L'ancien soldat reçoit un Glock 17 chargé et un chargeur de rechange. Le chasseur reçoit un fusil Kar98 chargé et 12 balles."
   },
   {
    "date": "29 novembre 2026",
@@ -650,9 +655,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/e4a19bd42056-aiguardian-1.0.0.jar",
-   "sha1": "e4a19bd42056a0aac8d740bfc452708f80a18c33",
-   "size": 38159563
+   "url": "mods/60bc51eb6993-aiguardian-1.0.0.jar",
+   "sha1": "60bc51eb69931a7561dd42fbb990b11806dfed1c",
+   "size": 38163160
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
