@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-11-30 21:41",
+ "packVersion": "2026-11-30 21:51",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
@@ -16,8 +16,8 @@
  "news": [
   {
    "date": "30 novembre 2026",
-   "title": "Après une mort, on arrive par la ville",
-   "text": "Mod fait maison. La première arrivée reste celle de Mosslorn, dans le labo. Après une mort, le nouveau personnage entre dans la ville par une rue au hasard : toujours au sol, jamais sur un toit ni dans l'eau, loin des monstres, des bases et de l'endroit où l'ancien est tombé. Les PNJ morts, eux, ne reviennent jamais."
+   "title": "Mosslorn : le sud est en quarantaine",
+   "text": "Mod fait maison. Seule la moitié nord de Mosslorn se joue désormais : la pyramide, les quais, la cathédrale et les bunkers. Le canal fait la frontière, et personne ne passe au sud, à pied, en bateau ou en véhicule."
   },
   {
    "date": "30 novembre 2026",
@@ -43,6 +43,11 @@
    "date": "25 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "30 novembre 2026",
+   "title": "Après une mort, on arrive par la ville",
+   "text": "Mod fait maison. La première arrivée reste celle de Mosslorn, dans le labo. Après une mort, le nouveau personnage entre dans la ville par une rue au hasard : toujours au sol, jamais sur un toit ni dans l'eau, loin des monstres, des bases et de l'endroit où l'ancien est tombé. Les PNJ morts, eux, ne reviennent jamais."
   },
   {
    "date": "30 novembre 2026",
@@ -655,9 +660,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/60bc51eb6993-aiguardian-1.0.0.jar",
-   "sha1": "60bc51eb69931a7561dd42fbb990b11806dfed1c",
-   "size": 38163160
+   "url": "mods/1bcadd0dee90-aiguardian-1.0.0.jar",
+   "sha1": "1bcadd0dee905704e9ee67dfa6c13aa79fd376ce",
+   "size": 38165574
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
