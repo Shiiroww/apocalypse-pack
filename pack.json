@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-11-30 17:28",
+ "packVersion": "2026-11-30 18:05",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
@@ -15,9 +15,9 @@
  },
  "news": [
   {
-   "date": "29 novembre 2026",
-   "title": "L'IA apprend de ses journées",
-   "text": "Mod fait maison. Chaque matin, l'IA relit la journée qui vient de passer : morts, blessés, ordres ratés, portes forcées, ce qui a marché. Elle en tire au plus trois leçons, chacune prouvée par un fait réel de la journée, et les relit à chaque décision. Une leçon qu'elle ne confirme plus pendant trois jours s'oublie. Le bilan apparaît dans le journal de la colonie."
+   "date": "30 novembre 2026",
+   "title": "Un vrai sac de départ",
+   "text": "Mod fait maison. Chaque nouveau personnage part avec 4 biscuits de riz, 2 bouteilles d'eau purifiée et une conserve, de quoi tenir environ deux jours. L'ancien soldat reçoit un Glock 17 chargé et un chargeur de rechange. Le chasseur reçoit un fusil Kar98 chargé et 12 balles."
   },
   {
    "date": "30 novembre 2026",
@@ -43,6 +43,11 @@
    "date": "25 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "29 novembre 2026",
+   "title": "L'IA apprend de ses journées",
+   "text": "Mod fait maison. Chaque matin, l'IA relit la journée qui vient de passer : morts, blessés, ordres ratés, portes forcées, ce qui a marché. Elle en tire au plus trois leçons, chacune prouvée par un fait réel de la journée, et les relit à chaque décision. Une leçon qu'elle ne confirme plus pendant trois jours s'oublie. Le bilan apparaît dans le journal de la colonie."
   },
   {
    "date": "29 novembre 2026",
@@ -645,9 +650,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/7565f69d4107-aiguardian-1.0.0.jar",
-   "sha1": "7565f69d4107f8a40132115be0991ebb6d07f5c5",
-   "size": 38158818
+   "url": "mods/e4a19bd42056-aiguardian-1.0.0.jar",
+   "sha1": "e4a19bd42056a0aac8d740bfc452708f80a18c33",
+   "size": 38159563
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
