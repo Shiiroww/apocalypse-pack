@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-01 01:42",
+ "packVersion": "2026-12-01 01:43",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
@@ -1264,6 +1264,6 @@
    "size": 1243081
   }
  ],
- "launcherSha1": "844d46d7ac2142de26640af550683d1876d34ec9",
+ "launcherSha1": "e6e1f97a7e165bf21de66b8601c891a5ed9a7cd3",
  "launcherSize": 5775360
 }
