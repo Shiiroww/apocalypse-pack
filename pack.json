@@ -1,8 +1,8 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-01 01:24",
- "launcherVersion": 13,
+ "packVersion": "2026-12-01 01:31",
+ "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
  "forge": "47.4.28",
@@ -17,7 +17,7 @@
   {
    "date": "1er décembre 2026",
    "title": "Le launcher se met à jour tout seul",
-   "text": "Jusqu'ici, un launcher déjà installé gardait son ancienne version : nouveau bouton Jouer, intro et plein écran ne venaient pas. Il faut retélécharger Apocalypse.exe une dernière fois. Ensuite, il compare sa version à celle en ligne à chaque ouverture et se remplace tout seul, sans rien demander."
+   "text": "Jusqu'ici, un launcher déjà installé gardait son ancienne version : nouveau bouton Jouer, intro et plein écran ne venaient pas. Rien à retélécharger : la prochaine partie lancée met le launcher à jour en arrière-plan, et il s'ouvre dans sa nouvelle version la fois suivante. Ensuite, un bouton « Mettre à jour » apparaît en haut quand une nouvelle version sort : le launcher se ferme, se remplace et se rouvre tout seul."
   },
   {
    "date": "1 décembre 2026",
@@ -665,9 +665,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/33835686e4f9-aiguardian-1.0.0.jar",
-   "sha1": "33835686e4f92633b87b73067475c8c8745db583",
-   "size": 38560914
+   "url": "mods/66937fbc004a-aiguardian-1.0.0.jar",
+   "sha1": "66937fbc004a06d743fcbee6e50f474aef60abef",
+   "size": 38565079
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -1264,6 +1264,6 @@
    "size": 1243081
   }
  ],
- "launcherSha1": "ecb54daf0b1574c306fd4f1f48d02619d24a50fa",
- "launcherSize": 5773824
+ "launcherSha1": "b82c7705a36ab0d5aa20b5894c2fd584ca3fab11",
+ "launcherSize": 5776384
 }
