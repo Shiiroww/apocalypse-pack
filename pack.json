@@ -1,10 +1,10 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-01 02:55",
+ "packVersion": "2026-12-01 03:44",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
- "launcherNotes": "Nouveau : la qualité graphique en un clic, et tous les boutons en verre comme Jouer.",
+ "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
  "minecraft": "1.20.1",
  "forge": "47.4.28",
  "forgeInstaller": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "1er décembre 2026",
-   "title": "Du vent sur l'écran titre",
-   "text": "Mod fait maison. Un vent froid souffle maintenant sur l'écran titre et dans les menus, avec ses rafales et le hurlement des fenêtres cassées. Il se tait dès qu'un monde se charge. Son volume suit le réglage Ambiance des options du jeu."
+   "title": "Les menus du jeu prennent le style de l'écran titre",
+   "text": "Mod fait maison. Le menu pause, le chargement du monde et l'écran de mort prennent le style de l'écran titre. Pendant le chargement, une vue de Mosslorn de nuit et une phrase sur la survie remplacent la terre de Minecraft. À la mort, l'écran le dit clairement : ce personnage est perdu, le suivant arrivera par la ville. Solo, Multijoueur et Options gardent leurs boutons, mais sur la nuit de Mosslorn."
   },
   {
    "date": "1 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "26 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "1er décembre 2026",
+   "title": "Du vent sur l'écran titre",
+   "text": "Mod fait maison. Un vent froid souffle maintenant sur l'écran titre et dans les menus, avec ses rafales et le hurlement des fenêtres cassées. Il se tait dès qu'un monde se charge. Son volume suit le réglage Ambiance des options du jeu."
   },
   {
    "date": "1er décembre 2026",
@@ -671,9 +676,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/91144d75d590-aiguardian-1.0.0.jar",
-   "sha1": "91144d75d590c034e98b35c0de4cd6bb30c23c39",
-   "size": 38937946
+   "url": "mods/6fbe015d9fc9-aiguardian-1.0.0.jar",
+   "sha1": "6fbe015d9fc93240bd37161c2940f0845d1f4d87",
+   "size": 38954687
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -1270,6 +1275,6 @@
    "size": 1243081
   }
  ],
- "launcherSha1": "1e34058321a9efda3975c6781b1fb46647e3604d",
- "launcherSize": 5782016
+ "launcherSha1": "be497d8b16edd7571146e8bef3b2fad7e8b8af2f",
+ "launcherSize": 5786624
 }
