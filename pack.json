@@ -1,10 +1,10 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-01 02:54",
+ "packVersion": "2026-12-01 02:55",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
- "launcherNotes": "Nouveau : la qualité graphique en un clic, dans Réglages.",
+ "launcherNotes": "Nouveau : la qualité graphique en un clic, et tous les boutons en verre comme Jouer.",
  "minecraft": "1.20.1",
  "forge": "47.4.28",
  "forgeInstaller": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
