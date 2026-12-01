@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-01 02:50",
+ "packVersion": "2026-12-01 02:54",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : la qualité graphique en un clic, dans Réglages.",
@@ -1270,6 +1270,6 @@
    "size": 1243081
   }
  ],
- "launcherSha1": "d97d7cc0b38fce63c3110071730070fd6e271352",
- "launcherSize": 5778944
+ "launcherSha1": "1e34058321a9efda3975c6781b1fb46647e3604d",
+ "launcherSize": 5782016
 }
