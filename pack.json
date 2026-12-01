@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-01 01:43",
+ "packVersion": "2026-12-01 02:40",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
@@ -16,8 +16,8 @@
  "news": [
   {
    "date": "1er décembre 2026",
-   "title": "Le launcher se met à jour tout seul",
-   "text": "Jusqu'ici, un launcher déjà installé gardait son ancienne version : nouveau bouton Jouer, intro et plein écran ne venaient pas. Rien à retélécharger : la prochaine partie lancée met le launcher à jour en arrière-plan, et il s'ouvre dans sa nouvelle version la fois suivante. Ensuite, un bouton « Mettre à jour » apparaît en haut quand une nouvelle version sort : le launcher se ferme, se remplace et se rouvre tout seul."
+   "title": "Du vent sur l'écran titre",
+   "text": "Mod fait maison. Un vent froid souffle maintenant sur l'écran titre et dans les menus, avec ses rafales et le hurlement des fenêtres cassées. Il se tait dès qu'un monde se charge. Son volume suit le réglage Ambiance des options du jeu."
   },
   {
    "date": "1 décembre 2026",
@@ -43,6 +43,11 @@
    "date": "26 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "1er décembre 2026",
+   "title": "Le launcher se met à jour tout seul",
+   "text": "Jusqu'ici, un launcher déjà installé gardait son ancienne version : nouveau bouton Jouer, intro et plein écran ne venaient pas. Rien à retélécharger : la prochaine partie lancée met le launcher à jour en arrière-plan, et il s'ouvre dans sa nouvelle version la fois suivante. Ensuite, un bouton « Mettre à jour » apparaît en haut quand une nouvelle version sort : le launcher se ferme, se remplace et se rouvre tout seul."
   },
   {
    "date": "30 novembre 2026",
@@ -665,9 +670,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/66937fbc004a-aiguardian-1.0.0.jar",
-   "sha1": "66937fbc004a06d743fcbee6e50f474aef60abef",
-   "size": 38565079
+   "url": "mods/2fce46877cbc-aiguardian-1.0.0.jar",
+   "sha1": "2fce46877cbc242704d9fc349db1b5cb1430933f",
+   "size": 38937947
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
