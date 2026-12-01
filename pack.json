@@ -1,8 +1,8 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-01 00:14",
- "launcherVersion": 12,
+ "packVersion": "2026-12-01 01:24",
+ "launcherVersion": 13,
  "launcherUrl": "Apocalypse.exe",
  "minecraft": "1.20.1",
  "forge": "47.4.28",
@@ -15,9 +15,9 @@
  },
  "news": [
   {
-   "date": "30 novembre 2026",
-   "title": "Mosslorn : le sud est en quarantaine",
-   "text": "Mod fait maison. Seule la moitié nord de Mosslorn se joue désormais : la pyramide, les quais, la cathédrale et les bunkers. Le canal fait la frontière : en surface, personne ne passe au sud, à pied, en bateau ou en véhicule. Sous terre, tout reste ouvert. Tunnels, bunkers et métro mènent où ils veulent, mais impossible de remonter à la surface de l'autre côté."
+   "date": "1er décembre 2026",
+   "title": "Le launcher se met à jour tout seul",
+   "text": "Jusqu'ici, un launcher déjà installé gardait son ancienne version : nouveau bouton Jouer, intro et plein écran ne venaient pas. Il faut retélécharger Apocalypse.exe une dernière fois. Ensuite, il compare sa version à celle en ligne à chaque ouverture et se remplace tout seul, sans rien demander."
   },
   {
    "date": "1 décembre 2026",
@@ -43,6 +43,11 @@
    "date": "26 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "30 novembre 2026",
+   "title": "Mosslorn : le sud est en quarantaine",
+   "text": "Mod fait maison. Seule la moitié nord de Mosslorn se joue désormais : la pyramide, les quais, la cathédrale et les bunkers. Le canal fait la frontière : en surface, personne ne passe au sud, à pied, en bateau ou en véhicule. Sous terre, tout reste ouvert. Tunnels, bunkers et métro mènent où ils veulent, mais impossible de remonter à la surface de l'autre côté."
   },
   {
    "date": "30 novembre 2026",
@@ -1258,5 +1263,7 @@
    "sha1": "7130b2ef691aa90f117231ba9ab01e7f6fca6fab",
    "size": 1243081
   }
- ]
+ ],
+ "launcherSha1": "ecb54daf0b1574c306fd4f1f48d02619d24a50fa",
+ "launcherSize": 5773824
 }
