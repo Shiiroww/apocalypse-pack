@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-01 03:44",
+ "packVersion": "2026-12-02 02:16",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -21,6 +21,11 @@
    "text": "Mod fait maison. Le menu pause, le chargement du monde et l'écran de mort prennent le style de l'écran titre. Pendant le chargement, une vue de Mosslorn de nuit et une phrase sur la survie remplacent la terre de Minecraft. À la mort, l'écran le dit clairement : ce personnage est perdu, le suivant arrivera par la ville. Solo, Multijoueur et Options gardent leurs boutons, mais sur la nuit de Mosslorn."
   },
   {
+   "date": "2 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
    "date": "1 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
@@ -37,11 +42,6 @@
   },
   {
    "date": "27 novembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison)."
-  },
-  {
-   "date": "26 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
   },
@@ -676,9 +676,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/6fbe015d9fc9-aiguardian-1.0.0.jar",
-   "sha1": "6fbe015d9fc93240bd37161c2940f0845d1f4d87",
-   "size": 38954687
+   "url": "mods/805e24e39dfd-aiguardian-1.0.0.jar",
+   "sha1": "805e24e39dfd47debaba2c3801797f7f50da7ba5",
+   "size": 38956532
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
