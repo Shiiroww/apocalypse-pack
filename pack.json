@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-03 05:06",
+ "packVersion": "2026-12-03 05:16",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -18,7 +18,7 @@
   {
    "date": "3 décembre 2026",
    "title": "La base survit mieux à un siège",
-   "text": "Mod fait maison. Un habitant mordu n'est plus abattu dans la seconde : il garde une minute et demie pour être soigné, une pomme d'or suffit, et seuls les gardes armés s'en chargent. Les gardes ne vont plus se coucher pendant un siège, ne restent plus coincés à leur poste et n'ouvrent plus la même porte en boucle. Batterie vide, les portes à pavé restent fermées : le code, la carte et les habitants passent encore. Le zombie d'un mort s'appelle désormais « le zombie de » suivi de son nom."
+   "text": "Mod fait maison. Un habitant mordu n'est plus abattu dans la seconde : il garde une minute et demie pour être soigné, une pomme d'or suffit, et seuls les gardes armés s'en chargent. Les gardes ne vont plus se coucher pendant un siège, ne restent plus coincés à leur poste et n'ouvrent plus la même porte en boucle. Batterie vide, les portes à pavé restent fermées : le code, la carte et les habitants passent encore. Le zombie d'un mort s'appelle désormais « le zombie de » suivi de son nom. La batterie de l'IA tient plus longtemps : un habitant qui vit sa journée ou se défend seul ne la vide plus, seuls les ordres de l'IA comptent."
   },
   {
    "date": "3 décembre 2026",
@@ -681,9 +681,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/bffab92aeec4-aiguardian-1.0.0.jar",
-   "sha1": "bffab92aeec40ec14219fea65c0de928e4448d7a",
-   "size": 38984479
+   "url": "mods/06b32e60f55b-aiguardian-1.0.0.jar",
+   "sha1": "06b32e60f55be0c1a0965eae7e45b71a78b52e0a",
+   "size": 38984573
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
