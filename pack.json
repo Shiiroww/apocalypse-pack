@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-03 05:16",
+ "packVersion": "2026-12-03 05:24",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -44,6 +44,11 @@
    "date": "28 novembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "3 décembre 2026",
+   "title": "Un seul chef à la fois pour chaque habitant",
+   "text": "Mod fait maison. Les ordres ne se marchent plus dessus. Un habitant qui exécute l'ordre d'un joueur le garde 90 secondes, celui de l'IA 45 secondes : pendant ce temps, un réflexe de la base ou sa propre routine attendent leur tour. Un garde envoyé intercepter un intrus ne part plus prendre une tourelle trois secondes plus tard. Se replier pour se soigner, manger quand le corps n'en peut plus et relever un blessé passent toujours."
   },
   {
    "date": "1er décembre 2026",
@@ -681,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/06b32e60f55b-aiguardian-1.0.0.jar",
-   "sha1": "06b32e60f55be0c1a0965eae7e45b71a78b52e0a",
-   "size": 38984573
+   "url": "mods/a1912fc77470-aiguardian-1.0.0.jar",
+   "sha1": "a1912fc774700257ae27eae3b518ac08e9e2333b",
+   "size": 38988817
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
