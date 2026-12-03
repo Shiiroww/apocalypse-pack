@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-03 05:36",
+ "packVersion": "2026-12-03 05:46",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -48,7 +48,7 @@
   {
    "date": "3 décembre 2026",
    "title": "Un seul chef à la fois pour chaque habitant",
-   "text": "Mod fait maison. Les ordres ne se marchent plus dessus. Un habitant qui exécute l'ordre d'un joueur le garde 90 secondes, celui de l'IA 45 secondes : pendant ce temps, un réflexe de la base ou sa propre routine attendent leur tour. Un garde envoyé intercepter un intrus ne part plus prendre une tourelle trois secondes plus tard. Se replier pour se soigner, manger quand le corps n'en peut plus et relever un blessé passent toujours. L'ordre de se regrouper n'est plus redit à chaque mort ou arrivée, et les caméras ne s'éteignent et ne se rallument plus sans arrêt quand la batterie hésite. Un habitant envoyé quelque part y reste le temps de l'ordre au lieu de repartir dès qu'il arrive."
+   "text": "Mod fait maison. Les ordres ne se marchent plus dessus. Un habitant qui exécute l'ordre d'un joueur le garde 90 secondes, celui de l'IA 45 secondes : pendant ce temps, un réflexe de la base ou sa propre routine attendent leur tour. Un garde envoyé intercepter un intrus ne part plus prendre une tourelle trois secondes plus tard. Se replier pour se soigner, manger quand le corps n'en peut plus et relever un blessé passent toujours. L'ordre de se regrouper n'est plus redit à chaque mort ou arrivée, et les caméras ne s'éteignent et ne se rallument plus sans arrêt quand la batterie hésite. Un habitant envoyé quelque part y reste le temps de l'ordre au lieu de repartir dès qu'il arrive. L'IA connaît enfin les étages : une pièce en haut d'un escalier ou d'une échelle est sur son plan (« l'atelier à l'étage ») et un habitant là-haut n'est plus dit dans la pièce du dessous."
   },
   {
    "date": "1er décembre 2026",
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/083a96c541fb-aiguardian-1.0.0.jar",
-   "sha1": "083a96c541fb84fe0dbb2774aa180784318cb8c0",
-   "size": 38989159
+   "url": "mods/48d459225ee9-aiguardian-1.0.0.jar",
+   "sha1": "48d459225ee950ff5ae522e122bb04254bb9bb15",
+   "size": 38992227
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
