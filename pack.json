@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-03 05:24",
+ "packVersion": "2026-12-03 05:28",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -48,7 +48,7 @@
   {
    "date": "3 décembre 2026",
    "title": "Un seul chef à la fois pour chaque habitant",
-   "text": "Mod fait maison. Les ordres ne se marchent plus dessus. Un habitant qui exécute l'ordre d'un joueur le garde 90 secondes, celui de l'IA 45 secondes : pendant ce temps, un réflexe de la base ou sa propre routine attendent leur tour. Un garde envoyé intercepter un intrus ne part plus prendre une tourelle trois secondes plus tard. Se replier pour se soigner, manger quand le corps n'en peut plus et relever un blessé passent toujours."
+   "text": "Mod fait maison. Les ordres ne se marchent plus dessus. Un habitant qui exécute l'ordre d'un joueur le garde 90 secondes, celui de l'IA 45 secondes : pendant ce temps, un réflexe de la base ou sa propre routine attendent leur tour. Un garde envoyé intercepter un intrus ne part plus prendre une tourelle trois secondes plus tard. Se replier pour se soigner, manger quand le corps n'en peut plus et relever un blessé passent toujours. L'ordre de se regrouper n'est plus redit à chaque mort ou arrivée, et les caméras ne s'éteignent et ne se rallument plus sans arrêt quand la batterie hésite."
   },
   {
    "date": "1er décembre 2026",
