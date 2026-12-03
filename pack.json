@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-02 15:36",
+ "packVersion": "2026-12-03 05:06",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -16,9 +16,14 @@
  },
  "news": [
   {
-   "date": "1er décembre 2026",
-   "title": "Les menus du jeu prennent le style de l'écran titre",
-   "text": "Mod fait maison. Le menu pause, le chargement du monde et l'écran de mort prennent le style de l'écran titre. Pendant le chargement, une vue de Mosslorn de nuit et une phrase sur la survie remplacent la terre de Minecraft. À la mort, l'écran le dit clairement : ce personnage est perdu, le suivant arrivera par la ville. Solo, Multijoueur et Options gardent leurs boutons, mais sur la nuit de Mosslorn."
+   "date": "3 décembre 2026",
+   "title": "La base survit mieux à un siège",
+   "text": "Mod fait maison. Un habitant mordu n'est plus abattu dans la seconde : il garde une minute et demie pour être soigné, une pomme d'or suffit, et seuls les gardes armés s'en chargent. Les gardes ne vont plus se coucher pendant un siège, ne restent plus coincés à leur poste et n'ouvrent plus la même porte en boucle. Batterie vide, les portes à pavé restent fermées : le code, la carte et les habitants passent encore. Le zombie d'un mort s'appelle désormais « le zombie de » suivi de son nom."
+  },
+  {
+   "date": "3 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison)."
   },
   {
    "date": "2 décembre 2026",
@@ -41,9 +46,9 @@
    "text": "Mis à jour : AI Guardian (mod fait maison)."
   },
   {
-   "date": "27 novembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison)."
+   "date": "1er décembre 2026",
+   "title": "Les menus du jeu prennent le style de l'écran titre",
+   "text": "Mod fait maison. Le menu pause, le chargement du monde et l'écran de mort prennent le style de l'écran titre. Pendant le chargement, une vue de Mosslorn de nuit et une phrase sur la survie remplacent la terre de Minecraft. À la mort, l'écran le dit clairement : ce personnage est perdu, le suivant arrivera par la ville. Solo, Multijoueur et Options gardent leurs boutons, mais sur la nuit de Mosslorn."
   },
   {
    "date": "1er décembre 2026",
@@ -676,9 +681,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/1a838b2fa2b0-aiguardian-1.0.0.jar",
-   "sha1": "1a838b2fa2b076f9838fd1f2df4de454f871f24a",
-   "size": 38978213
+   "url": "mods/bffab92aeec4-aiguardian-1.0.0.jar",
+   "sha1": "bffab92aeec40ec14219fea65c0de928e4448d7a",
+   "size": 38984479
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
