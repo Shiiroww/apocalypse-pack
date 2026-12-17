@@ -1,10 +1,10 @@
 {
  "format": 1,
- "name": "Apocalypse",
- "packVersion": "2026-12-17 20:18",
+ "name": "Last Night",
+ "packVersion": "2026-12-17 22:58",
  "launcherVersion": 12,
- "launcherUrl": "Apocalypse.exe",
- "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
+ "launcherUrl": "LastNight.exe",
+ "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
  "minecraft": "1.20.1",
  "forge": "47.4.28",
  "forgeInstaller": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/493826eba111-aiguardian-1.0.0.jar",
-   "sha1": "493826eba1116208f9ceb1ad963040f5e76221e7",
-   "size": 39363253
+   "url": "mods/a6c8b3b34377-aiguardian-1.0.0.jar",
+   "sha1": "a6c8b3b34377e47de24ee8dcc093040d2c42d2cd",
+   "size": 39365295
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -980,8 +980,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/575a49954825-infectes-1.0.0.jar",
-   "sha1": "575a49954825276ce0eea54c66f6f267aa4eab18",
+   "url": "mods/9fd405e58c66-infectes-1.0.0.jar",
+   "sha1": "9fd405e58c66b2820dcc79470193331ad37511b7",
    "size": 333475
   },
   {
@@ -1315,6 +1315,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "e073b4c03ac7307739080c86498437f58561bbd3",
- "launcherSize": 5967872
+ "launcherSha1": "c1b4adea1b9859162564808d89e6332cac9230cc",
+ "launcherSize": 5983744
 }
