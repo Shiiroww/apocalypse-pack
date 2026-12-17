@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-17 14:09",
+ "packVersion": "2026-12-17 14:58",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -668,8 +668,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/849345f6b181.zip",
-  "sha1": "849345f6b18183e0de8f91ca6c40ed50a82d2eed"
+  "url": "overrides/fa938ddc85f9.zip",
+  "sha1": "fa938ddc85f955046e8522ed2ab42c4d273f47fe"
  },
  "files": [
   {
