@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-17 15:56",
+ "packVersion": "2026-12-17 17:15",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -23,7 +23,7 @@
   {
    "date": "17 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Ajoutés : Truedarknesscompat, Darkness, Modverifier. Mis à jour : AI Guardian (mod fait maison)."
+   "text": "Ajoutés : Truedarknesscompat, Darkness, Modverifier, Puzzles Lib. Mis à jour : AI Guardian (mod fait maison)."
   },
   {
    "date": "11 décembre 2026",
@@ -668,8 +668,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/f4e5dbe96502.zip",
-  "sha1": "f4e5dbe96502c54cb54caa7abc3048ada5edf05e"
+  "url": "overrides/c5b2cb1dffbd.zip",
+  "sha1": "c5b2cb1dffbd9800c9e119ea5feb63b662ed1168"
  },
  "files": [
   {
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/25c6e5ca31e7-aiguardian-1.0.0.jar",
-   "sha1": "25c6e5ca31e78bd3a4af6d6dcc6384201ef53283",
-   "size": 39372358
+   "url": "mods/f494941eebaf-aiguardian-1.0.0.jar",
+   "sha1": "f494941eebaff3e8972fda38f44bce84f92c845d",
+   "size": 39379830
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -1091,6 +1091,12 @@
    "url": "https://edge.forgecdn.net/files/5015/286/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
    "sha1": "6ccb76043763f929a11f1857a57b41bb70ab7512",
    "size": 7080698
+  },
+  {
+   "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+   "url": "https://edge.forgecdn.net/files/9130/247/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+   "sha1": "d2e79bc84f0f2e75e3212ab236af08528117b213",
+   "size": 1790007
   },
   {
    "path": "mods/ragdollified-forge-1.20.1-1.2.2.jar",
