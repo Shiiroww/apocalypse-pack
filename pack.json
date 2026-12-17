@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-17 17:48",
+ "packVersion": "2026-12-17 17:50",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/2b1e0e6ff5b1-aiguardian-1.0.0.jar",
-   "sha1": "2b1e0e6ff5b15f2e18d444e2845a3ad149c44590",
-   "size": 39441879
+   "url": "mods/3a6682f5e512-aiguardian-1.0.0.jar",
+   "sha1": "3a6682f5e51276c09fb16199a0fbf54c5a9efb86",
+   "size": 39378202
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
