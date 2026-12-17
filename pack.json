@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-17 19:04",
+ "packVersion": "2026-12-17 19:05",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -980,9 +980,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/50536513f0ba-infectes-1.0.0.jar",
-   "sha1": "50536513f0ba8f6cfbe08c753060175e9706ebd0",
-   "size": 126644
+   "url": "mods/e80cf4c34a62-infectes-1.0.0.jar",
+   "sha1": "e80cf4c34a62070ff46feb369ee1dd8f947c16a0",
+   "size": 126646
   },
   {
    "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
