@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-17 18:16",
+ "packVersion": "2026-12-17 19:04",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -23,7 +23,7 @@
   {
    "date": "17 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Ajoutés : Truedarknesscompat, Darkness, Modverifier, Puzzles Lib. Mis à jour : AI Guardian (mod fait maison)."
+   "text": "Ajoutés : Truedarknesscompat, Darkness, Modverifier, Puzzles Lib, Infectés (mod fait maison). Mis à jour : AI Guardian (mod fait maison)."
   },
   {
    "date": "11 décembre 2026",
@@ -668,8 +668,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/c5b2cb1dffbd.zip",
-  "sha1": "c5b2cb1dffbd9800c9e119ea5feb63b662ed1168"
+  "url": "overrides/e7015add8f5f.zip",
+  "sha1": "e7015add8f5f1ffd90ba42badcd0c25daf523cb1"
  },
  "files": [
   {
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/23ee3652623a-aiguardian-1.0.0.jar",
-   "sha1": "23ee3652623adb3fc0dcbaab1ce49e799564149f",
-   "size": 39477697
+   "url": "mods/338097d1070d-aiguardian-1.0.0.jar",
+   "sha1": "338097d1070d8c88facd64191051a10459e69163",
+   "size": 39361216
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -977,6 +977,12 @@
    "url": "https://edge.forgecdn.net/files/9321/498/incontrol-1.20-9.5.1.jar",
    "sha1": "57db24e561a4aa373ca6832816e010ed03bd6a1a",
    "size": 372764
+  },
+  {
+   "path": "mods/infectes-1.0.0.jar",
+   "url": "mods/50536513f0ba-infectes-1.0.0.jar",
+   "sha1": "50536513f0ba8f6cfbe08c753060175e9706ebd0",
+   "size": 126644
   },
   {
    "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
