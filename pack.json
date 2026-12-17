@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-11 14:23",
+ "packVersion": "2026-12-17 14:09",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -21,6 +21,11 @@
    "text": "Mod fait maison. Un habitant mordu n'est plus abattu dans la seconde : il garde une minute et demie pour être soigné, une pomme d'or suffit, et seuls les gardes armés s'en chargent. Les gardes ne vont plus se coucher pendant un siège, ne restent plus coincés à leur poste et n'ouvrent plus la même porte en boucle. Batterie vide, les portes à pavé restent fermées : le code, la carte et les habitants passent encore. Le zombie d'un mort s'appelle désormais « le zombie de » suivi de son nom. La batterie de l'IA tient plus longtemps : un habitant qui vit sa journée ou se défend seul ne la vide plus, seuls les ordres de l'IA comptent."
   },
   {
+   "date": "17 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Ajoutés : Truedarknesscompat. Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
    "date": "11 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
@@ -37,11 +42,6 @@
   },
   {
    "date": "4 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison)."
-  },
-  {
-   "date": "3 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
   },
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/22683a7fe9c2-aiguardian-1.0.0.jar",
-   "sha1": "22683a7fe9c2e3bce3f35bbaff680165729db253",
-   "size": 39197918
+   "url": "mods/d5d1290856ed-aiguardian-1.0.0.jar",
+   "sha1": "d5d1290856edaf148c88e71919dadda1b9fa9b36",
+   "size": 39199184
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -1189,6 +1189,12 @@
    "size": 619598
   },
   {
+   "path": "mods/truedarknesscompat-1.0.0.jar",
+   "url": "https://edge.forgecdn.net/files/8008/217/truedarknesscompat-1.0.0.jar",
+   "sha1": "6e72cd33d862161610d71e66b6bb014d13432d74",
+   "size": 41402
+  },
+  {
    "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
    "url": "https://edge.forgecdn.net/files/8601/186/voicechat-forge-1.20.1-2.6.22.jar",
    "sha1": "cc94c3eecc325ea3066ee3cd8bf57142d1b11762",
@@ -1243,10 +1249,10 @@
    "size": 321871
   },
   {
-   "path": "resourcepacks/FA-All_Extensions-v1.10.1.zip",
-   "url": "https://edge.forgecdn.net/files/9389/506/FA-All_Extensions-v1.10.1.zip",
-   "sha1": "33c6cc4d621ba7f27e2d5c45269ac28f2287deae",
-   "size": 548952
+   "path": "resourcepacks/FA-All_Extensions-v1.10.2.zip",
+   "url": "https://edge.forgecdn.net/files/10050/975/FA-All_Extensions-v1.10.2.zip",
+   "sha1": "1783bd438cd4b4eb11ae450efb86f007303ece24",
+   "size": 551933
   },
   {
    "path": "resourcepacks/FreshAnimations_v1.11.2_1.20.zip",
@@ -1261,28 +1267,28 @@
    "size": 14177090
   },
   {
-   "path": "shaderpacks/ComplementaryUnbound_r5.9.3.zip",
-   "url": "https://edge.forgecdn.net/files/8884/656/ComplementaryUnbound_r5.9.3.zip",
-   "sha1": "2ee08300e1d6f039e63eae8484dddf57b3aaaf67",
-   "size": 553400
+   "path": "shaderpacks/BSL_v8.4.zip",
+   "url": "https://edge.forgecdn.net/files/5905/130/BSL_v8.4.zip",
+   "sha1": "ee9a262f6f284e581dd946644704d299d1f735d5",
+   "size": 1105442
   },
   {
-   "path": "shaderpacks/Hysteria-Shaders-Universal-v1.2.2.zip",
-   "url": "https://edge.forgecdn.net/files/8162/208/Hysteria-Shaders-Universal-v1.2.2.zip",
-   "sha1": "8f91a94d031d9a62e40c2ce1d149b25a47e9526b",
-   "size": 1584874
+   "path": "shaderpacks/FOOTAGE_1.1.zip",
+   "url": "https://edge.forgecdn.net/files/8388/68/FOOTAGE_1.1.zip",
+   "sha1": "071589c10622cfc52daff3035cc24bdf03659dfa",
+   "size": 18955190
   },
   {
-   "path": "shaderpacks/Insanity-Shader-Universal-v1.650.zip",
-   "url": "https://edge.forgecdn.net/files/5424/730/Insanity-Shader-Universal-v1.650.zip",
-   "sha1": "10f06492bd7cdab8b71de10033e7f199c94e5717",
-   "size": 1037373
+   "path": "shaderpacks/photon_v1.4.zip",
+   "url": "https://edge.forgecdn.net/files/9255/112/photon_v1.4.zip",
+   "sha1": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
+   "size": 3857333
   },
   {
-   "path": "shaderpacks/Solas-Shader-V3.9.zip",
-   "url": "https://edge.forgecdn.net/files/9404/497/Solas-Shader-V3.9.zip",
-   "sha1": "7130b2ef691aa90f117231ba9ab01e7f6fca6fab",
-   "size": 1243081
+   "path": "shaderpacks/Sildur's Vibrant Shaders v1.51 Extreme-VL.zip",
+   "url": "https://edge.forgecdn.net/files/4688/989/Sildur%27s%20Vibrant%20Shaders%20v1.51%20Extreme-VL.zip",
+   "sha1": "871e4a5b6aa77f8d6693b63c070f81b8bba62b01",
+   "size": 142239
   }
  ],
  "launcherSha1": "be497d8b16edd7571146e8bef3b2fad7e8b8af2f",
