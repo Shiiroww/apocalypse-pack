@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-17 19:48",
+ "packVersion": "2026-12-17 20:18",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -668,8 +668,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/378ceb4a7237.zip",
-  "sha1": "378ceb4a7237fa16355fa01750f8c27d19fb639c"
+  "url": "overrides/381632197aeb.zip",
+  "sha1": "381632197aeb2d8191a4b608c533647b1ce4173c"
  },
  "files": [
   {
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/10a19763c365-aiguardian-1.0.0.jar",
-   "sha1": "10a19763c3650c1079ed8771b56cd7706d4366aa",
-   "size": 39363001
+   "url": "mods/493826eba111-aiguardian-1.0.0.jar",
+   "sha1": "493826eba1116208f9ceb1ad963040f5e76221e7",
+   "size": 39363253
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -980,9 +980,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/90265bb09003-infectes-1.0.0.jar",
-   "sha1": "90265bb090038f2b6ed9b9b0117e658764b5e287",
-   "size": 310702
+   "url": "mods/575a49954825-infectes-1.0.0.jar",
+   "sha1": "575a49954825276ce0eea54c66f6f267aa4eab18",
+   "size": 333475
   },
   {
    "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
