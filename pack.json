@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Apocalypse",
- "packVersion": "2026-12-17 15:30",
+ "packVersion": "2026-12-17 15:56",
  "launcherVersion": 12,
  "launcherUrl": "Apocalypse.exe",
  "launcherNotes": "Nouveau : « Créer un rapport de bug » dans Réglages, pour m'envoyer un souci en un clic.",
@@ -23,7 +23,7 @@
   {
    "date": "17 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Ajoutés : Truedarknesscompat. Mis à jour : AI Guardian (mod fait maison)."
+   "text": "Ajoutés : Truedarknesscompat, Darkness, Modverifier. Mis à jour : AI Guardian (mod fait maison)."
   },
   {
    "date": "11 décembre 2026",
@@ -859,6 +859,12 @@
    "size": 398066
   },
   {
+   "path": "mods/darkness-forge-1.20.1-2.0.103-fork.jar",
+   "url": "https://edge.forgecdn.net/files/5080/314/darkness-forge-1.20.1-2.0.103-fork.jar",
+   "sha1": "56be989675f110d74c04567c4ccc3c1941f7472c",
+   "size": 29331
+  },
+  {
    "path": "mods/doomsday_decoration-forge-1.20.1-1.2.2.jar",
    "url": "https://edge.forgecdn.net/files/9603/286/doomsday_decoration-forge-1.20.1-1.2.2.jar",
    "sha1": "a04c43a7e0b78e6cf732e73f7310e857086dd45c",
@@ -1025,6 +1031,12 @@
    "url": "https://edge.forgecdn.net/files/9597/914/modernfix-forge-5.27.93-mc1.20.1.jar",
    "sha1": "a88e749a40778753fd2f6c649339dc1b6c572e5b",
    "size": 1012808
+  },
+  {
+   "path": "mods/modverifier-1.0.0.jar",
+   "url": "https://edge.forgecdn.net/files/8008/220/modverifier-1.0.0.jar",
+   "sha1": "950ea459795bc602f589b1dcb2cb56da395893d7",
+   "size": 129715
   },
   {
    "path": "mods/moonlight-1.20-2.16.39-forge.jar",
