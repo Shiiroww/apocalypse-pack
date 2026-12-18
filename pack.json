@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-18 02:12",
+ "packVersion": "2026-12-18 02:18",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -23,7 +23,7 @@
   {
    "date": "18 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Ajoutés : Flashlight, Zct lights. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+   "text": "Ajoutés : Zct lights. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
    "date": "17 décembre 2026",
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/7ff9a41d9d8d-aiguardian-1.0.0.jar",
-   "sha1": "7ff9a41d9d8d2b23fa868e13c3cc8aadce508c94",
-   "size": 39564186
+   "url": "mods/0c7a35f602ff-aiguardian-1.0.0.jar",
+   "sha1": "0c7a35f602ffa9fccfa3df27b4919864d222aecb",
+   "size": 39564557
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -937,12 +937,6 @@
    "size": 3574595
   },
   {
-   "path": "mods/Flashlight Forge 1.20.1 v1.5.0.jar",
-   "url": "https://edge.forgecdn.net/files/8830/24/Flashlight%20Forge%201.20.1%20v1.5.0.jar",
-   "sha1": "075d388577f62d7385ac4e64640138da4daf46e2",
-   "size": 87885
-  },
-  {
    "path": "mods/framework-forge-1.20.1-0.8.0.jar",
    "url": "https://edge.forgecdn.net/files/7573/740/framework-forge-1.20.1-0.8.0.jar",
    "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c",
@@ -986,8 +980,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/007062169e76-infectes-1.0.0.jar",
-   "sha1": "007062169e7680141456d9faf4a1b9060b43a308",
+   "url": "mods/d8c1a4cc6a3f-infectes-1.0.0.jar",
+   "sha1": "d8c1a4cc6a3fa095e945dc2480b4041fd002432a",
    "size": 376270
   },
   {
