@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-18 01:08",
+ "packVersion": "2026-12-18 02:12",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -23,7 +23,7 @@
   {
    "date": "18 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+   "text": "Ajoutés : Flashlight, Zct lights. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
    "date": "17 décembre 2026",
@@ -686,8 +686,8 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/4a2a8dfce0a1-aiguardian-1.0.0.jar",
-   "sha1": "4a2a8dfce0a12eaba174789ac0741a3bcfa57369",
+   "url": "mods/7ff9a41d9d8d-aiguardian-1.0.0.jar",
+   "sha1": "7ff9a41d9d8d2b23fa868e13c3cc8aadce508c94",
    "size": 39564186
   },
   {
@@ -937,6 +937,12 @@
    "size": 3574595
   },
   {
+   "path": "mods/Flashlight Forge 1.20.1 v1.5.0.jar",
+   "url": "https://edge.forgecdn.net/files/8830/24/Flashlight%20Forge%201.20.1%20v1.5.0.jar",
+   "sha1": "075d388577f62d7385ac4e64640138da4daf46e2",
+   "size": 87885
+  },
+  {
    "path": "mods/framework-forge-1.20.1-0.8.0.jar",
    "url": "https://edge.forgecdn.net/files/7573/740/framework-forge-1.20.1-0.8.0.jar",
    "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c",
@@ -980,9 +986,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/4c22692e8882-infectes-1.0.0.jar",
-   "sha1": "4c22692e8882029e5a6d0c9f4f18917dcaee8788",
-   "size": 374164
+   "url": "mods/007062169e76-infectes-1.0.0.jar",
+   "sha1": "007062169e7680141456d9faf4a1b9060b43a308",
+   "size": 376270
   },
   {
    "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
@@ -1247,6 +1253,12 @@
    "url": "https://edge.forgecdn.net/files/9284/417/zarith-forge-1.20.1-0.2.0.jar",
    "sha1": "ded3d90bee4534fe48999410eb433843d432ff44",
    "size": 9159157
+  },
+  {
+   "path": "mods/zct_lights-1.20.1-0.2.4.jar",
+   "url": "https://edge.forgecdn.net/files/10370/705/zct_lights-1.20.1-0.2.4.jar",
+   "sha1": "216f33f2c7d0a489c8ed39cb8f60115b9e74edae",
+   "size": 274892
   },
   {
    "path": "mods/Zeta-1.0-31.jar",
