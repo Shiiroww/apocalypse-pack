@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-18 15:42",
+ "packVersion": "2026-12-18 20:22",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/8434a2277b9b-aiguardian-1.0.0.jar",
-   "sha1": "8434a2277b9bb4b7c1fb57e2b885900652fc70e9",
-   "size": 39939325
+   "url": "mods/b0ad4537051c-aiguardian-1.0.0.jar",
+   "sha1": "b0ad4537051c02dac1b892c14d77eb4af91d4ce2",
+   "size": 39965474
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -986,9 +986,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/fb016e6c93a5-infectes-1.0.0.jar",
-   "sha1": "fb016e6c93a54c767889145c097be1914689e831",
-   "size": 502003
+   "url": "mods/cf58ce5fbb42-infectes-1.0.0.jar",
+   "sha1": "cf58ce5fbb424f0ca3d26b7e08bcd3908be2ab74",
+   "size": 502086
   },
   {
    "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
