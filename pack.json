@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-18 10:31",
+ "packVersion": "2026-12-18 13:39",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -23,7 +23,7 @@
   {
    "date": "18 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Ajoutés : Zct lights. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+   "text": "Ajoutés : Zct lights, First aid enhanced. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
    "date": "17 décembre 2026",
@@ -668,8 +668,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/42eb3c972a56.zip",
-  "sha1": "42eb3c972a561307f74f872e800197ab768f964a"
+  "url": "overrides/4033f75a20d2.zip",
+  "sha1": "4033f75a20d2d10a44b27a9cbe18a58fea57d808"
  },
  "files": [
   {
@@ -929,6 +929,12 @@
    "url": "https://edge.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar",
    "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
    "size": 123034
+  },
+  {
+   "path": "mods/first-aid-enhanced-forge-1.20.1-2.0.0.jar",
+   "url": "https://edge.forgecdn.net/files/9139/266/first-aid-enhanced-forge-1.20.1-2.0.0.jar",
+   "sha1": "cfdefbfaa97629b995625b927c8633b974504190",
+   "size": 2443801
   },
   {
    "path": "mods/Flashier Flashlights 1.2.0.jar",
