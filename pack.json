@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-19 20:50",
+ "packVersion": "2026-12-19 21:10",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -16,9 +16,9 @@
  },
  "news": [
   {
-   "date": "3 décembre 2026",
-   "title": "La base survit mieux à un siège",
-   "text": "Mod fait maison. Un habitant mordu n'est plus abattu dans la seconde : il garde une minute et demie pour être soigné, une pomme d'or suffit, et seuls les gardes armés s'en chargent. Les gardes ne vont plus se coucher pendant un siège, ne restent plus coincés à leur poste et n'ouvrent plus la même porte en boucle. Batterie vide, les portes à pavé restent fermées : le code, la carte et les habitants passent encore. Le zombie d'un mort s'appelle désormais « le zombie de » suivi de son nom. La batterie de l'IA tient plus longtemps : un habitant qui vit sa journée ou se défend seul ne la vide plus, seuls les ordres de l'IA comptent."
+   "date": "19 décembre 2026",
+   "title": "Une télé pour surveiller les caméras",
+   "text": "Mod fait maison. Les caméras quittent l'écran de l'IA et passent sur un nouvel objet : une petite télé de surveillance à poser sur une table, avec une chaise devant. Clic droit sur l'image : plein écran. Sur les boutons : caméra suivante. Sur l'interrupteur, ou accroupi : allumer ou éteindre. Les gardes viennent aussi s'y asseoir et, quand l'IA ne répond plus, envoient du monde là où une caméra voit un ennemi. L'écran de l'IA garde les gens, le radar et la vie de la colonie."
   },
   {
    "date": "19 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "10 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "3 décembre 2026",
+   "title": "La base survit mieux à un siège",
+   "text": "Mod fait maison. Un habitant mordu n'est plus abattu dans la seconde : il garde une minute et demie pour être soigné, une pomme d'or suffit, et seuls les gardes armés s'en chargent. Les gardes ne vont plus se coucher pendant un siège, ne restent plus coincés à leur poste et n'ouvrent plus la même porte en boucle. Batterie vide, les portes à pavé restent fermées : le code, la carte et les habitants passent encore. Le zombie d'un mort s'appelle désormais « le zombie de » suivi de son nom. La batterie de l'IA tient plus longtemps : un habitant qui vit sa journée ou se défend seul ne la vide plus, seuls les ordres de l'IA comptent."
   },
   {
    "date": "3 décembre 2026",
@@ -686,9 +691,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/5e039f7aafcb-aiguardian-1.0.0.jar",
-   "sha1": "5e039f7aafcb28f0d68d6446e7b9392efc2d214d",
-   "size": 40043240
+   "url": "mods/a2e2b655fd1a-aiguardian-1.0.0.jar",
+   "sha1": "a2e2b655fd1a44d6f6993941e091575e5f13c11e",
+   "size": 40230182
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -986,8 +991,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/4060c0110fff-infectes-1.0.0.jar",
-   "sha1": "4060c0110fff1cf11f47e2b99ab26cf21489c643",
+   "url": "mods/2679f09bcdea-infectes-1.0.0.jar",
+   "sha1": "2679f09bcdea374e00ea146c1c8ce86c9235d302",
    "size": 502086
   },
   {
