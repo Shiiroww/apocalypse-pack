@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-19 21:10",
+ "packVersion": "2026-12-19 21:18",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -691,9 +691,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/a2e2b655fd1a-aiguardian-1.0.0.jar",
-   "sha1": "a2e2b655fd1a44d6f6993941e091575e5f13c11e",
-   "size": 40230182
+   "url": "mods/7a431b0bb117-aiguardian-1.0.0.jar",
+   "sha1": "7a431b0bb1170212c91279ac79015ec7bcf01859",
+   "size": 40233253
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -991,8 +991,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/2679f09bcdea-infectes-1.0.0.jar",
-   "sha1": "2679f09bcdea374e00ea146c1c8ce86c9235d302",
+   "url": "mods/3bed60780b0b-infectes-1.0.0.jar",
+   "sha1": "3bed60780b0bd2c3bac15b318951f18991e29cd4",
    "size": 502086
   },
   {
