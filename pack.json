@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-18 20:22",
+ "packVersion": "2026-12-19 11:04",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -21,6 +21,11 @@
    "text": "Mod fait maison. Un habitant mordu n'est plus abattu dans la seconde : il garde une minute et demie pour être soigné, une pomme d'or suffit, et seuls les gardes armés s'en chargent. Les gardes ne vont plus se coucher pendant un siège, ne restent plus coincés à leur poste et n'ouvrent plus la même porte en boucle. Batterie vide, les portes à pavé restent fermées : le code, la carte et les habitants passent encore. Le zombie d'un mort s'appelle désormais « le zombie de » suivi de son nom. La batterie de l'IA tient plus longtemps : un habitant qui vit sa journée ou se défend seul ne la vide plus, seuls les ordres de l'IA comptent."
   },
   {
+   "date": "19 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
    "date": "18 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Zct lights, First aid enhanced. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
@@ -37,11 +42,6 @@
   },
   {
    "date": "10 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison)."
-  },
-  {
-   "date": "7 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
   },
@@ -686,9 +686,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/b0ad4537051c-aiguardian-1.0.0.jar",
-   "sha1": "b0ad4537051c02dac1b892c14d77eb4af91d4ce2",
-   "size": 39965474
+   "url": "mods/27107f84ce01-aiguardian-1.0.0.jar",
+   "sha1": "27107f84ce0121d0b3e48c5d02f28a3a8ffd6fb2",
+   "size": 40032317
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -986,8 +986,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/cf58ce5fbb42-infectes-1.0.0.jar",
-   "sha1": "cf58ce5fbb424f0ca3d26b7e08bcd3908be2ab74",
+   "url": "mods/5a0664f97121-infectes-1.0.0.jar",
+   "sha1": "5a0664f9712199cf1c6fb21ed8f261efa51a72c6",
    "size": 502086
   },
   {
