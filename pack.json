@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-19 20:35",
+ "packVersion": "2026-12-19 20:50",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -668,8 +668,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/4033f75a20d2.zip",
-  "sha1": "4033f75a20d2d10a44b27a9cbe18a58fea57d808"
+  "url": "overrides/e7d5d1ec2326.zip",
+  "sha1": "e7d5d1ec23263ebc1d1988446d27abaa0a53cc04"
  },
  "files": [
   {
