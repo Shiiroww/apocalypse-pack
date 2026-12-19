@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-19 23:15",
+ "packVersion": "2026-12-20 00:23",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -21,6 +21,11 @@
    "text": "Mod fait maison. Les caméras quittent l'écran de l'IA et passent sur un nouvel objet : une petite télé de surveillance à poser sur une table, avec une chaise devant. Clic droit sur l'image : plein écran. Sur les boutons : caméra suivante. Sur l'interrupteur, ou accroupi : allumer ou éteindre. Les gardes viennent aussi s'y asseoir et, quand l'IA ne répond plus, envoient du monde là où une caméra voit un ennemi. L'écran de l'IA garde les gens, le radar et la vie de la colonie."
   },
   {
+   "date": "20 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
@@ -37,11 +42,6 @@
   },
   {
    "date": "11 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison)."
-  },
-  {
-   "date": "10 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison)."
   },
@@ -691,9 +691,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/f8b9b9c51a4a-aiguardian-1.0.0.jar",
-   "sha1": "f8b9b9c51a4a8bf045f2c6dcf25808f84318bc8d",
-   "size": 40247588
+   "url": "mods/1bed7581298f-aiguardian-1.0.0.jar",
+   "sha1": "1bed7581298f8e388cb76fdc429fb7f29fcacb53",
+   "size": 40252603
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -991,9 +991,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/e222335dee25-infectes-1.0.0.jar",
-   "sha1": "e222335dee25483bec47478376305bf201750af3",
-   "size": 560636
+   "url": "mods/1113608f786b-infectes-1.0.0.jar",
+   "sha1": "1113608f786b4d3ed2f9882927e61b35fae11b13",
+   "size": 560635
   },
   {
    "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
