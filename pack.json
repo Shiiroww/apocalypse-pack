@@ -1,10 +1,10 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-22 22:03",
+ "packVersion": "2026-12-22 22:04",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
- "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
+ "launcherNotes": "Le jeu tourne maintenant sur la carte graphique rapide, même si l'écran est branché sur la carte mère.",
  "minecraft": "1.20.1",
  "forge": "47.4.28",
  "forgeInstaller": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
