@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-23 00:27",
+ "packVersion": "2026-12-23 00:37",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "L'écran du lampadaire s'affiche pendant le téléchargement et pendant le chargement de Minecraft, à la place de l'écran de Forge.",
@@ -16,14 +16,14 @@
  },
  "news": [
   {
-   "date": "22 décembre 2026",
-   "title": "Plus d'images par seconde près des hordes",
-   "text": "Le jeu ne dessine plus les zombies et les personnages cachés derrière un mur ou un bâtiment. Ils sont toujours là et toujours aussi dangereux. Les caméras de surveillance continuent de tout montrer."
+   "date": "23 décembre 2026",
+   "title": "La horde approche pendant le chargement",
+   "text": "Pendant que Minecraft se charge, des zombies avancent vers vous dans la rue, sous le lampadaire. Plus le chargement avance, plus ils sont près."
   },
   {
    "date": "23 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Écran de chargement (mod fait maison)."
   },
   {
    "date": "22 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "18 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Zct lights, First aid enhanced. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "22 décembre 2026",
+   "title": "Plus d'images par seconde près des hordes",
+   "text": "Le jeu ne dessine plus les zombies et les personnages cachés derrière un mur ou un bâtiment. Ils sont toujours là et toujours aussi dangereux. Les caméras de surveillance continuent de tout montrer."
   },
   {
    "date": "22 décembre 2026",
@@ -712,8 +717,8 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/a4fd7f61ec6f-aiguardian-1.0.0.jar",
-   "sha1": "a4fd7f61ec6fb2514078ff8bf176f1f2036e4bc6",
+   "url": "mods/84cb5f2ec8e2-aiguardian-1.0.0.jar",
+   "sha1": "84cb5f2ec8e288b323198bc9313e6687cf2a62c0",
    "size": 40283932
   },
   {
@@ -988,8 +993,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/9b73446dd838-infectes-1.0.0.jar",
-   "sha1": "9b73446dd8382dc6bdf075071a347d1cf1485202",
+   "url": "mods/c46b78934693-infectes-1.0.0.jar",
+   "sha1": "c46b789346938556b0177cdc7fd4322f265e6000",
    "size": 585002
   },
   {
@@ -1012,9 +1017,9 @@
   },
   {
    "path": "mods/lampadaire-1.0.0.jar",
-   "url": "mods/09f7dd7ebdf2-lampadaire-1.0.0.jar",
-   "sha1": "09f7dd7ebdf2c16945a6f59b311935b66070bbb5",
-   "size": 66607
+   "url": "mods/67f2c384996f-lampadaire-1.0.0.jar",
+   "sha1": "67f2c384996f5a1aacd0b2c3bdd2f2ba1ca097d8",
+   "size": 86543
   },
   {
    "path": "mods/lexiconfig-forge-1.4.22-epic.jar",
