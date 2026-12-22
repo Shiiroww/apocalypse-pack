@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-20 04:01",
+ "packVersion": "2026-12-22 18:06",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -16,9 +16,14 @@
  },
  "news": [
   {
-   "date": "19 décembre 2026",
-   "title": "Une télé pour surveiller les caméras",
-   "text": "Mod fait maison. Les caméras quittent l'écran de l'IA et passent sur un nouvel objet : une petite télé de surveillance à poser sur une table, avec une chaise devant. Clic droit sur l'image : plein écran. Sur les boutons : caméra suivante. Sur l'interrupteur, ou accroupi : allumer ou éteindre. Les gardes viennent aussi s'y asseoir et, quand l'IA ne répond plus, envoient du monde là où une caméra voit un ennemi. L'écran de l'IA garde les gens, le radar et la vie de la colonie."
+   "date": "22 décembre 2026",
+   "title": "L'IA fait enfin travailler ses gens",
+   "text": "Mod fait maison. L'IA gère sa base comme dans un jeu de gestion : elle donne à chacun une vraie tâche (porter, fabriquer, récolter, prêter main-forte à un métier) et l'habitant la garde jusqu'au bout, même après une attaque ou un repas. Le jeu lui dit ensuite si c'est fini, ou pourquoi ça a raté. Quelqu'un qui ne fait rien pendant une pénurie reçoit du travail. Un blessé, un nouveau venu ou quelqu'un sans arme à feu ne monte plus la garde. Deux habitants bloqués au même endroit préviennent les autres. La soif et la température suivent maintenant Tough As Nails."
+  },
+  {
+   "date": "22 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Ajoutés : Accuratehitboxes, Alandlancoreme, Cruor, Farsighted mobs, Firstperson, Jei, Mezz config, Only Looking, Pushingdoors, Spark, Tacz firstperson compat, Tough As Nails. Retirés : Bettermobvisualcombat, Butchery, Carryon, Create, Doomsday decoration, Doubledoors, Enhanced Visuals, Essential, Horror element mod, Legendarysurvivaloverhaul, Shoulder Surfing, Zct lights. Mis à jour : AI Guardian (mod fait maison), Creative Core, Infectés (mod fait maison), The Hordes."
   },
   {
    "date": "20 décembre 2026",
@@ -41,9 +46,9 @@
    "text": "Ajoutés : Truedarknesscompat, Darkness, Modverifier, Puzzles Lib, Infectés (mod fait maison). Mis à jour : AI Guardian (mod fait maison)."
   },
   {
-   "date": "11 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison)."
+   "date": "19 décembre 2026",
+   "title": "Une télé pour surveiller les caméras",
+   "text": "Mod fait maison. Les caméras quittent l'écran de l'IA et passent sur un nouvel objet : une petite télé de surveillance à poser sur une table, avec une chaise devant. Clic droit sur l'image : plein écran. Sur les boutons : caméra suivante. Sur l'interrupteur, ou accroupi : allumer ou éteindre. Les gardes viennent aussi s'y asseoir et, quand l'IA ne répond plus, envoient du monde là où une caméra voit un ennemi. L'écran de l'IA garde les gens, le radar et la vie de la colonie."
   },
   {
    "date": "3 décembre 2026",
@@ -673,8 +678,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/e7d5d1ec2326.zip",
-  "sha1": "e7d5d1ec23263ebc1d1988446d27abaa0a53cc04"
+  "url": "overrides/2359c049ae95.zip",
+  "sha1": "2359c049ae95e4adec66312ebe65cbaba46b3f27"
  },
  "files": [
   {
@@ -690,10 +695,22 @@
    "size": 158496
   },
   {
+   "path": "mods/accuratehitboxes-neoforge-2.4.2-1.20.1.jar",
+   "url": "https://edge.forgecdn.net/files/8677/48/accuratehitboxes-neoforge-2.4.2-1.20.1.jar",
+   "sha1": "27674c83d1f44b7a22643070a16bde0cd7ec5e37",
+   "size": 85756
+  },
+  {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/ba5189a2c6d7-aiguardian-1.0.0.jar",
-   "sha1": "ba5189a2c6d779e6a8ff8c84b4cf452c42a6c034",
-   "size": 40254667
+   "url": "mods/8bd56521ae1d-aiguardian-1.0.0.jar",
+   "sha1": "8bd56521ae1d4bb28465219fd7a40440a09a280b",
+   "size": 40281917
+  },
+  {
+   "path": "mods/alandlancoreme-1.1-1.20.1.jar",
+   "url": "https://edge.forgecdn.net/files/10316/169/alandlancoreme-1.1-1.20.1.jar",
+   "sha1": "b571c40bf77b4896b4094cda333ba6848148a8bb",
+   "size": 78840
   },
   {
    "path": "mods/alexsdelight-1.5.jar",
@@ -774,22 +791,10 @@
    "size": 280262
   },
   {
-   "path": "mods/bettermobvisualcombat-forge-1.20.1.jar",
-   "url": "https://edge.forgecdn.net/files/7857/399/bettermobvisualcombat-forge-1.20.1.jar",
-   "sha1": "eddd202867431ebf46a5fead5270d0d7ef20f432",
-   "size": 118745
-  },
-  {
    "path": "mods/bmcfix-forge-1.0.0.jar",
    "url": "https://edge.forgecdn.net/files/7731/244/bmcfix-forge-1.0.0.jar",
    "sha1": "32dc186a9f5d8a485da9cfdf9164807e0564f650",
    "size": 6949
-  },
-  {
-   "path": "mods/butchery-5.3.1-forge-1.20.1.jar",
-   "url": "https://edge.forgecdn.net/files/9112/343/butchery-5.3.1-forge-1.20.1.jar",
-   "sha1": "6d13f93b8ca637c8c7c1132b95836f4fedea6b4f",
-   "size": 18734666
   },
   {
    "path": "mods/CameraOverhaul-v2.1.2-forge+mc[1.20-1.20.5].jar",
@@ -802,12 +807,6 @@
    "url": "https://edge.forgecdn.net/files/7076/409/car-forge-1.20.1-1.0.42.jar",
    "sha1": "2960e0657ecf97de552b8d3bb8cf7f1b9b9b4826",
    "size": 2666112
-  },
-  {
-   "path": "mods/carryon-forge-1.20.1-2.1.2.7.jar",
-   "url": "https://edge.forgecdn.net/files/4882/500/carryon-forge-1.20.1-2.1.2.7.jar",
-   "sha1": "9999714ca3dd2f2401f0396ca44f3b27c3784c4f",
-   "size": 439457
   },
   {
    "path": "mods/citadel-2.6.3-1.20.1.jar",
@@ -846,16 +845,16 @@
    "size": 64187
   },
   {
-   "path": "mods/create-1.20.1-6.0.8.jar",
-   "url": "https://edge.forgecdn.net/files/7178/761/create-1.20.1-6.0.8.jar",
-   "sha1": "b13d912b9247a38d66d11598c121442585a1c1e9",
-   "size": 19170905
+   "path": "mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
+   "url": "https://edge.forgecdn.net/files/10405/793/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
+   "sha1": "a8f6599957530576aa1d36a259fa44bfec5ad932",
+   "size": 1145058
   },
   {
-   "path": "mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
-   "url": "https://edge.forgecdn.net/files/9542/632/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
-   "sha1": "1df289c0ac3ffb4b924eb73dc3d673af961479a8",
-   "size": 1144767
+   "path": "mods/cruor-forge-1.20.1-0.2.0-hotfix-beta.jar",
+   "url": "https://edge.forgecdn.net/files/10463/579/cruor-forge-1.20.1-0.2.0-hotfix-beta.jar",
+   "sha1": "8673026641610032b7e3b451452e20ec800df7e3",
+   "size": 971757
   },
   {
    "path": "mods/curios-forge-5.14.1+1.20.1.jar",
@@ -870,18 +869,6 @@
    "size": 29331
   },
   {
-   "path": "mods/doomsday_decoration-forge-1.20.1-1.2.2.jar",
-   "url": "https://edge.forgecdn.net/files/9603/286/doomsday_decoration-forge-1.20.1-1.2.2.jar",
-   "sha1": "a04c43a7e0b78e6cf732e73f7310e857086dd45c",
-   "size": 6528702
-  },
-  {
-   "path": "mods/doubledoors-1.20.1-7.5.jar",
-   "url": "https://edge.forgecdn.net/files/9255/517/doubledoors-1.20.1-7.5.jar",
-   "sha1": "22f8460831cc245abdd3ae32004c266f14410e64",
-   "size": 51871
-  },
-  {
    "path": "mods/dynamiclights-1.20.1.3.jar",
    "url": "https://edge.forgecdn.net/files/9007/871/dynamiclights-1.20.1.3.jar",
    "sha1": "560cdade6e0d2a2df372e7f2ed3262a9bdb26c53",
@@ -892,12 +879,6 @@
    "url": "https://edge.forgecdn.net/files/5681/725/embeddium-0.3.31%2bmc1.20.1.jar",
    "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
    "size": 1320675
-  },
-  {
-   "path": "mods/EnhancedVisuals_FORGE_v1.8.34_mc1.20.1.jar",
-   "url": "https://edge.forgecdn.net/files/9080/707/EnhancedVisuals_FORGE_v1.8.34_mc1.20.1.jar",
-   "sha1": "52cb835dd736e28407b9da0c1f3d66c24422385c",
-   "size": 4728483
   },
   {
    "path": "mods/entity_model_features-3.3.12-1.20.1-forge.jar",
@@ -912,16 +893,16 @@
    "size": 1004366
   },
   {
-   "path": "mods/Essential_1-5-2_forge_1-20-1.jar",
-   "url": "https://edge.forgecdn.net/files/9408/319/Essential_1-5-2_forge_1-20-1.jar",
-   "sha1": "3ee77bfdc284c58a35ef6c9405d718ae4b73f94b",
-   "size": 51510241
-  },
-  {
    "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
    "url": "https://edge.forgecdn.net/files/8765/179/FarmersDelight-1.20.1-1.3.4.jar",
    "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
    "size": 3311051
+  },
+  {
+   "path": "mods/farsighted-mobs-forge-1.1-1.20.1.jar",
+   "url": "https://edge.forgecdn.net/files/4660/875/farsighted-mobs-forge-1.1-1.20.1.jar",
+   "sha1": "c9f5bae420984a5c8a8b0b11527ac27cc0d76d52",
+   "size": 12335
   },
   {
    "path": "mods/fcp-1.2.1.jar",
@@ -940,6 +921,12 @@
    "url": "https://edge.forgecdn.net/files/9139/266/first-aid-enhanced-forge-1.20.1-2.0.0.jar",
    "sha1": "cfdefbfaa97629b995625b927c8633b974504190",
    "size": 2443801
+  },
+  {
+   "path": "mods/firstperson-forge-2.8.0-mc1.20.1.jar",
+   "url": "https://edge.forgecdn.net/files/10220/165/firstperson-forge-2.8.0-mc1.20.1.jar",
+   "sha1": "6e42883f86871830bd09e1795b2b85bc31cfb162",
+   "size": 1725896
   },
   {
    "path": "mods/Flashier Flashlights 1.2.0.jar",
@@ -972,12 +959,6 @@
    "size": 55910
   },
   {
-   "path": "mods/horror_element_mod-1.6.3-forge-1.20.1.jar",
-   "url": "https://edge.forgecdn.net/files/7484/210/horror_element_mod-1.6.3-forge-1.20.1.jar",
-   "sha1": "00e2cd3bf7508695b151d963afe2e14906f83f54",
-   "size": 21165237
-  },
-  {
    "path": "mods/immersivethunder-forge-1.20.1-1.3.0.jar",
    "url": "https://edge.forgecdn.net/files/7924/912/immersivethunder-forge-1.20.1-1.3.0.jar",
    "sha1": "02e13c1be74391c65c0a7e198721342a73391195",
@@ -991,9 +972,15 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/893d4cfba5c8-infectes-1.0.0.jar",
-   "sha1": "893d4cfba5c868179b90e35837944ddc3dcd4a8b",
+   "url": "mods/e18ee0271db9-infectes-1.0.0.jar",
+   "sha1": "e18ee0271db9ab22db6b284bc6882c998f90b833",
    "size": 560636
+  },
+  {
+   "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+   "url": "https://edge.forgecdn.net/files/9882/487/jei-1.20.1-forge-15.75.0.244.jar",
+   "sha1": "b937806f542099faf1b8df9b88ab425158a55183",
+   "size": 6629966
   },
   {
    "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
@@ -1006,12 +993,6 @@
    "url": "https://edge.forgecdn.net/files/7291/67/kotlinforforge-4.12.0-all.jar",
    "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22",
    "size": 7442998
-  },
-  {
-   "path": "mods/legendarysurvivaloverhaul-1.20.1-2.4.7.jar",
-   "url": "https://edge.forgecdn.net/files/8591/693/legendarysurvivaloverhaul-1.20.1-2.4.7.jar",
-   "sha1": "f92ec8698f4aa48807b01ccfddf4b379cbc9d1e6",
-   "size": 3751172
   },
   {
    "path": "mods/lexiconfig-forge-1.4.22-epic.jar",
@@ -1036,6 +1017,12 @@
    "url": "https://edge.forgecdn.net/files/8556/484/MCSP-1.20.1-V1.0.10.jar",
    "sha1": "eaafa84f188153f64fe8171c0a4c1878da899d71",
    "size": 5791908
+  },
+  {
+   "path": "mods/mezz_config-1.20.1-forge-0.7.6.jar",
+   "url": "https://edge.forgecdn.net/files/10459/375/mezz_config-1.20.1-forge-0.7.6.jar",
+   "sha1": "e41e9c7399c6ea24e3766f7c9f33f6e0711e2783",
+   "size": 386918
   },
   {
    "path": "mods/mobplayeranimator-forge-1.20.1-1.3.3-all.jar",
@@ -1080,6 +1067,12 @@
    "size": 2851119
   },
   {
+   "path": "mods/OnlyLooking-1.20.1-4.1.1.jar",
+   "url": "https://edge.forgecdn.net/files/5456/516/OnlyLooking-1.20.1-4.1.1.jar",
+   "sha1": "eae62756728a8c8709d40e1a1cc40a014d803b4b",
+   "size": 21501
+  },
+  {
    "path": "mods/particlerain-4.0.3-1.20.1-forge.jar",
    "url": "https://edge.forgecdn.net/files/9430/175/particlerain-4.0.3-1.20.1-forge.jar",
    "sha1": "b6fe43c83f4618b753c2d760cab09369b51860f6",
@@ -1108,6 +1101,12 @@
    "url": "https://edge.forgecdn.net/files/5015/286/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
    "sha1": "6ccb76043763f929a11f1857a57b41bb70ab7512",
    "size": 7080698
+  },
+  {
+   "path": "mods/pushingdoors-2.0.0-1.20.1.jar",
+   "url": "https://edge.forgecdn.net/files/10316/615/pushingdoors-2.0.0-1.20.1.jar",
+   "sha1": "f40f0a5862830e15bbf49e9ecb4994c19de47f72",
+   "size": 454688
   },
   {
    "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
@@ -1144,12 +1143,6 @@
    "url": "https://edge.forgecdn.net/files/8246/702/SereneSeasons-forge-1.20.1-9.1.0.3.jar",
    "sha1": "e553c2a50dc08d7b8b2aee6da1db0dc156fe961a",
    "size": 160885
-  },
-  {
-   "path": "mods/ShoulderSurfing-Forge-1.20.1-5.3.1.jar",
-   "url": "https://edge.forgecdn.net/files/9547/189/ShoulderSurfing-Forge-1.20.1-5.3.1.jar",
-   "sha1": "5fe11417cc720235a1206f57a883722743b352a5",
-   "size": 436450
   },
   {
    "path": "mods/signalradar-1.0.0-1.20.1.jar",
@@ -1194,6 +1187,12 @@
    "size": 7546612
   },
   {
+   "path": "mods/spark-1.10.53-forge.jar",
+   "url": "https://edge.forgecdn.net/files/4738/952/spark-1.10.53-forge.jar",
+   "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1",
+   "size": 3114590
+  },
+  {
    "path": "mods/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar",
    "url": "https://edge.forgecdn.net/files/8104/849/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar",
    "sha1": "3869bd1b156a8eb4db3e1b655ca4705f77be2558",
@@ -1212,16 +1211,28 @@
    "size": 2136620
   },
   {
+   "path": "mods/tacz-firstperson-compat-forge-1.20.1-1.18.0-dev.12.5.jar",
+   "url": "https://edge.forgecdn.net/files/10396/85/tacz-firstperson-compat-forge-1.20.1-1.18.0-dev.12.5.jar",
+   "sha1": "3482705e3de73ff600a7881aded47c8c6c9b8fe2",
+   "size": 307272
+  },
+  {
    "path": "mods/tacz-forge-1.20.1-1.2.0.jar",
    "url": "https://edge.forgecdn.net/files/9454/481/tacz-forge-1.20.1-1.2.0.jar",
    "sha1": "0b91b2d09f724cdf412da93370cd57d311e78e67",
    "size": 69001578
   },
   {
-   "path": "mods/The-Hordes-1.20.1-1.6.3i-all.jar",
-   "url": "https://edge.forgecdn.net/files/8843/34/The-Hordes-1.20.1-1.6.3i-all.jar",
-   "sha1": "cb28f5be21577618c05cef203b1eb06ecddb3cb1",
-   "size": 619598
+   "path": "mods/The-Hordes-1.20.1-1.6.3j-all.jar",
+   "url": "https://edge.forgecdn.net/files/10217/307/The-Hordes-1.20.1-1.6.3j-all.jar",
+   "sha1": "1baf5218423c030337953650b2415ca34aa3933b",
+   "size": 619633
+  },
+  {
+   "path": "mods/ToughAsNails-forge-1.20.1-9.2.0.171.jar",
+   "url": "https://edge.forgecdn.net/files/5815/863/ToughAsNails-forge-1.20.1-9.2.0.171.jar",
+   "sha1": "e1caa4a2fb30965913aefe84fe55acffdaaab26e",
+   "size": 459479
   },
   {
    "path": "mods/truedarknesscompat-1.0.0.jar",
@@ -1258,12 +1269,6 @@
    "url": "https://edge.forgecdn.net/files/9284/417/zarith-forge-1.20.1-0.2.0.jar",
    "sha1": "ded3d90bee4534fe48999410eb433843d432ff44",
    "size": 9159157
-  },
-  {
-   "path": "mods/zct_lights-1.20.1-0.2.4.jar",
-   "url": "https://edge.forgecdn.net/files/10370/705/zct_lights-1.20.1-0.2.4.jar",
-   "sha1": "216f33f2c7d0a489c8ed39cb8f60115b9e74edae",
-   "size": 274892
   },
   {
    "path": "mods/Zeta-1.0-31.jar",
