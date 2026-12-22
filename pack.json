@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-22 20:41",
+ "packVersion": "2026-12-22 20:51",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -702,8 +702,8 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/a04866d9f527-aiguardian-1.0.0.jar",
-   "sha1": "a04866d9f52783e5c66873cd8d0d72c423431485",
+   "url": "mods/8c71ba5fe65f-aiguardian-1.0.0.jar",
+   "sha1": "8c71ba5fe65fd354bccbd87d7ed2a5caebdf7dd9",
    "size": 40281917
   },
   {
@@ -972,9 +972,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/a98ab293742d-infectes-1.0.0.jar",
-   "sha1": "a98ab293742d02dddd2f0af846ebaafb3b2d2259",
-   "size": 561552
+   "url": "mods/1b7254fce6a7-infectes-1.0.0.jar",
+   "sha1": "1b7254fce6a785baf3e8ae5ac3cccfbd03af75a5",
+   "size": 566490
   },
   {
    "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
