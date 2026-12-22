@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-22 21:11",
+ "packVersion": "2026-12-22 22:03",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -1342,6 +1342,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "8fbb8d4a38f9eacfda610265208d6ab26b0143ce",
- "launcherSize": 6194688
+ "launcherSha1": "1f039cf38ff7c144589db77d84e95dee43c76630",
+ "launcherSize": 6195200
 }
