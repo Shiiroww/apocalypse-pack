@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-22 20:51",
+ "packVersion": "2026-12-22 21:11",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le pack s'appelle maintenant Last Night. Tes mondes et tes réglages ne bougent pas.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "22 décembre 2026",
-   "title": "L'IA fait enfin travailler ses gens",
-   "text": "Mod fait maison. L'IA gère sa base comme dans un jeu de gestion : elle donne à chacun une vraie tâche (porter, fabriquer, récolter, prêter main-forte à un métier) et l'habitant la garde jusqu'au bout, même après une attaque ou un repas. Le jeu lui dit ensuite si c'est fini, ou pourquoi ça a raté. Quelqu'un qui ne fait rien pendant une pénurie reçoit du travail. Un blessé, un nouveau venu ou quelqu'un sans arme à feu ne monte plus la garde. Deux habitants bloqués au même endroit préviennent les autres. La soif et la température suivent maintenant Tough As Nails."
+   "title": "Les infectés s'écroulent pour de vrai",
+   "text": "Mod fait maison. Le Hurleur, le Guetteur, l'Aveugle et la Brute tombent maintenant comme un vrai corps quand ils meurent, avec Ragdollified : membres qui plient, poids, taille et apparence d'origine, même pour les huit têtes de la Brute. Le Gonflé continue d'éclater."
   },
   {
    "date": "22 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "17 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Truedarknesscompat, Darkness, Modverifier, Puzzles Lib, Infectés (mod fait maison). Mis à jour : AI Guardian (mod fait maison)."
+  },
+  {
+   "date": "22 décembre 2026",
+   "title": "L'IA fait enfin travailler ses gens",
+   "text": "Mod fait maison. L'IA gère sa base comme dans un jeu de gestion : elle donne à chacun une vraie tâche (porter, fabriquer, récolter, prêter main-forte à un métier) et l'habitant la garde jusqu'au bout, même après une attaque ou un repas. Le jeu lui dit ensuite si c'est fini, ou pourquoi ça a raté. Quelqu'un qui ne fait rien pendant une pénurie reçoit du travail. Un blessé, un nouveau venu ou quelqu'un sans arme à feu ne monte plus la garde. Deux habitants bloqués au même endroit préviennent les autres. La soif et la température suivent maintenant Tough As Nails."
   },
   {
    "date": "19 décembre 2026",
@@ -678,8 +683,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/2359c049ae95.zip",
-  "sha1": "2359c049ae95e4adec66312ebe65cbaba46b3f27"
+  "url": "overrides/2c375a6dbd9d.zip",
+  "sha1": "2c375a6dbd9d2b0bfce32f395480801477c3ecdc"
  },
  "files": [
   {
@@ -702,8 +707,8 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/8c71ba5fe65f-aiguardian-1.0.0.jar",
-   "sha1": "8c71ba5fe65fd354bccbd87d7ed2a5caebdf7dd9",
+   "url": "mods/cbfa3ba40cdb-aiguardian-1.0.0.jar",
+   "sha1": "cbfa3ba40cdbb2aab60b7972a575a3773507f1d3",
    "size": 40281917
   },
   {
@@ -972,9 +977,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/1b7254fce6a7-infectes-1.0.0.jar",
-   "sha1": "1b7254fce6a785baf3e8ae5ac3cccfbd03af75a5",
-   "size": 566490
+   "url": "mods/0d89f58b6160-infectes-1.0.0.jar",
+   "sha1": "0d89f58b6160f6721dffbda36bd45724e1f02d78",
+   "size": 587011
   },
   {
    "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
