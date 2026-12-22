@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-22 22:04",
+ "packVersion": "2026-12-22 22:21",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le jeu tourne maintenant sur la carte graphique rapide, même si l'écran est branché sur la carte mère.",
@@ -707,8 +707,8 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/cbfa3ba40cdb-aiguardian-1.0.0.jar",
-   "sha1": "cbfa3ba40cdbb2aab60b7972a575a3773507f1d3",
+   "url": "mods/77ad006684ff-aiguardian-1.0.0.jar",
+   "sha1": "77ad006684ffd2da31d803b74446114001865a51",
    "size": 40281917
   },
   {
@@ -977,9 +977,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/0d89f58b6160-infectes-1.0.0.jar",
-   "sha1": "0d89f58b6160f6721dffbda36bd45724e1f02d78",
-   "size": 587011
+   "url": "mods/145dee0ccea7-infectes-1.0.0.jar",
+   "sha1": "145dee0ccea79aa7af73f954415610c022fa4a19",
+   "size": 584983
   },
   {
    "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
