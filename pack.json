@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-23 21:52",
+ "packVersion": "2026-12-24 00:57",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "L'écran du lampadaire s'affiche pendant le téléchargement et pendant le chargement de Minecraft, à la place de l'écran de Forge.",
@@ -19,6 +19,11 @@
    "date": "23 décembre 2026",
    "title": "Tous les infectés viennent au bruit",
    "text": "Le Hurleur, le Gonflé, le Guetteur et la Brute entendent maintenant comme l'Aveugle : un tir, une explosion, une porte, un bloc cassé, une course ou une voix les attire. Les tirs des gardes de la base aussi."
+  },
+  {
+   "date": "24 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
    "date": "23 décembre 2026",
@@ -39,11 +44,6 @@
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
-  },
-  {
-   "date": "18 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Ajoutés : Zct lights, First aid enhanced. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
    "date": "23 décembre 2026",
@@ -732,9 +732,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/36b2f62ed427-aiguardian-1.0.0.jar",
-   "sha1": "36b2f62ed4274ae6849fac048688a2ad492a255c",
-   "size": 40954390
+   "url": "mods/61f748e9523d-aiguardian-1.0.0.jar",
+   "sha1": "61f748e9523d4bd8d6b7802b374b11b52bf33317",
+   "size": 40961588
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1008,8 +1008,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/fd849b4a52ad-infectes-1.0.0.jar",
-   "sha1": "fd849b4a52adc6d1e2a64c91af1aa33f5fdb9f98",
+   "url": "mods/064eed9679f5-infectes-1.0.0.jar",
+   "sha1": "064eed9679f5daa65a1072b5cf599df68bbbb476",
    "size": 590852
   },
   {
