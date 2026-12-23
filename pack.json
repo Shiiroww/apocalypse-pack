@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-23 20:33",
+ "packVersion": "2026-12-23 20:39",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "L'écran du lampadaire s'affiche pendant le téléchargement et pendant le chargement de Minecraft, à la place de l'écran de Forge.",
@@ -727,9 +727,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/cd7fe0e2cef5-aiguardian-1.0.0.jar",
-   "sha1": "cd7fe0e2cef57fa283cb7f27e0b5f695fd5babd4",
-   "size": 40958618
+   "url": "mods/a2ba88601e3b-aiguardian-1.0.0.jar",
+   "sha1": "a2ba88601e3b2d56ecfe4db44cc01192ed8e00c4",
+   "size": 40954370
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1003,8 +1003,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/2e1859e591f1-infectes-1.0.0.jar",
-   "sha1": "2e1859e591f1f3582473f03c97dfed7c8fd66ed7",
+   "url": "mods/9d083e387e62-infectes-1.0.0.jar",
+   "sha1": "9d083e387e6219b460efb676b5b73200462211b7",
    "size": 585003
   },
   {
