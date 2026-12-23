@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-23 02:19",
+ "packVersion": "2026-12-23 02:33",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "L'écran du lampadaire s'affiche pendant le téléchargement et pendant le chargement de Minecraft, à la place de l'écran de Forge.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "23 décembre 2026",
-   "title": "La horde approche pendant le chargement",
-   "text": "Pendant que Minecraft se charge, des zombies avancent vers vous dans la rue, sous le lampadaire. Plus le chargement avance, plus ils sont près."
+   "title": "La base ralentit moins le jeu",
+   "text": "Les personnages en armure se dessinent plus vite, et la température des habitants demande moins de calcul. Rien ne change à l'écran ni dans la partie."
   },
   {
    "date": "23 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "18 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Zct lights, First aid enhanced. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "23 décembre 2026",
+   "title": "La horde approche pendant le chargement",
+   "text": "Pendant que Minecraft se charge, des zombies avancent vers vous dans la rue, sous le lampadaire. Plus le chargement avance, plus ils sont près."
   },
   {
    "date": "22 décembre 2026",
@@ -717,9 +722,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/c75f3cfce081-aiguardian-1.0.0.jar",
-   "sha1": "c75f3cfce081b578348d79ac3b09c072e10ac50a",
-   "size": 40288669
+   "url": "mods/9ff3a8f12b6d-aiguardian-1.0.0.jar",
+   "sha1": "9ff3a8f12b6d1f55f15400f91b8caaf51ba164aa",
+   "size": 40291816
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -993,9 +998,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/bc4c6e036955-infectes-1.0.0.jar",
-   "sha1": "bc4c6e036955b34a141e2d3d2dc7b3278d17a719",
-   "size": 585002
+   "url": "mods/06c26adad6b3-infectes-1.0.0.jar",
+   "sha1": "06c26adad6b38920f7099f9c4c65af2ec1bdc17d",
+   "size": 585003
   },
   {
    "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
