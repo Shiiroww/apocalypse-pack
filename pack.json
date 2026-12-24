@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 16:18",
+ "packVersion": "2026-12-24 18:01",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "24 décembre 2026",
-   "title": "Les PNJ ne se collent plus aux portes fermées",
-   "text": "Devant une porte qu'il n'a pas le droit d'ouvrir (quarantaine, monstres derrière), un PNJ s'arrête à un pas et attend, au lieu d'entrer dans la porte."
+   "title": "Ramassage : le look d'origine",
+   "text": "La liste des objets au sol et les annonces de ramassage reprennent l'apparence d'origine de leurs mods, avec leurs filtres (Alt gauche). Y pour ramasser, comme avant."
   },
   {
    "date": "24 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "24 décembre 2026",
+   "title": "Les PNJ ne se collent plus aux portes fermées",
+   "text": "Devant une porte qu'il n'a pas le droit d'ouvrir (quarantaine, monstres derrière), un PNJ s'arrête à un pas et attend, au lieu d'entrer dans la porte."
   },
   {
    "date": "24 décembre 2026",
@@ -733,8 +738,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/fdbdb8a03d62.zip",
-  "sha1": "fdbdb8a03d627d4da3aeeda600c52e866a3638ab"
+  "url": "overrides/8e948338ecf6.zip",
+  "sha1": "8e948338ecf63b47486da7e7b1b69a9045162397"
  },
  "files": [
   {
@@ -757,9 +762,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/62e4deca208e-aiguardian-1.0.0.jar",
-   "sha1": "62e4deca208e682d2e84b06f149aa4cb4cf828ef",
-   "size": 40986122
+   "url": "mods/72bb3577300f-aiguardian-1.0.0.jar",
+   "sha1": "72bb3577300f32178f526d84c7df2f307443a2f2",
+   "size": 40983610
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1045,8 +1050,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/75f997ebfda6-infectes-1.0.0.jar",
-   "sha1": "75f997ebfda674447b3559303e2b5f2d40991351",
+   "url": "mods/46937d4a8f9f-infectes-1.0.0.jar",
+   "sha1": "46937d4a8f9fb3495830e8a871eba1104bfd68c8",
    "size": 524831
   },
   {
@@ -1225,9 +1230,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/d24265fd0f8a-sacados-1.0.0.jar",
-   "sha1": "d24265fd0f8a510705f47d0e277cbbcbaac8b05c",
-   "size": 214142
+   "url": "mods/fcb62779daaf-sacados-1.0.0.jar",
+   "sha1": "fcb62779daafb2b4d5c65229f152da71f3526c54",
+   "size": 214143
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
