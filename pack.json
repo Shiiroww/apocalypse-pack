@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 14:21",
+ "packVersion": "2026-12-24 15:07",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -742,9 +742,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/fce8b48606e9-aiguardian-1.0.0.jar",
-   "sha1": "fce8b48606e94fa5ef83f7824e04c049480d6487",
-   "size": 41044877
+   "url": "mods/47dfcb036572-aiguardian-1.0.0.jar",
+   "sha1": "47dfcb0365727166822e39327176f213853f8532",
+   "size": 41049417
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1030,8 +1030,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/05d2b064df4c-infectes-1.0.0.jar",
-   "sha1": "05d2b064df4ceafd99e7b01a632856e56f222496",
+   "url": "mods/668aa602f5ef-infectes-1.0.0.jar",
+   "sha1": "668aa602f5efb3608852faee04e4346da16bb648",
    "size": 524831
   },
   {
@@ -1413,6 +1413,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "d839ad9f385f99d285a26c068ee077ee349c8ae9",
- "launcherSize": 6193152
+ "launcherSha1": "a4c070418b44fa5cbae45a3ed27991562c3a1eda",
+ "launcherSize": 6194176
 }
