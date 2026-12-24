@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 19:50",
+ "packVersion": "2026-12-24 20:29",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,13 +17,13 @@
  "news": [
   {
    "date": "24 décembre 2026",
-   "title": "First Aid marche aussi pour les PNJ",
-   "text": "Les PNJ saignent, se cassent un membre, s'infectent et s'évanouissent comme toi. Ils se soignent avec le bon objet, le médecin s'occupe d'abord des mourants, et tu peux les soigner toi-même."
+   "title": "PlayerRevive retiré : un seul système pour les blessés à terre",
+   "text": "Ragdollified Player Revive s'occupe maintenant de tout, pour les joueurs comme pour les PNJ. À 0 PV on reste 60 secondes à terre ; un autre joueur ou un médecin relève le blessé en 5 secondes. Pendant les 2 minutes qui suivent, un nouveau coup mortel tue vraiment. Les blessures mortelles de First Aid mettent aussi à terre. /kill tue toujours."
   },
   {
    "date": "24 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Ajoutés : Better looting, Fragmentum, Loot journal, Mindful Darkness, Sac à dos (mod fait maison), Weight. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+   "text": "Ajoutés : Better looting, Fragmentum, Loot journal, Mindful Darkness, Sac à dos (mod fait maison), Weight. Retirés : Player Revive. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
    "date": "23 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "24 décembre 2026",
+   "title": "First Aid marche aussi pour les PNJ",
+   "text": "Les PNJ saignent, se cassent un membre, s'infectent et s'évanouissent comme toi. Ils se soignent avec le bon objet, le médecin s'occupe d'abord des mourants, et tu peux les soigner toi-même."
   },
   {
    "date": "24 décembre 2026",
@@ -748,8 +753,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/5c27e308fd45.zip",
-  "sha1": "5c27e308fd4592465f5066414bc3f6977e4efc22"
+  "url": "overrides/0c945cb0189f.zip",
+  "sha1": "0c945cb0189fd1ac528c585fae4be19e244a46d0"
  },
  "files": [
   {
@@ -772,9 +777,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/e594da6a45d1-aiguardian-1.0.0.jar",
-   "sha1": "e594da6a45d19e8aebce4064148ebaf802de46ac",
-   "size": 40989053
+   "url": "mods/2d1b57f08c21-aiguardian-1.0.0.jar",
+   "sha1": "2d1b57f08c21b95c812dd7c9bceff07f91aeb012",
+   "size": 40989730
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1060,8 +1065,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/b980fa5243a6-infectes-1.0.0.jar",
-   "sha1": "b980fa5243a62dd04e0c19a124d15463c92b3d91",
+   "url": "mods/7808d9b9df24-infectes-1.0.0.jar",
+   "sha1": "7808d9b9df24c882cef8d4b826336eab599ab656",
    "size": 524831
   },
   {
@@ -1197,12 +1202,6 @@
    "size": 181437
   },
   {
-   "path": "mods/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
-   "url": "https://edge.forgecdn.net/files/6048/921/PlayerRevive_FORGE_v2.0.31_mc1.20.1.jar",
-   "sha1": "84c039f20b8f048c835c429c2c4a9fd82a5e65f6",
-   "size": 5298162
-  },
-  {
    "path": "mods/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
    "url": "https://edge.forgecdn.net/files/5015/286/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
    "sha1": "6ccb76043763f929a11f1857a57b41bb70ab7512",
@@ -1240,8 +1239,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/5f2dbbc8107b-sacados-1.0.0.jar",
-   "sha1": "5f2dbbc8107bd3629a9b34544dbaf60356ad0e95",
+   "url": "mods/aec2fed805bc-sacados-1.0.0.jar",
+   "sha1": "aec2fed805bc682ecbaddca1766d88906d824c03",
    "size": 218037
   },
   {
@@ -1455,6 +1454,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "a4c070418b44fa5cbae45a3ed27991562c3a1eda",
+ "launcherSha1": "4dee20c7f4666bdbea8b8f8e8055873a2e20195e",
  "launcherSize": 6194176
 }
