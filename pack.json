@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 01:19",
+ "packVersion": "2026-12-24 04:29",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -737,9 +737,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/61f748e9523d-aiguardian-1.0.0.jar",
-   "sha1": "61f748e9523d4bd8d6b7802b374b11b52bf33317",
-   "size": 40961588
+   "url": "mods/6e601b58482d-aiguardian-1.0.0.jar",
+   "sha1": "6e601b58482d09d4ea19a41b61c9e393d3ead344",
+   "size": 40959046
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1013,9 +1013,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/064eed9679f5-infectes-1.0.0.jar",
-   "sha1": "064eed9679f5daa65a1072b5cf599df68bbbb476",
-   "size": 590852
+   "url": "mods/56042f985455-infectes-1.0.0.jar",
+   "sha1": "56042f985455e628278182d1839d1ac193301528",
+   "size": 524831
   },
   {
    "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
@@ -1384,6 +1384,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "ef09aede739fba9ef0b167c84186055485cca933",
+ "launcherSha1": "d839ad9f385f99d285a26c068ee077ee349c8ae9",
  "launcherSize": 6193152
 }
