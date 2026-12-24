@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 13:18",
+ "packVersion": "2026-12-24 14:21",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,13 +17,13 @@
  "news": [
   {
    "date": "24 décembre 2026",
-   "title": "Un mode pour les petits PC",
-   "text": "À la première installation, le launcher choisit la qualité qui convient à votre PC. « Basse » allège maintenant aussi la pluie, le sang, les corps au sol et les échos des sons. Déjà installé ? Réglages, Qualité graphique, Basse."
+   "title": "Ramassage, sac à dos et inventaire",
+   "text": "Les objets au sol s'affichent dans une liste : Y pour en prendre un, Y maintenu pour tout prendre. Nouveau sac à dos de 36 cases, touche B : il passe devant vous et s'ouvre à droite, comme l'inventaire. Les anciens sacs sont remplacés avec leur contenu. Les menus sont sombres."
   },
   {
    "date": "24 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+   "text": "Ajoutés : Better looting, Fragmentum, Loot journal, Mindful Darkness. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
    "date": "23 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "24 décembre 2026",
+   "title": "Un mode pour les petits PC",
+   "text": "À la première installation, le launcher choisit la qualité qui convient à votre PC. « Basse » allège maintenant aussi la pluie, le sang, les corps au sol et les échos des sons. Déjà installé ? Réglages, Qualité graphique, Basse."
   },
   {
    "date": "23 décembre 2026",
@@ -713,8 +718,8 @@
   }
  ],
  "overrides": {
-  "url": "overrides/bcfde2fa16bd.zip",
-  "sha1": "bcfde2fa16bd6f7d51b84d52864edf76e4d49c44"
+  "url": "overrides/fdbdb8a03d62.zip",
+  "sha1": "fdbdb8a03d627d4da3aeeda600c52e866a3638ab"
  },
  "files": [
   {
@@ -737,9 +742,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/3ae04c0cb5b3-aiguardian-1.0.0.jar",
-   "sha1": "3ae04c0cb5b365126ded3e33298388d37d801418",
-   "size": 40959554
+   "url": "mods/fce8b48606e9-aiguardian-1.0.0.jar",
+   "sha1": "fce8b48606e94fa5ef83f7824e04c049480d6487",
+   "size": 41044877
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -812,6 +817,12 @@
    "url": "https://edge.forgecdn.net/files/5086/469/BadMobs-1.20.1-19.0.4.jar",
    "sha1": "100f29f6c425688bcbd77d1a3b99b12e18f019cd",
    "size": 10425
+  },
+  {
+   "path": "mods/better_looting-1.20.1-forge-2.1.2.jar",
+   "url": "https://cdn.modrinth.com/data/VnAmlDaU/versions/qpE3JR9A/better_looting-1.20.1-forge-2.1.2.jar",
+   "sha1": "5ac0fb7515e55f12ee9356b8f117887af04b27e5",
+   "size": 2090728
   },
   {
    "path": "mods/bettercombat-forge-1.9.0+1.20.1.jar",
@@ -976,6 +987,12 @@
    "size": 3574595
   },
   {
+   "path": "mods/fragmentum-5.6.0+1.20.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/49C5QgTK/versions/J9xiBCRi/fragmentum-5.6.0%2B1.20.1-forge.jar",
+   "sha1": "805bfa2440af5efd09bdb5396da3002f780a5e52",
+   "size": 8855301
+  },
+  {
    "path": "mods/framework-forge-1.20.1-0.8.0.jar",
    "url": "https://edge.forgecdn.net/files/7573/740/framework-forge-1.20.1-0.8.0.jar",
    "sha1": "27347879f8760a7bc0b4bd71977abc50e498811c",
@@ -1013,8 +1030,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/5cbf68252c2d-infectes-1.0.0.jar",
-   "sha1": "5cbf68252c2d5ffe03708c7b9363110526a166c0",
+   "url": "mods/05d2b064df4c-infectes-1.0.0.jar",
+   "sha1": "05d2b064df4ceafd99e7b01a632856e56f222496",
    "size": 524831
   },
   {
@@ -1048,6 +1065,12 @@
    "size": 67141
   },
   {
+   "path": "mods/loot_journal-7.1.0+1.20.1-forge.jar",
+   "url": "https://cdn.modrinth.com/data/OJ6ZYz5L/versions/xMIA5BZg/loot_journal-7.1.0%2B1.20.1-forge.jar",
+   "sha1": "a756c9ca681180b83449555eaff37c2a41a3513f",
+   "size": 593820
+  },
+  {
    "path": "mods/lradd-1.20.1-0.3.0.jar",
    "url": "https://edge.forgecdn.net/files/6597/881/lradd-1.20.1-0.3.0.jar",
    "sha1": "3a3bd40a41cbabe8ae2b124ba6d53f54e42e330e",
@@ -1070,6 +1093,12 @@
    "url": "https://edge.forgecdn.net/files/10459/375/mezz_config-1.20.1-forge-0.7.6.jar",
    "sha1": "e41e9c7399c6ea24e3766f7c9f33f6e0711e2783",
    "size": 386918
+  },
+  {
+   "path": "mods/MindfulDarkness-v8.0.3-1.20.1-Forge.jar",
+   "url": "https://cdn.modrinth.com/data/pzCY6C3e/versions/rJocjNjf/MindfulDarkness-v8.0.3-1.20.1-Forge.jar",
+   "sha1": "8258fc2e01fe3180fa58a100d604fe20cab4d3f8",
+   "size": 101975
   },
   {
    "path": "mods/mobplayeranimator-forge-1.20.1-1.3.3-all.jar",
