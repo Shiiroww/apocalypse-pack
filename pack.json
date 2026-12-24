@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 15:52",
+ "packVersion": "2026-12-24 16:08",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "24 décembre 2026",
-   "title": "Trois sacs à dos, portés dans le dos",
-   "text": "Sacoche, sac de randonnée ou gros sac militaire : 18, 36 ou 54 cases. Le sac se met dans l'emplacement du dos. B l'ouvre, accroupi + B le pose au sol, accroupi + clic droit le reprend. Tout le monde peut ouvrir un sac posé. À la mort, il reste par terre avec tout dedans : retournez le chercher. Les anciens sacs sont remplacés avec leur contenu."
+   "title": "Voler dans le sac d'un autre joueur",
+   "text": "Mod fait maison. Dans le dos d'un joueur, tout près, clic droit la main vide : son sac s'ouvre et on peut se servir. S'il s'éloigne de plus de 3 blocs, le sac se ferme. Il peut entendre le bruit du cuir. Impossible sur un joueur à terre."
   },
   {
    "date": "24 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "24 décembre 2026",
+   "title": "Trois sacs à dos, portés dans le dos",
+   "text": "Sacoche, sac de randonnée ou gros sac militaire : 18, 36 ou 54 cases. Le sac se met dans l'emplacement du dos. B l'ouvre, accroupi + B le pose au sol, accroupi + clic droit le reprend. Tout le monde peut ouvrir un sac posé. À la mort, il reste par terre avec tout dedans : retournez le chercher. Les anciens sacs sont remplacés avec leur contenu."
   },
   {
    "date": "24 décembre 2026",
@@ -747,8 +752,8 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/cc2d3eff0566-aiguardian-1.0.0.jar",
-   "sha1": "cc2d3eff056607d6242edfbeff8d9d0073b4af32",
+   "url": "mods/8b3225fef1a4-aiguardian-1.0.0.jar",
+   "sha1": "8b3225fef1a4369fa04006fb79db036df43c3111",
    "size": 40985290
   },
   {
@@ -1035,8 +1040,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/4e70f41430c3-infectes-1.0.0.jar",
-   "sha1": "4e70f41430c3dae9de76d97adbc3413021b8c551",
+   "url": "mods/8a58e0b43d81-infectes-1.0.0.jar",
+   "sha1": "8a58e0b43d813d4bc9167526eaf2eabae922865e",
    "size": 524831
   },
   {
@@ -1215,9 +1220,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/ae1ce83650fd-sacados-1.0.0.jar",
-   "sha1": "ae1ce83650fdc60feac3b59cb45b12702c60414c",
-   "size": 211277
+   "url": "mods/99b8e81231e8-sacados-1.0.0.jar",
+   "sha1": "99b8e81231e8258f967cf1b5f4754922762a7fb3",
+   "size": 214142
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
