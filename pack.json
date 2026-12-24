@@ -1,10 +1,10 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 00:57",
+ "packVersion": "2026-12-24 01:19",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
- "launcherNotes": "L'écran du lampadaire s'affiche pendant le téléchargement et pendant le chargement de Minecraft, à la place de l'écran de Forge.",
+ "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
  "minecraft": "1.20.1",
  "forge": "47.4.28",
  "forgeInstaller": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
@@ -16,9 +16,9 @@
  },
  "news": [
   {
-   "date": "23 décembre 2026",
-   "title": "Tous les infectés viennent au bruit",
-   "text": "Le Hurleur, le Gonflé, le Guetteur et la Brute entendent maintenant comme l'Aveugle : un tir, une explosion, une porte, un bloc cassé, une course ou une voix les attire. Les tirs des gardes de la base aussi."
+   "date": "24 décembre 2026",
+   "title": "Un mode pour les petits PC",
+   "text": "À la première installation, le launcher choisit la qualité qui convient à votre PC. « Basse » allège maintenant aussi la pluie, le sang, les corps au sol et les échos des sons. Déjà installé ? Réglages, Qualité graphique, Basse."
   },
   {
    "date": "24 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "23 décembre 2026",
+   "title": "Tous les infectés viennent au bruit",
+   "text": "Le Hurleur, le Gonflé, le Guetteur et la Brute entendent maintenant comme l'Aveugle : un tir, une explosion, une porte, un bloc cassé, une course ou une voix les attire. Les tirs des gardes de la base aussi."
   },
   {
    "date": "23 décembre 2026",
@@ -1379,6 +1384,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "0de40fb47df08eea3a69b4fe78779f99d6c09fb8",
- "launcherSize": 6190080
+ "launcherSha1": "ef09aede739fba9ef0b167c84186055485cca933",
+ "launcherSize": 6193152
 }
