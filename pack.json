@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 18:33",
+ "packVersion": "2026-12-24 19:36",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "24 décembre 2026",
-   "title": "Ce que tu portes pèse",
-   "text": "Chaque objet a un poids, y compris ce qui est dans le sac à dos. Trop chargé, tu marches moins vite. Plus le sac est grand, mieux il répartit la charge. Ton poids s'affiche en bas à gauche."
+   "title": "First Aid marche aussi pour les PNJ",
+   "text": "Les PNJ saignent, se cassent un membre, s'infectent et s'évanouissent comme toi. Ils se soignent avec le bon objet, le médecin s'occupe d'abord des mourants, et tu peux les soigner toi-même."
   },
   {
    "date": "24 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "24 décembre 2026",
+   "title": "Ce que tu portes pèse",
+   "text": "Chaque objet a un poids, y compris ce qui est dans le sac à dos. Trop chargé, tu marches moins vite. Plus le sac est grand, mieux il répartit la charge. Ton poids s'affiche en bas à gauche."
   },
   {
    "date": "24 décembre 2026",
@@ -767,9 +772,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/a637cbfbb5d4-aiguardian-1.0.0.jar",
-   "sha1": "a637cbfbb5d49a4f01f87bb315e00216749cfc22",
-   "size": 40983932
+   "url": "mods/102ee2e7dc60-aiguardian-1.0.0.jar",
+   "sha1": "102ee2e7dc60842ca3a697edf4bd46e962a6ee04",
+   "size": 40989057
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1055,8 +1060,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/ac70375ff995-infectes-1.0.0.jar",
-   "sha1": "ac70375ff995fd5f26ad3503b0585876d53e3426",
+   "url": "mods/1bb524bdefc2-infectes-1.0.0.jar",
+   "sha1": "1bb524bdefc20e6acd3da5ce2a0b66e8c8849e08",
    "size": 524831
   },
   {
@@ -1235,9 +1240,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/2d2176988964-sacados-1.0.0.jar",
-   "sha1": "2d2176988964e833fa1a8bbb4382585930a61332",
-   "size": 218037
+   "url": "mods/059317295a42-sacados-1.0.0.jar",
+   "sha1": "059317295a420a7f1d3d490a33f4baddd5855f80",
+   "size": 218038
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
