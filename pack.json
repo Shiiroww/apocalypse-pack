@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 19:36",
+ "packVersion": "2026-12-24 19:50",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -772,9 +772,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/102ee2e7dc60-aiguardian-1.0.0.jar",
-   "sha1": "102ee2e7dc60842ca3a697edf4bd46e962a6ee04",
-   "size": 40989057
+   "url": "mods/e594da6a45d1-aiguardian-1.0.0.jar",
+   "sha1": "e594da6a45d19e8aebce4064148ebaf802de46ac",
+   "size": 40989053
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1060,8 +1060,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/1bb524bdefc2-infectes-1.0.0.jar",
-   "sha1": "1bb524bdefc20e6acd3da5ce2a0b66e8c8849e08",
+   "url": "mods/b980fa5243a6-infectes-1.0.0.jar",
+   "sha1": "b980fa5243a62dd04e0c19a124d15463c92b3d91",
    "size": 524831
   },
   {
@@ -1240,9 +1240,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/059317295a42-sacados-1.0.0.jar",
-   "sha1": "059317295a420a7f1d3d490a33f4baddd5855f80",
-   "size": 218038
+   "url": "mods/5f2dbbc8107b-sacados-1.0.0.jar",
+   "sha1": "5f2dbbc8107bd3629a9b34544dbaf60356ad0e95",
+   "size": 218037
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
