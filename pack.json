@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 15:27",
+ "packVersion": "2026-12-24 15:52",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,13 +17,13 @@
  "news": [
   {
    "date": "24 décembre 2026",
-   "title": "Ramassage, sac à dos et inventaire",
-   "text": "Les objets au sol s'affichent dans une liste : Y pour en prendre un, Y maintenu pour tout prendre. Nouveau sac à dos de 36 cases, touche B : il passe devant vous et s'ouvre à droite, comme l'inventaire. Les anciens sacs sont remplacés avec leur contenu. Les menus sont sombres."
+   "title": "Trois sacs à dos, portés dans le dos",
+   "text": "Sacoche, sac de randonnée ou gros sac militaire : 18, 36 ou 54 cases. Le sac se met dans l'emplacement du dos. B l'ouvre, accroupi + B le pose au sol, accroupi + clic droit le reprend. Tout le monde peut ouvrir un sac posé. À la mort, il reste par terre avec tout dedans : retournez le chercher. Les anciens sacs sont remplacés avec leur contenu."
   },
   {
    "date": "24 décembre 2026",
    "title": "Mise à jour des mods",
-   "text": "Ajoutés : Better looting, Fragmentum, Loot journal, Mindful Darkness. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+   "text": "Ajoutés : Better looting, Fragmentum, Loot journal, Mindful Darkness, Sac à dos (mod fait maison). Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
    "date": "23 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "24 décembre 2026",
+   "title": "Ramassage, sac à dos et inventaire",
+   "text": "Les objets au sol s'affichent dans une liste : Y pour en prendre un, Y maintenu pour tout prendre. Nouveau sac à dos de 36 cases, touche B : il passe devant vous et s'ouvre à droite, comme l'inventaire. Les anciens sacs sont remplacés avec leur contenu. Les menus sont sombres."
   },
   {
    "date": "24 décembre 2026",
@@ -742,9 +747,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/9aba5c741d27-aiguardian-1.0.0.jar",
-   "sha1": "9aba5c741d27eb20595ab270a0d522622620dae9",
-   "size": 41048257
+   "url": "mods/cc2d3eff0566-aiguardian-1.0.0.jar",
+   "sha1": "cc2d3eff056607d6242edfbeff8d9d0073b4af32",
+   "size": 40985290
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1030,8 +1035,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/273eea1442c9-infectes-1.0.0.jar",
-   "sha1": "273eea1442c92e517a2ab0398f9389181bb2aaaf",
+   "url": "mods/4e70f41430c3-infectes-1.0.0.jar",
+   "sha1": "4e70f41430c3dae9de76d97adbc3413021b8c551",
    "size": 524831
   },
   {
@@ -1207,6 +1212,12 @@
    "url": "https://edge.forgecdn.net/files/9603/613/ragdollifiedpr-forge-1.20.1-0.1.7-BETA.jar",
    "sha1": "ee0183089b55137a741c44703298897cb0b1c2b3",
    "size": 165743
+  },
+  {
+   "path": "mods/sacados-1.0.0.jar",
+   "url": "mods/ae1ce83650fd-sacados-1.0.0.jar",
+   "sha1": "ae1ce83650fdc60feac3b59cb45b12702c60414c",
+   "size": 211277
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
