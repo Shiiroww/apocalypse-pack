@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 16:08",
+ "packVersion": "2026-12-24 16:18",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "24 décembre 2026",
-   "title": "Voler dans le sac d'un autre joueur",
-   "text": "Mod fait maison. Dans le dos d'un joueur, tout près, clic droit la main vide : son sac s'ouvre et on peut se servir. S'il s'éloigne de plus de 3 blocs, le sac se ferme. Il peut entendre le bruit du cuir. Impossible sur un joueur à terre."
+   "title": "Les PNJ ne se collent plus aux portes fermées",
+   "text": "Devant une porte qu'il n'a pas le droit d'ouvrir (quarantaine, monstres derrière), un PNJ s'arrête à un pas et attend, au lieu d'entrer dans la porte."
   },
   {
    "date": "24 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "19 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "24 décembre 2026",
+   "title": "Voler dans le sac d'un autre joueur",
+   "text": "Mod fait maison. Dans le dos d'un joueur, tout près, clic droit la main vide : son sac s'ouvre et on peut se servir. S'il s'éloigne de plus de 3 blocs, le sac se ferme. Il peut entendre le bruit du cuir. Impossible sur un joueur à terre."
   },
   {
    "date": "24 décembre 2026",
@@ -752,9 +757,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/8b3225fef1a4-aiguardian-1.0.0.jar",
-   "sha1": "8b3225fef1a4369fa04006fb79db036df43c3111",
-   "size": 40985290
+   "url": "mods/62e4deca208e-aiguardian-1.0.0.jar",
+   "sha1": "62e4deca208e682d2e84b06f149aa4cb4cf828ef",
+   "size": 40986122
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1040,8 +1045,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/8a58e0b43d81-infectes-1.0.0.jar",
-   "sha1": "8a58e0b43d813d4bc9167526eaf2eabae922865e",
+   "url": "mods/75f997ebfda6-infectes-1.0.0.jar",
+   "sha1": "75f997ebfda674447b3559303e2b5f2d40991351",
    "size": 524831
   },
   {
@@ -1220,8 +1225,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/99b8e81231e8-sacados-1.0.0.jar",
-   "sha1": "99b8e81231e8258f967cf1b5f4754922762a7fb3",
+   "url": "mods/d24265fd0f8a-sacados-1.0.0.jar",
+   "sha1": "d24265fd0f8a510705f47d0e277cbbcbaac8b05c",
    "size": 214142
   },
   {
