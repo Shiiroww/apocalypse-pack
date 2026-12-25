@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 13:13",
+ "packVersion": "2026-12-25 13:46",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "25 décembre 2026",
-   "title": "La base va chercher ce qui lui manque",
-   "text": "Plus de nourriture, d'eau, de soins, d'armes ou de fer, et rien pour en fabriquer ? La base envoie quelqu'un fouiller dehors, puis il range tout au coffre. Il part de jour, hors alerte, et des gardes restent. Le Bridge dit qui est sorti, ou pourquoi personne ne part."
+   "title": "La base gère son courant, sa recherche et ses lits",
+   "text": "Un générateur à sec ou abîmé, un panneau sale : quelqu'un s'en occupe, ou part chercher du carburant. La recherche avance à l'établi, et la base va chercher les pièces qui manquent. Il manque un lit ? Un habitant en fabrique un et le pose le long d'un mur, sous un toit. Tout se suit au Bridge, page « Plan de la base »."
   },
   {
    "date": "25 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "La base va chercher ce qui lui manque",
+   "text": "Plus de nourriture, d'eau, de soins, d'armes ou de fer, et rien pour en fabriquer ? La base envoie quelqu'un fouiller dehors, puis il range tout au coffre. Il part de jour, hors alerte, et des gardes restent. Le Bridge dit qui est sorti, ou pourquoi personne ne part."
   },
   {
    "date": "25 décembre 2026",
@@ -852,9 +857,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/380fae19b557-aiguardian-1.0.0.jar",
-   "sha1": "380fae19b5576e43d35cef999c8a6a19db0120de",
-   "size": 42211536
+   "url": "mods/6354cdd42606-aiguardian-1.0.0.jar",
+   "sha1": "6354cdd426063b73eb5a20070eeae6cbbb698037",
+   "size": 42219226
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1140,9 +1145,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/10a1eeafd29c-infectes-1.0.0.jar",
-   "sha1": "10a1eeafd29cbc2ef6650685ccc1d4ab39b854ac",
-   "size": 800298
+   "url": "mods/a1b14b62f954-infectes-1.0.0.jar",
+   "sha1": "a1b14b62f954500553e449f56ec7046ef433d672",
+   "size": 800299
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1326,9 +1331,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/5c5973f285cf-sacados-1.0.0.jar",
-   "sha1": "5c5973f285cff39427dcdb3e4a9cde7bc28431ce",
-   "size": 314366
+   "url": "mods/f19ef92727c9-sacados-1.0.0.jar",
+   "sha1": "f19ef92727c9f8f4a536f9fc447cbf1ad8633165",
+   "size": 314367
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
