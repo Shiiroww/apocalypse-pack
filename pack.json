@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 03:02",
+ "packVersion": "2026-12-25 03:17",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "25 décembre 2026",
-   "title": "Les objets tombent à plat",
-   "text": "Un objet jeté tombe et reste couché par terre, au lieu de flotter en tournant. Les armes aussi. On ramasse toujours avec Y."
+   "title": "L'IA ne sait que ce que la base a vu",
+   "text": "Si tu meurs sans témoin, l'IA ne le sait pas. Elle le comprend en voyant ton zombie, ou le suppose si une horde t'a rejoint et que personne ne t'a revu pendant dix minutes. Les joueurs vus morts comptent dans le bilan d'un siège. Un vol n'est découvert que s'il reste quelqu'un pour voir le coffre. Et un verrou posé contre une attaque ne bloque plus les gens de la base quand la porte est sûre."
   },
   {
    "date": "25 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "Les objets tombent à plat",
+   "text": "Un objet jeté tombe et reste couché par terre, au lieu de flotter en tournant. Les armes aussi. On ramasse toujours avec Y."
   },
   {
    "date": "25 décembre 2026",
@@ -802,9 +807,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/025d49407144-aiguardian-1.0.0.jar",
-   "sha1": "025d4940714488a9e1212feb3e5b74774c98993b",
-   "size": 41014796
+   "url": "mods/6b9733245346-aiguardian-1.0.0.jar",
+   "sha1": "6b9733245346973ceac688fdc0778f496c70c47b",
+   "size": 41016367
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1090,9 +1095,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/bc1dde8039ca-infectes-1.0.0.jar",
-   "sha1": "bc1dde8039cab57142ea5a06e8eedf95612ab5fd",
-   "size": 524830
+   "url": "mods/0b55e301ee2e-infectes-1.0.0.jar",
+   "sha1": "0b55e301ee2eef16ae912d2ca22c00c809a88ea0",
+   "size": 524831
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1276,8 +1281,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/b7a6fada843a-sacados-1.0.0.jar",
-   "sha1": "b7a6fada843af06a972afeebe48dec63e67ad49f",
+   "url": "mods/f0067f324aa6-sacados-1.0.0.jar",
+   "sha1": "f0067f324aa6da1e66e0446776c260029ed3544a",
    "size": 237735
   },
   {
