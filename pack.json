@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 03:58",
+ "packVersion": "2026-12-25 04:07",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le launcher a ses sons : ambiance de rue en ruine, boutons, départ du jeu. Muet en haut à droite, volume dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "25 décembre 2026",
-   "title": "Le talkie répond à chaque fois",
-   "text": "La base répondait une fois puis se taisait : c'est réparé, et elle répond plus vite. Ta phrase part dès que tu relâches le talkie. Si tu écris avec un talkie mal réglé, il te donne la bonne fréquence."
+   "title": "Code rouge et habitants reconnus",
+   "text": "Rejoins la base avec l'IA : elle et ses gardes te reconnaissent. Un inconnu dehors est prié de partir. Dans les bâtiments, c'est code rouge : dix secondes pour sortir ou se rendre, puis les gardes tirent. La touche pour se rendre s'affiche en bas de l'écran."
   },
   {
    "date": "25 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "Le talkie répond à chaque fois",
+   "text": "La base répondait une fois puis se taisait : c'est réparé, et elle répond plus vite. Ta phrase part dès que tu relâches le talkie. Si tu écris avec un talkie mal réglé, il te donne la bonne fréquence."
   },
   {
    "date": "25 décembre 2026",
@@ -817,9 +822,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/53be0e9d5ae7-aiguardian-1.0.0.jar",
-   "sha1": "53be0e9d5ae7e93254166cbbc8a05f5059b5dc21",
-   "size": 41021341
+   "url": "mods/36de9aee5399-aiguardian-1.0.0.jar",
+   "sha1": "36de9aee5399c21814b713c12308cec8d248b8bf",
+   "size": 41026059
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1105,9 +1110,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/eb752261fb40-infectes-1.0.0.jar",
-   "sha1": "eb752261fb40eeb7ed28360ed7edfc4c20d28f65",
-   "size": 524831
+   "url": "mods/eeeeac20b44e-infectes-1.0.0.jar",
+   "sha1": "eeeeac20b44e0556c7cf7d6027d69888af1becc3",
+   "size": 524830
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1291,8 +1296,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/2f9610380287-sacados-1.0.0.jar",
-   "sha1": "2f961038028786f10cee100d9745b1ae83ca9175",
+   "url": "mods/61b31f9e7b60-sacados-1.0.0.jar",
+   "sha1": "61b31f9e7b60545e88b6639c4379ba597cdf123e",
    "size": 314366
   },
   {
