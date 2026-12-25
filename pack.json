@@ -1,10 +1,10 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 04:07",
+ "packVersion": "2026-12-25 04:11",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
- "launcherNotes": "Le launcher a ses sons : ambiance de rue en ruine, boutons, départ du jeu. Muet en haut à droite, volume dans les Réglages.",
+ "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
  "minecraft": "1.20.1",
  "forge": "47.4.28",
  "forgeInstaller": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
@@ -49,6 +49,11 @@
    "date": "25 décembre 2026",
    "title": "Le talkie répond à chaque fois",
    "text": "La base répondait une fois puis se taisait : c'est réparé, et elle répond plus vite. Ta phrase part dès que tu relâches le talkie. Si tu écris avec un talkie mal réglé, il te donne la bonne fréquence."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "Les mêmes sons partout",
+   "text": "Les boutons du launcher et ceux du jeu ont maintenant le même son, au survol et au clic. L'intro du launcher a aussi de nouveaux sons, et son volume démarre à 20 %."
   },
   {
    "date": "25 décembre 2026",
@@ -822,9 +827,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/36de9aee5399-aiguardian-1.0.0.jar",
-   "sha1": "36de9aee5399c21814b713c12308cec8d248b8bf",
-   "size": 41026059
+   "url": "mods/922bf5093a0d-aiguardian-1.0.0.jar",
+   "sha1": "922bf5093a0d77c07daf7b2016d7e61599e25561",
+   "size": 41035386
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1110,9 +1115,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/eeeeac20b44e-infectes-1.0.0.jar",
-   "sha1": "eeeeac20b44e0556c7cf7d6027d69888af1becc3",
-   "size": 524830
+   "url": "mods/9c601dbe0a75-infectes-1.0.0.jar",
+   "sha1": "9c601dbe0a75fe98183f816d61274e84570f5d54",
+   "size": 524831
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1296,9 +1301,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/61b31f9e7b60-sacados-1.0.0.jar",
-   "sha1": "61b31f9e7b60545e88b6639c4379ba597cdf123e",
-   "size": 314366
+   "url": "mods/f7a7abb3ac24-sacados-1.0.0.jar",
+   "sha1": "f7a7abb3ac2401061e3b776cb9e9a591bfd807d5",
+   "size": 314367
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
@@ -1511,6 +1516,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "c58456e645e6a0ff4c2db09ad52eb1fa2a867326",
- "launcherSize": 6664192
+ "launcherSha1": "b446bcbd234b1a5deee1a240392601c074b6e7ff",
+ "launcherSize": 6695936
 }
