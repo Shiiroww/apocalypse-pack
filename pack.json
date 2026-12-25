@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-24 20:29",
+ "packVersion": "2026-12-25 01:28",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,8 +17,13 @@
  "news": [
   {
    "date": "24 décembre 2026",
-   "title": "PlayerRevive retiré : un seul système pour les blessés à terre",
-   "text": "Ragdollified Player Revive s'occupe maintenant de tout, pour les joueurs comme pour les PNJ. À 0 PV on reste 60 secondes à terre ; un autre joueur ou un médecin relève le blessé en 5 secondes. Pendant les 2 minutes qui suivent, un nouveau coup mortel tue vraiment. Les blessures mortelles de First Aid mettent aussi à terre. /kill tue toujours."
+   "title": "Des bases qui tiennent un siège",
+   "text": "Chaque garde a sa place et la garde. Les autres soignent, apportent des munitions et réparent les portes. Les PNJ s'endurcissent à chaque siège, et la horde dépend du nombre de défenseurs. Seuls les gardes et les éclaireurs sont armés, tant qu'il reste un garde. Les PNJ savent aussi pousser, fermer et déverrouiller les portes. Leurs blessures comptent maintenant partie par partie : une balle dans la tête tue, deux jambes cassées font ramper, et le médecin soigne la partie touchée."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
   {
    "date": "24 décembre 2026",
@@ -41,14 +46,14 @@
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
-   "date": "19 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+   "date": "24 décembre 2026",
+   "title": "PlayerRevive retiré : un seul système pour les blessés à terre",
+   "text": "Ragdollified Player Revive s'occupe maintenant de tout, pour les joueurs comme pour les PNJ. À 0 PV on reste 60 secondes à terre ; un autre joueur ou un médecin relève le blessé en 5 secondes. Pendant les 2 minutes qui suivent, un nouveau coup mortel tue vraiment. Les blessures mortelles de First Aid mettent aussi à terre. /kill tue toujours."
   },
   {
    "date": "24 décembre 2026",
    "title": "First Aid marche aussi pour les PNJ",
-   "text": "Les PNJ saignent, se cassent un membre, s'infectent et s'évanouissent comme toi. Ils se soignent avec le bon objet, le médecin s'occupe d'abord des mourants, et tu peux les soigner toi-même."
+   "text": "Les PNJ saignent, se cassent un membre, s'infectent et s'évanouissent comme toi. Ils se soignent avec le bon objet, le médecin s'occupe d'abord des mourants, et tu peux les soigner toi-même. Chaque partie du corps compte : un PNJ touché à la tête ou au torse se sait en danger de mort et se replie, même si sa barre de vie paraît pleine."
   },
   {
    "date": "24 décembre 2026",
@@ -777,9 +782,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/2d1b57f08c21-aiguardian-1.0.0.jar",
-   "sha1": "2d1b57f08c21b95c812dd7c9bceff07f91aeb012",
-   "size": 40989730
+   "url": "mods/96ea50073b4a-aiguardian-1.0.0.jar",
+   "sha1": "96ea50073b4adb0f246ed84966c6fc2ad96a08fc",
+   "size": 41003234
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1065,8 +1070,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/7808d9b9df24-infectes-1.0.0.jar",
-   "sha1": "7808d9b9df24c882cef8d4b826336eab599ab656",
+   "url": "mods/720cffbfdd32-infectes-1.0.0.jar",
+   "sha1": "720cffbfdd32fa77fc965f04528650055c262003",
    "size": 524831
   },
   {
@@ -1239,8 +1244,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/aec2fed805bc-sacados-1.0.0.jar",
-   "sha1": "aec2fed805bc682ecbaddca1766d88906d824c03",
+   "url": "mods/4fab5e1fc38f-sacados-1.0.0.jar",
+   "sha1": "4fab5e1fc38f6c62a39c222b1e771152b262b61a",
    "size": 218037
   },
   {
