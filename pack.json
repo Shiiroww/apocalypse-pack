@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 03:56",
+ "packVersion": "2026-12-25 03:58",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le launcher a ses sons : ambiance de rue en ruine, boutons, départ du jeu. Muet en haut à droite, volume dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "25 décembre 2026",
-   "title": "Ramasser en visant",
-   "text": "Tu peux prendre un objet au sol en le visant, avec la même touche, tant qu'il est à portée de main et qu'aucun mur ne le cache. Le ramassage de ce qui est à tes pieds ne change pas."
+   "title": "Le talkie répond à chaque fois",
+   "text": "La base répondait une fois puis se taisait : c'est réparé, et elle répond plus vite. Ta phrase part dès que tu relâches le talkie. Si tu écris avec un talkie mal réglé, il te donne la bonne fréquence."
   },
   {
    "date": "25 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "Ramasser en visant",
+   "text": "Tu peux prendre un objet au sol en le visant, avec la même touche, tant qu'il est à portée de main et qu'aucun mur ne le cache. Le ramassage de ce qui est à tes pieds ne change pas."
   },
   {
    "date": "25 décembre 2026",
@@ -812,9 +817,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/6bbddb34ccf1-aiguardian-1.0.0.jar",
-   "sha1": "6bbddb34ccf16cbe738e3c69ef6d35302b3b2c6d",
-   "size": 41021108
+   "url": "mods/53be0e9d5ae7-aiguardian-1.0.0.jar",
+   "sha1": "53be0e9d5ae7e93254166cbbc8a05f5059b5dc21",
+   "size": 41021341
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1100,9 +1105,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/0f335fcfe845-infectes-1.0.0.jar",
-   "sha1": "0f335fcfe8454d3c36788783d98461506d8640bf",
-   "size": 524830
+   "url": "mods/eb752261fb40-infectes-1.0.0.jar",
+   "sha1": "eb752261fb40eeb7ed28360ed7edfc4c20d28f65",
+   "size": 524831
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1286,8 +1291,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/582131222295-sacados-1.0.0.jar",
-   "sha1": "582131222295604f0791ed9d382224ab17376f22",
+   "url": "mods/2f9610380287-sacados-1.0.0.jar",
+   "sha1": "2f961038028786f10cee100d9745b1ae83ca9175",
    "size": 314366
   },
   {
