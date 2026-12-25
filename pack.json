@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 12:40",
+ "packVersion": "2026-12-25 12:52",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -47,6 +47,11 @@
   },
   {
    "date": "25 décembre 2026",
+   "title": "Des portes qui pèsent leur poids",
+   "text": "Chaque porte de la base a son nouveau son : lourd pour les grosses portes blindées, le garage et le portail, plus sec pour les petites. Les coups des infectés sur ces portes s'entendent aussi. Le générateur tourne enfin pour de vrai. Dans le launcher, l'intro et le bouton Jouer ont changé de sons."
+  },
+  {
+   "date": "25 décembre 2026",
    "title": "La base a un plan",
    "text": "La base se gère elle-même : portes abîmées, armes, gardes, nourriture, eau et soins. Elle repère ce qui manque, envoie quelqu'un et cherche un autre moyen quand ça bloque. Au Bridge, la page « Plan de la base » montre où en est chaque objectif. Tu peux y changer l'ordre ou en refuser un."
   },
@@ -58,7 +63,7 @@
   {
    "date": "25 décembre 2026",
    "title": "La base et la Brute ont leurs propres sons",
-   "text": "Serrures, générateur, câbles, lampes, écrans, tourelles, casiers et réparations ont chacun leur son. La Brute grogne, rugit et meurt avec sa propre voix. Dans l'intro du launcher, une vraie craie et une porte de bunker."
+   "text": "Serrures, générateur, câbles, lampes, écrans, tourelles, casiers et réparations ont chacun leur son. La Brute grogne, rugit et meurt avec sa propre voix."
   },
   {
    "date": "25 décembre 2026",
@@ -847,9 +852,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/5fd11cd4f134-aiguardian-1.0.0.jar",
-   "sha1": "5fd11cd4f134aa563130967ce82411305513bbc0",
-   "size": 42142692
+   "url": "mods/9e8098296df5-aiguardian-1.0.0.jar",
+   "sha1": "9e8098296df5b7dfc28c69d163b53908ad7db336",
+   "size": 42223693
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1135,8 +1140,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/5a046230a208-infectes-1.0.0.jar",
-   "sha1": "5a046230a208f8f8bdee3083382f8bcc37178b43",
+   "url": "mods/aea10e72b6be-infectes-1.0.0.jar",
+   "sha1": "aea10e72b6be84e5d4fc28dc446385cc34c3cccb",
    "size": 800298
   },
   {
@@ -1321,8 +1326,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/7841d94bdcb9-sacados-1.0.0.jar",
-   "sha1": "7841d94bdcb99c2bb9c14dd2911f557e8c38aedd",
+   "url": "mods/c1566930e8e5-sacados-1.0.0.jar",
+   "sha1": "c1566930e8e5d54e66cdb4cad8f331538d9256eb",
    "size": 314366
   },
   {
@@ -1536,6 +1541,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "a586fdecf85b7607ffa7f6635c593061b7d7d957",
- "launcherSize": 6716928
+ "launcherSha1": "796a7dbdb56852f41df35189aaee32cebe06aaba",
+ "launcherSize": 6714880
 }
