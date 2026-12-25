@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 04:22",
+ "packVersion": "2026-12-25 05:13",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "La base et la Brute ont leurs propres sons",
+   "text": "Serrures, générateur, câbles, lampes, écrans, tourelles, casiers et réparations ont chacun leur son. La Brute grogne, rugit et meurt avec sa propre voix. Dans l'intro du launcher, une vraie craie et une porte de bunker."
   },
   {
    "date": "25 décembre 2026",
@@ -832,9 +837,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/9d66b02274c3-aiguardian-1.0.0.jar",
-   "sha1": "9d66b02274c3e6f227ecec46d74c73bf23aefccf",
-   "size": 41035385
+   "url": "mods/3c77c638fe98-aiguardian-1.0.0.jar",
+   "sha1": "3c77c638fe981a416b4049079e6822014b0043e7",
+   "size": 42117386
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1120,9 +1125,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/25c4313e47e9-infectes-1.0.0.jar",
-   "sha1": "25c4313e47e907fb5ef0c120509bc669f4b1e46c",
-   "size": 524831
+   "url": "mods/a71ed5b55384-infectes-1.0.0.jar",
+   "sha1": "a71ed5b55384f001483800b672309554e78469e1",
+   "size": 800299
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1306,8 +1311,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/9d24051d38c1-sacados-1.0.0.jar",
-   "sha1": "9d24051d38c19d60159539efbb6bdd271cfa334e",
+   "url": "mods/54f2920e9892-sacados-1.0.0.jar",
+   "sha1": "54f2920e9892d833f6568b3ed89444ae689d1d59",
    "size": 314366
   },
   {
@@ -1521,6 +1526,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "b446bcbd234b1a5deee1a240392601c074b6e7ff",
- "launcherSize": 6695936
+ "launcherSha1": "a586fdecf85b7607ffa7f6635c593061b7d7d957",
+ "launcherSize": 6716928
 }
