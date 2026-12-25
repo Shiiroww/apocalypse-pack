@@ -1,10 +1,10 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 03:42",
+ "packVersion": "2026-12-25 03:48",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
- "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
+ "launcherNotes": "Le launcher a ses sons : ambiance de rue en ruine, boutons, départ du jeu. Muet en haut à droite, volume dans les Réglages.",
  "minecraft": "1.20.1",
  "forge": "47.4.28",
  "forgeInstaller": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
@@ -1496,6 +1496,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "4dee20c7f4666bdbea8b8f8e8055873a2e20195e",
- "launcherSize": 6194176
+ "launcherSha1": "c58456e645e6a0ff4c2db09ad52eb1fa2a867326",
+ "launcherSize": 6664192
 }
