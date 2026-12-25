@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 04:11",
+ "packVersion": "2026-12-25 04:22",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "L'IA de la base a une nouvelle voix",
+   "text": "Une femme calme et froide, avec un écho métallique et deux notes à la fin de chaque message. Elle garde le même ton même quand la base est attaquée. Les gardes gardent leurs voix et leur son de talkie."
   },
   {
    "date": "25 décembre 2026",
@@ -827,9 +832,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/922bf5093a0d-aiguardian-1.0.0.jar",
-   "sha1": "922bf5093a0d77c07daf7b2016d7e61599e25561",
-   "size": 41035386
+   "url": "mods/9d66b02274c3-aiguardian-1.0.0.jar",
+   "sha1": "9d66b02274c3e6f227ecec46d74c73bf23aefccf",
+   "size": 41035385
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1115,8 +1120,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/9c601dbe0a75-infectes-1.0.0.jar",
-   "sha1": "9c601dbe0a75fe98183f816d61274e84570f5d54",
+   "url": "mods/25c4313e47e9-infectes-1.0.0.jar",
+   "sha1": "25c4313e47e907fb5ef0c120509bc669f4b1e46c",
    "size": 524831
   },
   {
@@ -1301,9 +1306,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/f7a7abb3ac24-sacados-1.0.0.jar",
-   "sha1": "f7a7abb3ac2401061e3b776cb9e9a591bfd807d5",
-   "size": 314367
+   "url": "mods/9d24051d38c1-sacados-1.0.0.jar",
+   "sha1": "9d24051d38c19d60159539efbb6bdd271cfa334e",
+   "size": 314366
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
