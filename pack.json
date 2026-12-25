@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 02:01",
+ "packVersion": "2026-12-25 02:27",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "La qualité graphique se choisit toute seule à la première installation, et « Basse » allège aussi la pluie, le sang, les corps et les sons.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "25 décembre 2026",
-   "title": "Ta colonie en un coup d'œil",
-   "text": "Au Bridge, section Colonie : une page Vivres et moral. Tu y lis la nourriture, l'eau et les soins que l'intendant a comptés à sa dernière tournée, le moral des habitants, les lits qui manquent et ce qui les mine, avec leurs noms. Sans intendant, personne ne compte."
+   "title": "Sac et inventaire en plus grand",
+   "text": "Le sac à dos et l'inventaire s'affichent en plus grand. L'inventaire a maintenant sa propre ouverture : la vue recule derrière toi sans tourner. Seul le sac garde la caméra qui passe autour de toi."
   },
   {
    "date": "25 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "Ta colonie en un coup d'œil",
+   "text": "Au Bridge, section Colonie : une page Vivres et moral. Tu y lis la nourriture, l'eau et les soins que l'intendant a comptés à sa dernière tournée, le moral des habitants, les lits qui manquent et ce qui les mine, avec leurs noms. Sans intendant, personne ne compte."
   },
   {
    "date": "25 décembre 2026",
@@ -792,9 +797,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/b3acaa7d6402-aiguardian-1.0.0.jar",
-   "sha1": "b3acaa7d6402e7dd7efd40c87cc5e045e8c6688f",
-   "size": 41013162
+   "url": "mods/5ecea89fff3c-aiguardian-1.0.0.jar",
+   "sha1": "5ecea89fff3c1a1b36421fa77e0dece9aab2b1ec",
+   "size": 41014404
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1080,9 +1085,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/7424f4861e8f-infectes-1.0.0.jar",
-   "sha1": "7424f4861e8ff73ed0bf984d9c2078e284a0fe1b",
-   "size": 524831
+   "url": "mods/052ea9ccd153-infectes-1.0.0.jar",
+   "sha1": "052ea9ccd15305d442918ac3a23cc29745880e42",
+   "size": 524830
   },
   {
    "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
@@ -1254,9 +1259,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/9da56e80735f-sacados-1.0.0.jar",
-   "sha1": "9da56e80735fb341e93bcd1e7e985364ebb562e1",
-   "size": 225982
+   "url": "mods/65ce9502522f-sacados-1.0.0.jar",
+   "sha1": "65ce9502522f463a974acad3f964443085f82db0",
+   "size": 226638
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
