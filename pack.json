@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 03:48",
+ "packVersion": "2026-12-25 03:49",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le launcher a ses sons : ambiance de rue en ruine, boutons, départ du jeu. Muet en haut à droite, volume dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "25 décembre 2026",
-   "title": "L'IA ne sait que ce que la base a vu",
-   "text": "Si tu meurs sans témoin, l'IA ne le sait pas. Elle le comprend en voyant ton zombie, ou le suppose si une horde t'a rejoint et que personne ne t'a revu pendant dix minutes. Les joueurs vus morts comptent dans le bilan d'un siège. Un vol n'est découvert que s'il reste quelqu'un pour voir le coffre. Et un verrou posé contre une attaque ne bloque plus les gens de la base quand la porte est sûre."
+   "title": "Ramasser en visant",
+   "text": "Tu peux prendre un objet au sol en le visant, avec la même touche, tant qu'il est à portée de main et qu'aucun mur ne le cache. Le ramassage de ce qui est à tes pieds ne change pas."
   },
   {
    "date": "25 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "L'IA ne sait que ce que la base a vu",
+   "text": "Si tu meurs sans témoin, l'IA ne le sait pas. Elle le comprend en voyant ton zombie, ou le suppose si une horde t'a rejoint et que personne ne t'a revu pendant dix minutes. Les joueurs vus morts comptent dans le bilan d'un siège. Un vol n'est découvert que s'il reste quelqu'un pour voir le coffre. Et un verrou posé contre une attaque ne bloque plus les gens de la base quand la porte est sûre."
   },
   {
    "date": "25 décembre 2026",
@@ -807,9 +812,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/8ca8cd9359a2-aiguardian-1.0.0.jar",
-   "sha1": "8ca8cd9359a2c5d24c259404a48a5cee1bca1a1f",
-   "size": 41016366
+   "url": "mods/dcc697d89f92-aiguardian-1.0.0.jar",
+   "sha1": "dcc697d89f9231dc6c346676e2de3cf4c42d0519",
+   "size": 41021109
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1095,8 +1100,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/f8983ccfd4a1-infectes-1.0.0.jar",
-   "sha1": "f8983ccfd4a116297fd2d9d0665da0c93db21b41",
+   "url": "mods/c113b4978dcb-infectes-1.0.0.jar",
+   "sha1": "c113b4978dcb7a3190749b8052b15e0a9f46745a",
    "size": 524831
   },
   {
@@ -1281,9 +1286,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/85c99f18e08b-sacados-1.0.0.jar",
-   "sha1": "85c99f18e08b219122d12d694783f50088a677b6",
-   "size": 309883
+   "url": "mods/739c893148f1-sacados-1.0.0.jar",
+   "sha1": "739c893148f121064c0051f7a5769b3b20afc4de",
+   "size": 309884
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
