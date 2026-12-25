@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 12:52",
+ "packVersion": "2026-12-25 13:00",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -1541,6 +1541,6 @@
    "size": 142239
   }
  ],
- "launcherSha1": "796a7dbdb56852f41df35189aaee32cebe06aaba",
- "launcherSize": 6714880
+ "launcherSha1": "0152d54e5af1bcc9ec2e1b697438987ad50a572d",
+ "launcherSize": 6670336
 }
