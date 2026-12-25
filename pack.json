@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 07:07",
+ "packVersion": "2026-12-25 12:40",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "25 décembre 2026",
-   "title": "La base a un plan",
-   "text": "La base se gère elle-même : portes abîmées, armes, gardes, nourriture, eau et soins. Elle repère ce qui manque, envoie quelqu'un et cherche un autre moyen quand ça bloque. Au Bridge, la page « Plan de la base » montre où en est chaque objectif. Tu peux y changer l'ordre ou en refuser un."
+   "title": "La base va chercher ce qui lui manque",
+   "text": "Plus de nourriture, d'eau, de soins, d'armes ou de fer, et rien pour en fabriquer ? La base envoie quelqu'un fouiller dehors, puis il range tout au coffre. Il part de jour, hors alerte, et des gardes restent. Le Bridge dit qui est sorti, ou pourquoi personne ne part."
   },
   {
    "date": "25 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "La base a un plan",
+   "text": "La base se gère elle-même : portes abîmées, armes, gardes, nourriture, eau et soins. Elle repère ce qui manque, envoie quelqu'un et cherche un autre moyen quand ça bloque. Au Bridge, la page « Plan de la base » montre où en est chaque objectif. Tu peux y changer l'ordre ou en refuser un."
   },
   {
    "date": "25 décembre 2026",
@@ -842,9 +847,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/e769c90099e0-aiguardian-1.0.0.jar",
-   "sha1": "e769c90099e031ab922edafc6fa3160da2c738bc",
-   "size": 42139506
+   "url": "mods/5fd11cd4f134-aiguardian-1.0.0.jar",
+   "sha1": "5fd11cd4f134aa563130967ce82411305513bbc0",
+   "size": 42142692
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1130,9 +1135,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/042cf6c0f9c3-infectes-1.0.0.jar",
-   "sha1": "042cf6c0f9c37f45fc81fdfdc8c40550780e1f7d",
-   "size": 800299
+   "url": "mods/5a046230a208-infectes-1.0.0.jar",
+   "sha1": "5a046230a208f8f8bdee3083382f8bcc37178b43",
+   "size": 800298
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1316,8 +1321,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/4b06bc6bd891-sacados-1.0.0.jar",
-   "sha1": "4b06bc6bd8917cd10a0fdebbf30ea7925f36b46a",
+   "url": "mods/7841d94bdcb9-sacados-1.0.0.jar",
+   "sha1": "7841d94bdcb99c2bb9c14dd2911f557e8c38aedd",
    "size": 314366
   },
   {
