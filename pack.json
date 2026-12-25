@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 23:26",
+ "packVersion": "2026-12-26 00:52",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -16,9 +16,14 @@
  },
  "news": [
   {
-   "date": "25 décembre 2026",
-   "title": "Des gens qui ont peur",
-   "text": "Les habitants et le Bridge se souviennent de ce qu'ils ont vécu : qui est mort, où, et où on t'a vu pour la dernière fois. Un habitant terrorisé peut s'enfuir ou se rendre. Les cris changent selon la personne et sa peur, et on ne te répète plus « pose ton arme » en boucle. Un tueur dans l'abri ? Les portes s'ouvrent pour laisser fuir les autres."
+   "date": "26 décembre 2026",
+   "title": "La peur et la colère s'entendent",
+   "text": "La voix des habitants et du Bridge change quand ils ont peur, sont en colère ou pleurent quelqu'un. La voix de secours, celle qui sonne robot, parle beaucoup moins : le jeu attend quelques secondes de plus la vraie voix, et la prépare dès que tu arrives dans le monde."
+  },
+  {
+   "date": "26 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
   {
    "date": "25 décembre 2026",
@@ -41,9 +46,9 @@
    "text": "Ajoutés : Accuratehitboxes, Alandlancoreme, Cruor, Farsighted mobs, Firstperson, Jei, Mezz config, Only Looking, Pushingdoors, Spark, Tacz firstperson compat, Tough As Nails, Entityculling, Écran de chargement (mod fait maison). Retirés : Bettermobvisualcombat, Butchery, Carryon, Create, Doomsday decoration, Doubledoors, Enhanced Visuals, Essential, Horror element mod, Legendarysurvivaloverhaul, Shoulder Surfing, Zct lights. Mis à jour : AI Guardian (mod fait maison), Creative Core, Infectés (mod fait maison), The Hordes."
   },
   {
-   "date": "20 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+   "date": "25 décembre 2026",
+   "title": "Des gens qui ont peur",
+   "text": "Les habitants et le Bridge se souviennent de ce qu'ils ont vécu : qui est mort, où, et où on t'a vu pour la dernière fois. Un habitant terrorisé peut s'enfuir ou se rendre. Les cris changent selon la personne et sa peur, et on ne te répète plus « pose ton arme » en boucle. Un tueur dans l'abri ? Les portes s'ouvrent pour laisser fuir les autres."
   },
   {
    "date": "25 décembre 2026",
@@ -83,7 +88,7 @@
   {
    "date": "25 décembre 2026",
    "title": "L'IA de la base a une nouvelle voix",
-   "text": "Une femme calme et froide, avec un écho métallique et deux notes à la fin de chaque message. Elle garde le même ton même quand la base est attaquée. Les gardes gardent leurs voix et leur son de talkie."
+   "text": "Une femme calme et froide, avec un écho métallique et deux notes à la fin de chaque message. Une alerte ne lui fait pas changer de ton. Les gardes gardent leurs voix et leur son de talkie."
   },
   {
    "date": "25 décembre 2026",
@@ -867,9 +872,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/990ab4a2ab8f-aiguardian-1.0.0.jar",
-   "sha1": "990ab4a2ab8f8c1eb8704c0231d5f5386ba91fc6",
-   "size": 42253590
+   "url": "mods/6896eeacf942-aiguardian-1.0.0.jar",
+   "sha1": "6896eeacf942794b6027690f228eae6eb30ff8ae",
+   "size": 42254353
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1155,8 +1160,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/34582085de7b-infectes-1.0.0.jar",
-   "sha1": "34582085de7b521064a6f5308d38a719f0126d91",
+   "url": "mods/b362a28d95e0-infectes-1.0.0.jar",
+   "sha1": "b362a28d95e0f19d4dccfda730761d0232f213b9",
    "size": 800298
   },
   {
@@ -1341,9 +1346,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/2a6a2034690e-sacados-1.0.0.jar",
-   "sha1": "2a6a2034690eb6a19ca5a43b6d2ee580c49a15c4",
-   "size": 314108
+   "url": "mods/d9106aaff237-sacados-1.0.0.jar",
+   "sha1": "d9106aaff237a60ab7b6207119947e3b05bd02ee",
+   "size": 314107
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
