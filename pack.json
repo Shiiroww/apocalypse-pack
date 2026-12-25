@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 23:21",
+ "packVersion": "2026-12-25 23:26",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "25 décembre 2026",
-   "title": "Tes retours de jeu",
-   "text": "Les balles ne traversent plus les portes fermées. La carte passe plus vite et on peut bouger pendant le geste. Un clic droit suffit pour ramasser, comme avec Y. Les habitants ferment les portes laissées ouvertes, ont des gestes à eux pour chaque métier, et chaque métier a un nombre maximum. Fini les cafards."
+   "title": "Des gens qui ont peur",
+   "text": "Les habitants et le Bridge se souviennent de ce qu'ils ont vécu : qui est mort, où, et où on t'a vu pour la dernière fois. Un habitant terrorisé peut s'enfuir ou se rendre. Les cris changent selon la personne et sa peur, et on ne te répète plus « pose ton arme » en boucle. Un tueur dans l'abri ? Les portes s'ouvrent pour laisser fuir les autres."
   },
   {
    "date": "25 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "20 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
+  },
+  {
+   "date": "25 décembre 2026",
+   "title": "Tes retours de jeu",
+   "text": "Les balles ne traversent plus les portes fermées. La carte passe plus vite et on peut bouger pendant le geste. Un clic droit suffit pour ramasser, comme avec Y. Les habitants ferment les portes laissées ouvertes, ont des gestes à eux pour chaque métier, et chaque métier a un nombre maximum. Fini les cafards."
   },
   {
    "date": "25 décembre 2026",
@@ -862,9 +867,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/b6f01e8c63bc-aiguardian-1.0.0.jar",
-   "sha1": "b6f01e8c63bc1722fb9ca44cad8cf53276f96966",
-   "size": 42250719
+   "url": "mods/990ab4a2ab8f-aiguardian-1.0.0.jar",
+   "sha1": "990ab4a2ab8f8c1eb8704c0231d5f5386ba91fc6",
+   "size": 42253590
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1150,8 +1155,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/96af7293a8e8-infectes-1.0.0.jar",
-   "sha1": "96af7293a8e86fab118d9a16e4ee4e488ab78e77",
+   "url": "mods/34582085de7b-infectes-1.0.0.jar",
+   "sha1": "34582085de7b521064a6f5308d38a719f0126d91",
    "size": 800298
   },
   {
@@ -1336,8 +1341,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/8dc167f8bfa1-sacados-1.0.0.jar",
-   "sha1": "8dc167f8bfa11e8fed03a0fd73efa5deddc56c69",
+   "url": "mods/2a6a2034690e-sacados-1.0.0.jar",
+   "sha1": "2a6a2034690eb6a19ca5a43b6d2ee580c49a15c4",
    "size": 314108
   },
   {
