@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-25 03:49",
+ "packVersion": "2026-12-25 03:56",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Le launcher a ses sons : ambiance de rue en ruine, boutons, départ du jeu. Muet en haut à droite, volume dans les Réglages.",
@@ -812,9 +812,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/dcc697d89f92-aiguardian-1.0.0.jar",
-   "sha1": "dcc697d89f9231dc6c346676e2de3cf4c42d0519",
-   "size": 41021109
+   "url": "mods/6bbddb34ccf1-aiguardian-1.0.0.jar",
+   "sha1": "6bbddb34ccf16cbe738e3c69ef6d35302b3b2c6d",
+   "size": 41021108
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1100,9 +1100,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/c113b4978dcb-infectes-1.0.0.jar",
-   "sha1": "c113b4978dcb7a3190749b8052b15e0a9f46745a",
-   "size": 524831
+   "url": "mods/0f335fcfe845-infectes-1.0.0.jar",
+   "sha1": "0f335fcfe8454d3c36788783d98461506d8640bf",
+   "size": 524830
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1286,9 +1286,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/739c893148f1-sacados-1.0.0.jar",
-   "sha1": "739c893148f121064c0051f7a5769b3b20afc4de",
-   "size": 309884
+   "url": "mods/582131222295-sacados-1.0.0.jar",
+   "sha1": "582131222295604f0791ed9d382224ab17376f22",
+   "size": 314366
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
