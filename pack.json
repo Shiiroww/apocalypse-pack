@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-26 20:04",
+ "packVersion": "2026-12-26 20:31",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "26 décembre 2026",
-   "title": "Des jours plus longs, des nuits plus courtes",
-   "text": "Le soleil reste quinze minutes, la nuit dure six minutes et demie. Avant, c'était un peu moins de douze minutes de jour et plus de huit de nuit."
+   "title": "L'IA sait ce qui est cassé",
+   "text": "L'IA de la base doit maintenant savoir quelles portes sont enfoncées ou abîmées, et quels appareils sont cassés, éteints ou en panne : caméras, relais, lampes, télés, sirènes, générateurs. Les habitants parlent de ce qu'ils voient autour d'eux, et du reste de la base s'ils peuvent joindre l'IA."
   },
   {
    "date": "26 décembre 2026",
@@ -44,6 +44,16 @@
    "date": "22 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Accuratehitboxes, Alandlancoreme, Cruor, Farsighted mobs, Firstperson, Jei, Mezz config, Only Looking, Pushingdoors, Spark, Tacz firstperson compat, Tough As Nails, Entityculling, Écran de chargement (mod fait maison). Retirés : Bettermobvisualcombat, Butchery, Carryon, Create, Doomsday decoration, Doubledoors, Enhanced Visuals, Essential, Horror element mod, Legendarysurvivaloverhaul, Shoulder Surfing, Zct lights. Mis à jour : AI Guardian (mod fait maison), Creative Core, Infectés (mod fait maison), The Hordes."
+  },
+  {
+   "date": "26 décembre 2026",
+   "title": "Les blessés ne sont plus coupés en deux",
+   "text": "Un habitant très blessé pouvait apparaître en deux morceaux alors qu'il était debout. Son corps doit maintenant rester entier, qu'il boite, rampe ou soit à terre."
+  },
+  {
+   "date": "26 décembre 2026",
+   "title": "Des jours plus longs, des nuits plus courtes",
+   "text": "Le soleil reste quinze minutes, la nuit dure six minutes et demie. Avant, c'était un peu moins de douze minutes de jour et plus de huit de nuit."
   },
   {
    "date": "26 décembre 2026",
@@ -892,9 +902,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/cb3adacc1e36-aiguardian-1.0.0.jar",
-   "sha1": "cb3adacc1e36da0b5c6a0b0967c8df6addfe9ada",
-   "size": 42292472
+   "url": "mods/376ad0452f38-aiguardian-1.0.0.jar",
+   "sha1": "376ad0452f38759c56f8c66b9e6dc2b73bae5b7c",
+   "size": 42294910
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1180,9 +1190,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/d8da5230ed7e-infectes-1.0.0.jar",
-   "sha1": "d8da5230ed7e5286f87a2ce9c1f583b0033bbd6f",
-   "size": 800915
+   "url": "mods/297d5825a89a-infectes-1.0.0.jar",
+   "sha1": "297d5825a89a72b4718cc4ed34ca706e4fb160a0",
+   "size": 800916
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1366,8 +1376,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/96f0a01f034b-sacados-1.0.0.jar",
-   "sha1": "96f0a01f034b80b17b41e517044574dafb5d9e3b",
+   "url": "mods/69057d4313b4-sacados-1.0.0.jar",
+   "sha1": "69057d4313b476c30bb35a263b1087764bbfd530",
    "size": 314107
   },
   {
