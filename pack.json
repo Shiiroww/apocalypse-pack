@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-26 07:39",
+ "packVersion": "2026-12-26 20:04",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "26 décembre 2026",
-   "title": "La base vit pendant l'alerte",
-   "text": "Un danger à un bout de la base n'arrête plus tout le monde : seuls ceux qui sont tout près s'abritent, les autres travaillent. Les gardes vont voir, fouillent les pièces, surveillent une porte, puis reprennent leur vie une minute après la fin. L'IA parle peu et froidement. Entre armé et elle fait tirer sans prévenir. Sans arme : une sommation, quatre secondes pour lever les mains. À terre, tu es désarmé et menotté. Un éclaireur sort le jour et raconte ce qu'il a vu."
+   "title": "Des jours plus longs, des nuits plus courtes",
+   "text": "Le soleil reste quinze minutes, la nuit dure six minutes et demie. Avant, c'était un peu moins de douze minutes de jour et plus de huit de nuit."
   },
   {
    "date": "26 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "22 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Accuratehitboxes, Alandlancoreme, Cruor, Farsighted mobs, Firstperson, Jei, Mezz config, Only Looking, Pushingdoors, Spark, Tacz firstperson compat, Tough As Nails, Entityculling, Écran de chargement (mod fait maison). Retirés : Bettermobvisualcombat, Butchery, Carryon, Create, Doomsday decoration, Doubledoors, Enhanced Visuals, Essential, Horror element mod, Legendarysurvivaloverhaul, Shoulder Surfing, Zct lights. Mis à jour : AI Guardian (mod fait maison), Creative Core, Infectés (mod fait maison), The Hordes."
+  },
+  {
+   "date": "26 décembre 2026",
+   "title": "La base vit pendant l'alerte",
+   "text": "Un danger à un bout de la base n'arrête plus tout le monde : seuls ceux qui sont tout près s'abritent, les autres travaillent. Les gardes vont voir, fouillent les pièces, surveillent une porte, puis reprennent leur vie une minute après la fin. L'IA parle peu et froidement. Entre armé et elle fait tirer sans prévenir. Sans arme : une sommation, quatre secondes pour lever les mains. À terre, tu es désarmé et menotté. Un éclaireur sort le jour et raconte ce qu'il a vu."
   },
   {
    "date": "26 décembre 2026",
@@ -887,9 +892,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/ab686595f91f-aiguardian-1.0.0.jar",
-   "sha1": "ab686595f91fa8e63cc6b4f1a88f91d82e464e24",
-   "size": 42290025
+   "url": "mods/cb3adacc1e36-aiguardian-1.0.0.jar",
+   "sha1": "cb3adacc1e36da0b5c6a0b0967c8df6addfe9ada",
+   "size": 42292472
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1175,9 +1180,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/6cc3c65c2d7d-infectes-1.0.0.jar",
-   "sha1": "6cc3c65c2d7d58ef779b30971388f47633f794b7",
-   "size": 800917
+   "url": "mods/d8da5230ed7e-infectes-1.0.0.jar",
+   "sha1": "d8da5230ed7e5286f87a2ce9c1f583b0033bbd6f",
+   "size": 800915
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1361,9 +1366,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/fd06328aa284-sacados-1.0.0.jar",
-   "sha1": "fd06328aa2842acad28591761fc5efeeea240a35",
-   "size": 314108
+   "url": "mods/96f0a01f034b-sacados-1.0.0.jar",
+   "sha1": "96f0a01f034b80b17b41e517044574dafb5d9e3b",
+   "size": 314107
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
