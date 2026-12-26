@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-26 20:36",
+ "packVersion": "2026-12-26 23:09",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "26 décembre 2026",
-   "title": "L'IA sait ce qui est cassé",
-   "text": "L'IA de la base doit maintenant savoir quelles portes sont enfoncées ou abîmées, et quels appareils sont cassés, éteints ou en panne : caméras, relais, lampes, télés, sirènes, générateurs. Les habitants parlent de ce qu'ils voient autour d'eux, et du reste de la base s'ils peuvent joindre l'IA."
+   "title": "Tuer sans être vu",
+   "text": "Si tu tues un habitant sans témoin ni caméra, la base ne doit plus le savoir tout de suite : au bout d'une minute et demie, elle dit qu'il ne répond plus et envoie voir. Un appareil saboté est remarqué aussitôt, mais ton nom n'est donné que si on t'a vu. Pendant une attaque, l'IA doit garder le même abri et ne plus y envoyer les gens quand tu es dedans. Les pseudos ne se voient plus à travers les murs."
   },
   {
    "date": "26 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "22 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Accuratehitboxes, Alandlancoreme, Cruor, Farsighted mobs, Firstperson, Jei, Mezz config, Only Looking, Pushingdoors, Spark, Tacz firstperson compat, Tough As Nails, Entityculling, Écran de chargement (mod fait maison). Retirés : Bettermobvisualcombat, Butchery, Carryon, Create, Doomsday decoration, Doubledoors, Enhanced Visuals, Essential, Horror element mod, Legendarysurvivaloverhaul, Shoulder Surfing, Zct lights. Mis à jour : AI Guardian (mod fait maison), Creative Core, Infectés (mod fait maison), The Hordes."
+  },
+  {
+   "date": "26 décembre 2026",
+   "title": "L'IA sait ce qui est cassé",
+   "text": "L'IA de la base doit maintenant savoir quelles portes sont enfoncées ou abîmées, et quels appareils sont cassés, éteints ou en panne : caméras, relais, lampes, télés, sirènes, générateurs. Les habitants parlent de ce qu'ils voient autour d'eux, et du reste de la base s'ils peuvent joindre l'IA."
   },
   {
    "date": "26 décembre 2026",
@@ -902,9 +907,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/a40fb5ebf195-aiguardian-1.0.0.jar",
-   "sha1": "a40fb5ebf1954432e7fa879f9f8deadd7d6a7fae",
-   "size": 42296578
+   "url": "mods/644b2bc7c451-aiguardian-1.0.0.jar",
+   "sha1": "644b2bc7c451e07b3eae65057f73101d6c662d69",
+   "size": 42304941
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1190,9 +1195,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/37e8d798c5db-infectes-1.0.0.jar",
-   "sha1": "37e8d798c5db821c8787ff5e1cd6de49a17e850b",
-   "size": 800916
+   "url": "mods/d7f73ab01fac-infectes-1.0.0.jar",
+   "sha1": "d7f73ab01fac3ad4bddf8a44ef68adb85b2ae5d2",
+   "size": 800917
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1376,9 +1381,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/765ea0512e6a-sacados-1.0.0.jar",
-   "sha1": "765ea0512e6a6607b84d406e5d561e083edbaad7",
-   "size": 314109
+   "url": "mods/6803e54089e3-sacados-1.0.0.jar",
+   "sha1": "6803e54089e3cbbda418858a128513a970d8fcff",
+   "size": 314108
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
