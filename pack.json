@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-26 01:44",
+ "packVersion": "2026-12-26 03:27",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "26 décembre 2026",
-   "title": "La peur et la colère s'entendent",
-   "text": "La voix des habitants et du Bridge change quand ils ont peur, sont en colère ou pleurent quelqu'un. La voix de secours, celle qui sonne robot, parle beaucoup moins : le jeu attend quelques secondes de plus la vraie voix, et la prépare dès que tu arrives dans le monde."
+   "title": "Ils mettent le loquet",
+   "text": "Des zombies approchent ? Un habitant à l'intérieur ferme la porte et met le petit loquet. Il attend ceux qui rentrent, ouvre à un retardataire si aucun zombie n'est collé à la porte, et l'enlève après trente secondes de calme. Ton loquet à toi, personne n'y touche. Sans loquet, un zombie peut ouvrir la porte."
   },
   {
    "date": "26 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "22 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Accuratehitboxes, Alandlancoreme, Cruor, Farsighted mobs, Firstperson, Jei, Mezz config, Only Looking, Pushingdoors, Spark, Tacz firstperson compat, Tough As Nails, Entityculling, Écran de chargement (mod fait maison). Retirés : Bettermobvisualcombat, Butchery, Carryon, Create, Doomsday decoration, Doubledoors, Enhanced Visuals, Essential, Horror element mod, Legendarysurvivaloverhaul, Shoulder Surfing, Zct lights. Mis à jour : AI Guardian (mod fait maison), Creative Core, Infectés (mod fait maison), The Hordes."
+  },
+  {
+   "date": "26 décembre 2026",
+   "title": "La peur et la colère s'entendent",
+   "text": "La voix des habitants et du Bridge change quand ils ont peur, sont en colère ou pleurent quelqu'un. La voix de secours, celle qui sonne robot, parle beaucoup moins : le jeu attend quelques secondes de plus la vraie voix, et la prépare dès que tu arrives dans le monde."
   },
   {
    "date": "25 décembre 2026",
@@ -872,9 +877,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/812183d60666-aiguardian-1.0.0.jar",
-   "sha1": "812183d60666c33c9f16ed68f3c711bd0b22b373",
-   "size": 42260053
+   "url": "mods/070a84da0b8a-aiguardian-1.0.0.jar",
+   "sha1": "070a84da0b8a2f60915dd27f874de20059983b4d",
+   "size": 42275092
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1160,9 +1165,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/c1fc2d64604e-infectes-1.0.0.jar",
-   "sha1": "c1fc2d64604e9e658f21c746939d59a3dd6cc038",
-   "size": 800299
+   "url": "mods/f71824229df1-infectes-1.0.0.jar",
+   "sha1": "f71824229df135bf2b1a8728285d1979163cc9bf",
+   "size": 800917
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1346,9 +1351,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/452913c8159d-sacados-1.0.0.jar",
-   "sha1": "452913c8159d6476f15b08a3cc436d79e0f74147",
-   "size": 314108
+   "url": "mods/0ba875832074-sacados-1.0.0.jar",
+   "sha1": "0ba875832074a73fad8d256ee49b7352aefaab34",
+   "size": 314107
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
