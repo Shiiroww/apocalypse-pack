@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-26 05:14",
+ "packVersion": "2026-12-26 07:39",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "26 décembre 2026",
-   "title": "Les cris s'entendent",
-   "text": "Quand un habitant panique, se bat, est blessé, pris en otage ou brûle, il crie pour de vrai, avec sa propre voix. Avant, tu ne pouvais que lire ses cris. Plus tu es loin, moins tu l'entends. Voix : ElevenLabs."
+   "title": "La base vit pendant l'alerte",
+   "text": "Un danger à un bout de la base n'arrête plus tout le monde : seuls ceux qui sont tout près s'abritent, les autres travaillent. Les gardes vont voir, fouillent les pièces, surveillent une porte, puis reprennent leur vie une minute après la fin. L'IA parle peu et froidement. Entre armé et elle fait tirer sans prévenir. Sans arme : une sommation, quatre secondes pour lever les mains. À terre, tu es désarmé et menotté. Un éclaireur sort le jour et raconte ce qu'il a vu."
   },
   {
    "date": "26 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "22 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Accuratehitboxes, Alandlancoreme, Cruor, Farsighted mobs, Firstperson, Jei, Mezz config, Only Looking, Pushingdoors, Spark, Tacz firstperson compat, Tough As Nails, Entityculling, Écran de chargement (mod fait maison). Retirés : Bettermobvisualcombat, Butchery, Carryon, Create, Doomsday decoration, Doubledoors, Enhanced Visuals, Essential, Horror element mod, Legendarysurvivaloverhaul, Shoulder Surfing, Zct lights. Mis à jour : AI Guardian (mod fait maison), Creative Core, Infectés (mod fait maison), The Hordes."
+  },
+  {
+   "date": "26 décembre 2026",
+   "title": "Les cris s'entendent",
+   "text": "Quand un habitant panique, se bat, est blessé, pris en otage ou brûle, il crie pour de vrai, avec sa propre voix. Avant, tu ne pouvais que lire ses cris. Plus tu es loin, moins tu l'entends. Voix : ElevenLabs."
   },
   {
    "date": "26 décembre 2026",
@@ -882,9 +887,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/10a5bb1399d2-aiguardian-1.0.0.jar",
-   "sha1": "10a5bb1399d2621597e783b446a0885cf23ed54c",
-   "size": 42288414
+   "url": "mods/ab686595f91f-aiguardian-1.0.0.jar",
+   "sha1": "ab686595f91fa8e63cc6b4f1a88f91d82e464e24",
+   "size": 42290025
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1170,9 +1175,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/8e094c0a4252-infectes-1.0.0.jar",
-   "sha1": "8e094c0a4252676f51e32c2fa1f0347a875f5780",
-   "size": 800916
+   "url": "mods/6cc3c65c2d7d-infectes-1.0.0.jar",
+   "sha1": "6cc3c65c2d7d58ef779b30971388f47633f794b7",
+   "size": 800917
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1356,8 +1361,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/763d78ffb556-sacados-1.0.0.jar",
-   "sha1": "763d78ffb5564e9076085232571e04e22909105e",
+   "url": "mods/fd06328aa284-sacados-1.0.0.jar",
+   "sha1": "fd06328aa2842acad28591761fc5efeeea240a35",
    "size": 314108
   },
   {
