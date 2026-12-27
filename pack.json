@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-27 19:06",
+ "packVersion": "2026-12-27 21:33",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "27 décembre 2026",
-   "title": "Prison et coups de feu",
-   "text": "Le garde qui vient te relever et te menotter ne doit plus être rappelé ailleurs en chemin : il s'occupe de toi jusqu'au bout. La base doit maintenant trouver une cellule même loin sous le Bridge. Menotté, tu ne dois plus sautiller contre un mur, et le message dit si tu es en cellule ou gardé sur place. Si tu t'éloignes sans être vu, ta peine s'arrête, et une fois hors de la base tu es évadé. Un coup de feu ennemi entendu par un habitant met la base en alerte, avec la sirène s'il vient de l'intérieur."
+   "title": "Les blessés sont soignés à temps",
+   "text": "Un habitant qui saigne et se replie pour se soigner ne doit plus être rappelé à son poste : il y reste jusqu'à ce que le sang s'arrête, sauf si c'est toi qui l'appelles. S'il n'a pas de bandage, quelqu'un doit venir le panser avant qu'il tombe, même sans médecin : un garde ou un civil prend ce qu'il faut au coffre et y va. Avec un ennemi à côté du blessé, seul quelqu'un d'armé s'approche."
   },
   {
    "date": "27 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "23 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Écran de chargement (mod fait maison)."
+  },
+  {
+   "date": "27 décembre 2026",
+   "title": "Prison et coups de feu",
+   "text": "Le garde qui vient te relever et te menotter ne doit plus être rappelé ailleurs en chemin : il s'occupe de toi jusqu'au bout. La base doit maintenant trouver une cellule même loin sous le Bridge. Menotté, tu ne dois plus sautiller contre un mur, et le message dit si tu es en cellule ou gardé sur place. Si tu t'éloignes sans être vu, ta peine s'arrête, et une fois hors de la base tu es évadé. Un coup de feu ennemi entendu par un habitant met la base en alerte, avec la sirène s'il vient de l'intérieur."
   },
   {
    "date": "27 décembre 2026",
@@ -927,9 +932,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/4b974ad450ce-aiguardian-1.0.0.jar",
-   "sha1": "4b974ad450ce8bedf5ec0f96dd43abce1abcb645",
-   "size": 42308622
+   "url": "mods/29e20298d4e3-aiguardian-1.0.0.jar",
+   "sha1": "29e20298d4e38161500f6af03f9f1ce252cadbc0",
+   "size": 42312665
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1215,8 +1220,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/924773a4dfc2-infectes-1.0.0.jar",
-   "sha1": "924773a4dfc280d07829390366b843412e440335",
+   "url": "mods/f220e654c059-infectes-1.0.0.jar",
+   "sha1": "f220e654c059dea7e91d6ca60c7f3e86b0879160",
    "size": 800917
   },
   {
@@ -1401,8 +1406,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/7143718668f9-sacados-1.0.0.jar",
-   "sha1": "7143718668f9ae1c1ea3e8d07266ffe9a44454f3",
+   "url": "mods/208c2f197a18-sacados-1.0.0.jar",
+   "sha1": "208c2f197a1864527a0a5a4a9205e2635d4c4542",
    "size": 314108
   },
   {
