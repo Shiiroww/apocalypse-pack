@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-27 21:59",
+ "packVersion": "2026-12-27 22:34",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "27 décembre 2026",
-   "title": "Un seul abri pendant une attaque",
-   "text": "Pendant une attaque, les habitants sans arme ne doivent plus courir d'une pièce à l'autre : chacun n'a qu'un seul abri. Si le tueur entre dans la pièce que tiennent les gardes, plus personne d'autre n'y est appelé."
+   "title": "L'IA ne poursuit plus les morts",
+   "text": "Si l'IA te voit tomber à terre puis ne te revoit plus, elle ne doit plus te croire vivant et armé pendant des minutes : une fois le temps de saigner passé, elle te note « sans doute mort » et arrête de te chercher. Si quelqu'un t'a relevé et qu'on t'aperçoit, la chasse reprend."
   },
   {
    "date": "27 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "23 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Écran de chargement (mod fait maison)."
+  },
+  {
+   "date": "27 décembre 2026",
+   "title": "Un seul abri pendant une attaque",
+   "text": "Pendant une attaque, les habitants sans arme ne doivent plus courir d'une pièce à l'autre : chacun n'a qu'un seul abri. Si le tueur entre dans la pièce que tiennent les gardes, plus personne d'autre n'y est appelé."
   },
   {
    "date": "27 décembre 2026",
@@ -937,8 +942,8 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/aafdacda49b6-aiguardian-1.0.0.jar",
-   "sha1": "aafdacda49b6f3bbab1480e2b30292040520b60b",
+   "url": "mods/7914761cc5c7-aiguardian-1.0.0.jar",
+   "sha1": "7914761cc5c7076b727970a00c80df10ab238618",
    "size": 42312665
   },
   {
@@ -1225,8 +1230,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/bbdab076c24f-infectes-1.0.0.jar",
-   "sha1": "bbdab076c24fa8699d96e26c2c28cc8ceea77a11",
+   "url": "mods/c0b932d6157c-infectes-1.0.0.jar",
+   "sha1": "c0b932d6157c2f645ced80a1ce253c1658979af1",
    "size": 800917
   },
   {
@@ -1411,8 +1416,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/a8ea8809f72d-sacados-1.0.0.jar",
-   "sha1": "a8ea8809f72d95baa6c18e95eba0cf95d1e13538",
+   "url": "mods/9e7baed29332-sacados-1.0.0.jar",
+   "sha1": "9e7baed293322c7e0a587764137bedbe2104bb9b",
    "size": 314108
   },
   {
