@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-27 06:40",
+ "packVersion": "2026-12-27 17:26",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "27 décembre 2026",
-   "title": "Armes sorties, corps laissés pendant l'attaque",
-   "text": "Un garde qui a une arme dans son sac doit maintenant la prendre en main et tirer, au lieu de rester avec un livre ou une pomme. Pendant une attaque, personne ne sort plus de l'abri pour vider les corps : ils attendent la fin. Et quand tu meurs, la base doit cesser de te chercher dès qu'un habitant ou une caméra trouve ton corps, ou tout de suite si un garde te tenait menotté."
+   "title": "Moins de fausses alertes",
+   "text": "Une porte cassée depuis longtemps ne doit plus déclencher de combat quand tout est calme : la base la fait seulement réparer. Un garde que l'IA vient de placer reste à sa place au lieu d'être rappelé ailleurs. Une caméra cassée ne reçoit plus d'ordres. Et quand il manque des gardes, le journal dit qui est libre et ce que font les autres."
   },
   {
    "date": "27 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "23 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Écran de chargement (mod fait maison)."
+  },
+  {
+   "date": "27 décembre 2026",
+   "title": "Armes sorties, corps laissés pendant l'attaque",
+   "text": "Un garde qui a une arme dans son sac doit maintenant la prendre en main et tirer, au lieu de rester avec un livre ou une pomme. Pendant une attaque, personne ne sort plus de l'abri pour vider les corps : ils attendent la fin. Et quand tu meurs, la base doit cesser de te chercher dès qu'un habitant ou une caméra trouve ton corps, ou tout de suite si un garde te tenait menotté."
   },
   {
    "date": "27 décembre 2026",
@@ -917,8 +922,8 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/6d3cf4295482-aiguardian-1.0.0.jar",
-   "sha1": "6d3cf4295482ce2b0d2f31aa08d3e9840cab5c3b",
+   "url": "mods/77e2e9fffba1-aiguardian-1.0.0.jar",
+   "sha1": "77e2e9fffba1cee2ac5cfecc5239e8ba6f136949",
    "size": 42307105
   },
   {
@@ -1205,8 +1210,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/bca4ef1b6ecc-infectes-1.0.0.jar",
-   "sha1": "bca4ef1b6eccfe13bdcf23ba2f0f302462eeb99c",
+   "url": "mods/cccbf3e4c845-infectes-1.0.0.jar",
+   "sha1": "cccbf3e4c845cb2c066499c0debe9844df1e3e04",
    "size": 800917
   },
   {
@@ -1391,8 +1396,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/3e0540c72773-sacados-1.0.0.jar",
-   "sha1": "3e0540c72773ce6a101d21c718346dd14458449b",
+   "url": "mods/4b4bf9489d43-sacados-1.0.0.jar",
+   "sha1": "4b4bf9489d43e8c352dac1bd003e1a7f05462430",
    "size": 314108
   },
   {
