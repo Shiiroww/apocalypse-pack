@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-26 23:09",
+ "packVersion": "2026-12-27 02:26",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -16,9 +16,14 @@
  },
  "news": [
   {
-   "date": "26 décembre 2026",
-   "title": "Tuer sans être vu",
-   "text": "Si tu tues un habitant sans témoin ni caméra, la base ne doit plus le savoir tout de suite : au bout d'une minute et demie, elle dit qu'il ne répond plus et envoie voir. Un appareil saboté est remarqué aussitôt, mais ton nom n'est donné que si on t'a vu. Pendant une attaque, l'IA doit garder le même abri et ne plus y envoyer les gens quand tu es dedans. Les pseudos ne se voient plus à travers les murs."
+   "date": "27 décembre 2026",
+   "title": "Un seul plan pendant une attaque",
+   "text": "Quand un tueur entre, la base choisit un seul plan : tenir, se cacher, fuir ou reprendre la base. Tout le monde le suit, dans une seule pièce, et il ne change que si quelqu'un voit du nouveau. Personne ne doit plus être appelé en passant devant toi. Les civils ne s'arment plus tout seuls : l'IA peut en choisir un ou deux s'il ne reste aucun garde. L'alerte finit pour tout le monde en même temps, environ quatre minutes après qu'on t'a perdu de vue dans la base."
+  },
+  {
+   "date": "27 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
   {
    "date": "26 décembre 2026",
@@ -41,9 +46,9 @@
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Écran de chargement (mod fait maison)."
   },
   {
-   "date": "22 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Ajoutés : Accuratehitboxes, Alandlancoreme, Cruor, Farsighted mobs, Firstperson, Jei, Mezz config, Only Looking, Pushingdoors, Spark, Tacz firstperson compat, Tough As Nails, Entityculling, Écran de chargement (mod fait maison). Retirés : Bettermobvisualcombat, Butchery, Carryon, Create, Doomsday decoration, Doubledoors, Enhanced Visuals, Essential, Horror element mod, Legendarysurvivaloverhaul, Shoulder Surfing, Zct lights. Mis à jour : AI Guardian (mod fait maison), Creative Core, Infectés (mod fait maison), The Hordes."
+   "date": "26 décembre 2026",
+   "title": "Tuer sans être vu",
+   "text": "Si tu tues un habitant sans témoin ni caméra, la base ne doit plus le savoir tout de suite : au bout d'une minute et demie, elle dit qu'il ne répond plus et envoie voir. Un appareil saboté est remarqué aussitôt, mais ton nom n'est donné que si on t'a vu. Pendant une attaque, l'IA doit garder le même abri et ne plus y envoyer les gens quand tu es dedans. Les pseudos ne se voient plus à travers les murs."
   },
   {
    "date": "26 décembre 2026",
@@ -907,9 +912,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/644b2bc7c451-aiguardian-1.0.0.jar",
-   "sha1": "644b2bc7c451e07b3eae65057f73101d6c662d69",
-   "size": 42304941
+   "url": "mods/a3da82ed39f0-aiguardian-1.0.0.jar",
+   "sha1": "a3da82ed39f0134abe23944aed758a080982f792",
+   "size": 42305592
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1195,8 +1200,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/d7f73ab01fac-infectes-1.0.0.jar",
-   "sha1": "d7f73ab01fac3ad4bddf8a44ef68adb85b2ae5d2",
+   "url": "mods/8d0dde87c98e-infectes-1.0.0.jar",
+   "sha1": "8d0dde87c98ed88357ad6114e88a7b9b600e22a2",
    "size": 800917
   },
   {
@@ -1381,9 +1386,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/6803e54089e3-sacados-1.0.0.jar",
-   "sha1": "6803e54089e3cbbda418858a128513a970d8fcff",
-   "size": 314108
+   "url": "mods/c5df54915c3f-sacados-1.0.0.jar",
+   "sha1": "c5df54915c3f623546617f8c22b51a0f6c514110",
+   "size": 314107
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
