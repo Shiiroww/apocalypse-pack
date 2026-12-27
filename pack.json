@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-27 21:33",
+ "packVersion": "2026-12-27 21:59",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "27 décembre 2026",
-   "title": "Les blessés sont soignés à temps",
-   "text": "Un habitant qui saigne et se replie pour se soigner ne doit plus être rappelé à son poste : il y reste jusqu'à ce que le sang s'arrête, sauf si c'est toi qui l'appelles. S'il n'a pas de bandage, quelqu'un doit venir le panser avant qu'il tombe, même sans médecin : un garde ou un civil prend ce qu'il faut au coffre et y va. Avec un ennemi à côté du blessé, seul quelqu'un d'armé s'approche."
+   "title": "Un seul abri pendant une attaque",
+   "text": "Pendant une attaque, les habitants sans arme ne doivent plus courir d'une pièce à l'autre : chacun n'a qu'un seul abri. Si le tueur entre dans la pièce que tiennent les gardes, plus personne d'autre n'y est appelé."
   },
   {
    "date": "27 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "23 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Écran de chargement (mod fait maison)."
+  },
+  {
+   "date": "27 décembre 2026",
+   "title": "Les blessés sont soignés à temps",
+   "text": "Un habitant qui saigne et se replie pour se soigner ne doit plus être rappelé à son poste : il y reste jusqu'à ce que le sang s'arrête, sauf si c'est toi qui l'appelles. S'il n'a pas de bandage, quelqu'un doit venir le panser avant qu'il tombe, même sans médecin : un garde ou un civil prend ce qu'il faut au coffre et y va. Avec un ennemi à côté du blessé, seul quelqu'un d'armé s'approche."
   },
   {
    "date": "27 décembre 2026",
@@ -932,8 +937,8 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/29e20298d4e3-aiguardian-1.0.0.jar",
-   "sha1": "29e20298d4e38161500f6af03f9f1ce252cadbc0",
+   "url": "mods/aafdacda49b6-aiguardian-1.0.0.jar",
+   "sha1": "aafdacda49b6f3bbab1480e2b30292040520b60b",
    "size": 42312665
   },
   {
@@ -1220,8 +1225,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/f220e654c059-infectes-1.0.0.jar",
-   "sha1": "f220e654c059dea7e91d6ca60c7f3e86b0879160",
+   "url": "mods/bbdab076c24f-infectes-1.0.0.jar",
+   "sha1": "bbdab076c24fa8699d96e26c2c28cc8ceea77a11",
    "size": 800917
   },
   {
@@ -1406,8 +1411,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/208c2f197a18-sacados-1.0.0.jar",
-   "sha1": "208c2f197a1864527a0a5a4a9205e2635d4c4542",
+   "url": "mods/a8ea8809f72d-sacados-1.0.0.jar",
+   "sha1": "a8ea8809f72d95baa6c18e95eba0cf95d1e13538",
    "size": 314108
   },
   {
