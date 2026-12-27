@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-27 02:26",
+ "packVersion": "2026-12-27 06:40",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "27 décembre 2026",
-   "title": "Un seul plan pendant une attaque",
-   "text": "Quand un tueur entre, la base choisit un seul plan : tenir, se cacher, fuir ou reprendre la base. Tout le monde le suit, dans une seule pièce, et il ne change que si quelqu'un voit du nouveau. Personne ne doit plus être appelé en passant devant toi. Les civils ne s'arment plus tout seuls : l'IA peut en choisir un ou deux s'il ne reste aucun garde. L'alerte finit pour tout le monde en même temps, environ quatre minutes après qu'on t'a perdu de vue dans la base."
+   "title": "Armes sorties, corps laissés pendant l'attaque",
+   "text": "Un garde qui a une arme dans son sac doit maintenant la prendre en main et tirer, au lieu de rester avec un livre ou une pomme. Pendant une attaque, personne ne sort plus de l'abri pour vider les corps : ils attendent la fin. Et quand tu meurs, la base doit cesser de te chercher dès qu'un habitant ou une caméra trouve ton corps, ou tout de suite si un garde te tenait menotté."
   },
   {
    "date": "27 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "23 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Écran de chargement (mod fait maison)."
+  },
+  {
+   "date": "27 décembre 2026",
+   "title": "Un seul plan pendant une attaque",
+   "text": "Quand un tueur entre, la base choisit un seul plan : tenir, se cacher, fuir ou reprendre la base. Tout le monde le suit, dans une seule pièce, et il ne change que si quelqu'un voit du nouveau. Personne ne doit plus être appelé en passant devant toi. Les civils ne s'arment plus tout seuls : l'IA peut en choisir un ou deux s'il ne reste aucun garde. L'alerte finit pour tout le monde en même temps, environ quatre minutes après qu'on t'a perdu de vue dans la base."
   },
   {
    "date": "26 décembre 2026",
@@ -912,9 +917,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/a3da82ed39f0-aiguardian-1.0.0.jar",
-   "sha1": "a3da82ed39f0134abe23944aed758a080982f792",
-   "size": 42305592
+   "url": "mods/6d3cf4295482-aiguardian-1.0.0.jar",
+   "sha1": "6d3cf4295482ce2b0d2f31aa08d3e9840cab5c3b",
+   "size": 42307105
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1200,8 +1205,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/8d0dde87c98e-infectes-1.0.0.jar",
-   "sha1": "8d0dde87c98ed88357ad6114e88a7b9b600e22a2",
+   "url": "mods/bca4ef1b6ecc-infectes-1.0.0.jar",
+   "sha1": "bca4ef1b6eccfe13bdcf23ba2f0f302462eeb99c",
    "size": 800917
   },
   {
@@ -1386,9 +1391,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/c5df54915c3f-sacados-1.0.0.jar",
-   "sha1": "c5df54915c3f623546617f8c22b51a0f6c514110",
-   "size": 314107
+   "url": "mods/3e0540c72773-sacados-1.0.0.jar",
+   "sha1": "3e0540c72773ce6a101d21c718346dd14458449b",
+   "size": 314108
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
