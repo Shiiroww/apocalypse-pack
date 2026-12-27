@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-27 17:26",
+ "packVersion": "2026-12-27 19:06",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "27 décembre 2026",
-   "title": "Moins de fausses alertes",
-   "text": "Une porte cassée depuis longtemps ne doit plus déclencher de combat quand tout est calme : la base la fait seulement réparer. Un garde que l'IA vient de placer reste à sa place au lieu d'être rappelé ailleurs. Une caméra cassée ne reçoit plus d'ordres. Et quand il manque des gardes, le journal dit qui est libre et ce que font les autres."
+   "title": "Prison et coups de feu",
+   "text": "Le garde qui vient te relever et te menotter ne doit plus être rappelé ailleurs en chemin : il s'occupe de toi jusqu'au bout. La base doit maintenant trouver une cellule même loin sous le Bridge. Menotté, tu ne dois plus sautiller contre un mur, et le message dit si tu es en cellule ou gardé sur place. Si tu t'éloignes sans être vu, ta peine s'arrête, et une fois hors de la base tu es évadé. Un coup de feu ennemi entendu par un habitant met la base en alerte, avec la sirène s'il vient de l'intérieur."
   },
   {
    "date": "27 décembre 2026",
@@ -44,6 +44,11 @@
    "date": "23 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Écran de chargement (mod fait maison)."
+  },
+  {
+   "date": "27 décembre 2026",
+   "title": "Moins de fausses alertes",
+   "text": "Une porte cassée depuis longtemps ne doit plus déclencher de combat quand tout est calme : la base la fait seulement réparer. Un garde que l'IA vient de placer reste à sa place au lieu d'être rappelé ailleurs. Une caméra cassée ne reçoit plus d'ordres. Et quand il manque des gardes, le journal dit qui est libre et ce que font les autres."
   },
   {
    "date": "27 décembre 2026",
@@ -922,9 +927,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/77e2e9fffba1-aiguardian-1.0.0.jar",
-   "sha1": "77e2e9fffba1cee2ac5cfecc5239e8ba6f136949",
-   "size": 42307105
+   "url": "mods/4b974ad450ce-aiguardian-1.0.0.jar",
+   "sha1": "4b974ad450ce8bedf5ec0f96dd43abce1abcb645",
+   "size": 42308622
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1210,8 +1215,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/cccbf3e4c845-infectes-1.0.0.jar",
-   "sha1": "cccbf3e4c845cb2c066499c0debe9844df1e3e04",
+   "url": "mods/924773a4dfc2-infectes-1.0.0.jar",
+   "sha1": "924773a4dfc280d07829390366b843412e440335",
    "size": 800917
   },
   {
@@ -1396,8 +1401,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/4b4bf9489d43-sacados-1.0.0.jar",
-   "sha1": "4b4bf9489d43e8c352dac1bd003e1a7f05462430",
+   "url": "mods/7143718668f9-sacados-1.0.0.jar",
+   "sha1": "7143718668f9ae1c1ea3e8d07266ffe9a44454f3",
    "size": 314108
   },
   {
