@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-27 22:34",
+ "packVersion": "2026-12-28 02:10",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -16,9 +16,14 @@
  },
  "news": [
   {
-   "date": "27 décembre 2026",
-   "title": "L'IA ne poursuit plus les morts",
-   "text": "Si l'IA te voit tomber à terre puis ne te revoit plus, elle ne doit plus te croire vivant et armé pendant des minutes : une fois le temps de saigner passé, elle te note « sans doute mort » et arrête de te chercher. Si quelqu'un t'a relevé et qu'on t'aperçoit, la chasse reprend."
+   "date": "28 décembre 2026",
+   "title": "Ta base liée ne te chasse plus",
+   "text": "Quand tu lies une base à toi, elle doit arrêter aussitôt de te poursuivre : plus de plan contre toi, plus d'ordre à la radio de poser ton arme, le confinement tombe, même si tu as tué des habitants avant. S'il reste un autre ennemi, l'alerte continue contre lui. Et l'IA ne donne plus d'ordre à quelqu'un qui ne répond plus."
+  },
+  {
+   "date": "28 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
   {
    "date": "27 décembre 2026",
@@ -41,9 +46,9 @@
    "text": "Ajoutés : Better looting, Fragmentum, Loot journal, Mindful Darkness, Sac à dos (mod fait maison), Weight. Retirés : Player Revive. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison)."
   },
   {
-   "date": "23 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Écran de chargement (mod fait maison)."
+   "date": "27 décembre 2026",
+   "title": "L'IA ne poursuit plus les morts",
+   "text": "Si l'IA te voit tomber à terre puis ne te revoit plus, elle ne doit plus te croire vivant et armé pendant des minutes : une fois le temps de saigner passé, elle te note « sans doute mort » et arrête de te chercher. Si quelqu'un t'a relevé et qu'on t'aperçoit, la chasse reprend."
   },
   {
    "date": "27 décembre 2026",
@@ -942,9 +947,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/7914761cc5c7-aiguardian-1.0.0.jar",
-   "sha1": "7914761cc5c7076b727970a00c80df10ab238618",
-   "size": 42312665
+   "url": "mods/1ff06f9263e4-aiguardian-1.0.0.jar",
+   "sha1": "1ff06f9263e42a6dc8e28c360fac9ec3c9771b00",
+   "size": 42313240
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1230,8 +1235,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/c0b932d6157c-infectes-1.0.0.jar",
-   "sha1": "c0b932d6157c2f645ced80a1ce253c1658979af1",
+   "url": "mods/6669985fdd24-infectes-1.0.0.jar",
+   "sha1": "6669985fdd24896efc1b38c44319a1c57d363880",
    "size": 800917
   },
   {
@@ -1416,8 +1421,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/9e7baed29332-sacados-1.0.0.jar",
-   "sha1": "9e7baed293322c7e0a587764137bedbe2104bb9b",
+   "url": "mods/6d32d7b42582-sacados-1.0.0.jar",
+   "sha1": "6d32d7b42582ddb6673b08cac7d9ea9cd23efa28",
    "size": 314108
   },
   {
