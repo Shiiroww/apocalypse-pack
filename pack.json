@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-30 22:56",
+ "packVersion": "2026-12-30 23:56",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -957,9 +957,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/143aec6264fb-aiguardian-1.0.0.jar",
-   "sha1": "143aec6264fbf0b71fc4ba21159c452217becf0d",
-   "size": 42383551
+   "url": "mods/0c0c2668ae14-aiguardian-1.0.0.jar",
+   "sha1": "0c0c2668ae14cce031e6e2f2cb2a44f364ef83d6",
+   "size": 42383974
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
