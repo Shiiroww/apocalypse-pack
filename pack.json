@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-29 20:00",
+ "packVersion": "2026-12-30 20:54",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,13 @@
  "news": [
   {
    "date": "28 décembre 2026",
-   "title": "Ta base liée ne te chasse plus",
-   "text": "Quand tu lies une base à toi, elle doit arrêter aussitôt de te poursuivre : plus de plan contre toi, plus d'ordre à la radio de poser ton arme, le confinement tombe, même si tu as tué des habitants avant. S'il reste un autre ennemi, l'alerte continue contre lui. Et l'IA ne donne plus d'ordre à quelqu'un qui ne répond plus."
+   "title": "Une base bien plus dure à attaquer seul",
+   "text": "Dès qu'un homme armé est vu aux murs ou qu'un coup de feu s'entend, l'alarme doit sonner et tous les gardes partent ensemble, en tenaille. S'il y a trop peu de gardes, les adultes valides prennent une arme, même arrivés le jour même ; les autres se cachent et ne passent plus devant toi. Si tu tombes sans avoir tué personne, on te relève, on te menotte et on t'enferme. Si tu as tué quelqu'un, on te laisse mourir ou on t'achève."
+  },
+  {
+   "date": "30 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
   {
    "date": "29 décembre 2026",
@@ -41,9 +46,14 @@
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
   {
-   "date": "25 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Ajoutés : Item Physic Lite, Itemphysicguns. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+   "date": "28 décembre 2026",
+   "title": "Beaucoup de petits défauts corrigés",
+   "text": "Les récoltes se ramassent de près. Une ronde ne s'arrête plus pour toujours à cause d'un seul point sans chemin. Changer de monde n'efface plus les repères de l'autre. Pendant une attaque, plus personne ne range ses affaires, n'ouvre une enquête ou ne change de métier. Un prisonnier n'étouffe plus dans un mur."
+  },
+  {
+   "date": "28 décembre 2026",
+   "title": "Ta base liée ne te chasse plus",
+   "text": "Quand tu lies une base à toi, elle doit arrêter aussitôt de te poursuivre : plus de plan contre toi, plus d'ordre à la radio de poser ton arme, le confinement tombe, même si tu as tué des habitants avant. S'il reste un autre ennemi, l'alerte continue contre lui. Et l'IA ne donne plus d'ordre à quelqu'un qui ne répond plus."
   },
   {
    "date": "27 décembre 2026",
@@ -947,9 +957,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/7b50dd3bcaca-aiguardian-1.0.0.jar",
-   "sha1": "7b50dd3bcacae445cbdef02f4b3e2319ad831d69",
-   "size": 42367699
+   "url": "mods/b9651e5ec841-aiguardian-1.0.0.jar",
+   "sha1": "b9651e5ec8411d0e32b2a56da1f6d5994b090e40",
+   "size": 42376748
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1235,9 +1245,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/df7b4853c2d5-infectes-1.0.0.jar",
-   "sha1": "df7b4853c2d5b940e77237a56eca019db296fa0f",
-   "size": 803632
+   "url": "mods/62520e4c0ade-infectes-1.0.0.jar",
+   "sha1": "62520e4c0adeebcfe4ac3926dac3c04f80b81ba6",
+   "size": 803631
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1421,8 +1431,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/754e27f0eabe-sacados-1.0.0.jar",
-   "sha1": "754e27f0eabe4ae71eb8de13026d0457a701ffd8",
+   "url": "mods/8b2ea93a3384-sacados-1.0.0.jar",
+   "sha1": "8b2ea93a3384a9183c9f7120034429a6806cdfa6",
    "size": 314108
   },
   {
