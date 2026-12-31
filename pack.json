@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-30 23:56",
+ "packVersion": "2026-12-31 13:20",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -21,6 +21,11 @@
    "text": "Dès qu'un homme armé est vu aux murs ou qu'un coup de feu s'entend, l'alarme doit sonner et tous les gardes partent ensemble, en tenaille. S'il y a trop peu de gardes, les adultes valides prennent une arme, même arrivés le jour même ; les autres se cachent et ne passent plus devant toi. Si tu tombes sans avoir tué personne, on te relève, on te menotte et on t'enferme. Si tu as tué quelqu'un, on te laisse mourir ou on t'achève."
   },
   {
+   "date": "31 décembre 2026",
+   "title": "Mise à jour des mods",
+   "text": "Ajoutés : Fpm x compat."
+  },
+  {
    "date": "30 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
@@ -37,11 +42,6 @@
   },
   {
    "date": "27 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
-  },
-  {
-   "date": "26 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
@@ -1200,6 +1200,12 @@
    "url": "https://edge.forgecdn.net/files/8453/760/Flashier%20Flashlights%201.2.0.jar",
    "sha1": "d85e7e8f89e674eb029a1ba2f113a99a8430530b",
    "size": 3574595
+  },
+  {
+   "path": "mods/fpm_x_compat-1.2.1-forge-1.20.1+1.20.1.jar",
+   "url": "https://edge.forgecdn.net/files/8407/238/fpm_x_compat-1.2.1-forge-1.20.1%2B1.20.1.jar",
+   "sha1": "ca68f85339af5fce2e4d2901c4b735d8c15b4bd6",
+   "size": 250164
   },
   {
    "path": "mods/fragmentum-5.6.0+1.20.1-forge.jar",
