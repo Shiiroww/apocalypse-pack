@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-01 22:53",
+ "packVersion": "2027-01-01 23:04",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "1 janvier 2027",
-   "title": "Combat et courage : des notes qui comptent",
-   "text": "Chaque habitant a une note de combat et une note de courage sur 10. Un bon tireur vise mieux et réagit plus vite, à l'arme à feu comme à l'épée. À partir de 7 de courage, seul un événement très grave peut lui faire peur. Sous 5, mieux vaut ne pas le mettre de garde. L'IA voit les notes des habitants de sa base et des visiteurs à la porte, et choisit ses gardes avec. Au calme, un garde trop peureux peut être remplacé par quelqu'un de bien plus courageux."
+   "title": "Cartes d'accès : niveaux 1 à 5 et dessin libre",
+   "text": "Les cartes ont de nouveau un niveau, de 1 à 5, et c'est lui qui ouvre les portes. Passe une carte accroupi sur ton lecteur pour lui donner son niveau. Le dessin fait à l'imprimante ne sert plus qu'à faire beau : il ne change pas l'accès, et recopier un dessin ne donne pas la clé. Une carte déjà acceptée par un lecteur doit continuer à l'ouvrir."
   },
   {
    "date": "1 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "28 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "1 janvier 2027",
+   "title": "Combat et courage : des notes qui comptent",
+   "text": "Chaque habitant a une note de combat et une note de courage sur 10. Un bon tireur vise mieux et réagit plus vite, à l'arme à feu comme à l'épée. À partir de 7 de courage, seul un événement très grave peut lui faire peur. Sous 5, mieux vaut ne pas le mettre de garde. L'IA voit les notes des habitants de sa base et des visiteurs à la porte, et choisit ses gardes avec. Au calme, un garde trop peureux peut être remplacé par quelqu'un de bien plus courageux."
   },
   {
    "date": "1 janvier 2027",
@@ -972,9 +977,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/035ece935a28-aiguardian-1.0.0.jar",
-   "sha1": "035ece935a2876729ed7bac3db9aab97ca878786",
-   "size": 42430457
+   "url": "mods/0acd87f6f0e3-aiguardian-1.0.0.jar",
+   "sha1": "0acd87f6f0e3733dab4d998ba3a0d8e5a0195821",
+   "size": 42432710
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1266,8 +1271,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/af34b1285584-infectes-1.0.0.jar",
-   "sha1": "af34b128558419091661d985940b612676ff3768",
+   "url": "mods/ea26aabe1555-infectes-1.0.0.jar",
+   "sha1": "ea26aabe1555d47b5fa63fde85bb83d9282a5a24",
    "size": 803699
   },
   {
@@ -1452,9 +1457,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/95a18dabcd63-sacados-1.0.0.jar",
-   "sha1": "95a18dabcd63249e8568ec0566e5a86179a78184",
-   "size": 314108
+   "url": "mods/44aa5f7a048b-sacados-1.0.0.jar",
+   "sha1": "44aa5f7a048bbabf980bf12775862208efd3dabe",
+   "size": 314107
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
