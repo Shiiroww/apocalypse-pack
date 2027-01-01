@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-01 23:04",
+ "packVersion": "2027-01-01 23:17",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "1 janvier 2027",
-   "title": "Cartes d'accès : niveaux 1 à 5 et dessin libre",
-   "text": "Les cartes ont de nouveau un niveau, de 1 à 5, et c'est lui qui ouvre les portes. Passe une carte accroupi sur ton lecteur pour lui donner son niveau. Le dessin fait à l'imprimante ne sert plus qu'à faire beau : il ne change pas l'accès, et recopier un dessin ne donne pas la clé. Une carte déjà acceptée par un lecteur doit continuer à l'ouvrir."
+   "title": "Une vraie carte d'identité",
+   "text": "Papiers en main, clic droit dans le vide : ta carte doit s'ouvrir en grand, avec la photo de ton personnage, son nom, son âge, son métier, un numéro et un tampon. Clic droit sur un joueur : elle s'ouvre devant lui. Sur des papiers vierges, tu choisis le faux nom, l'âge et le métier, et tu vois la carte se remplir. Regarde bien celles qu'on te montre : une fausse a toujours un ou deux petits défauts."
   },
   {
    "date": "1 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "28 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "1 janvier 2027",
+   "title": "Cartes d'accès : niveaux 1 à 5 et dessin libre",
+   "text": "Les cartes ont de nouveau un niveau, de 1 à 5, et c'est lui qui ouvre les portes. Passe une carte accroupi sur ton lecteur pour lui donner son niveau. Le dessin fait à l'imprimante ne sert plus qu'à faire beau : il ne change pas l'accès, et recopier un dessin ne donne pas la clé. Une carte déjà acceptée par un lecteur doit continuer à l'ouvrir."
   },
   {
    "date": "1 janvier 2027",
@@ -977,9 +982,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/0acd87f6f0e3-aiguardian-1.0.0.jar",
-   "sha1": "0acd87f6f0e3733dab4d998ba3a0d8e5a0195821",
-   "size": 42432710
+   "url": "mods/9a01ad79d471-aiguardian-1.0.0.jar",
+   "sha1": "9a01ad79d471d699245f2df58746d2b82aa65bff",
+   "size": 42453041
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1271,8 +1276,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/ea26aabe1555-infectes-1.0.0.jar",
-   "sha1": "ea26aabe1555d47b5fa63fde85bb83d9282a5a24",
+   "url": "mods/923f9f4bc271-infectes-1.0.0.jar",
+   "sha1": "923f9f4bc2717c148df72201383d3e87d9d37b22",
    "size": 803699
   },
   {
@@ -1457,9 +1462,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/44aa5f7a048b-sacados-1.0.0.jar",
-   "sha1": "44aa5f7a048bbabf980bf12775862208efd3dabe",
-   "size": 314107
+   "url": "mods/627d51f2b32b-sacados-1.0.0.jar",
+   "sha1": "627d51f2b32bb0aced46712de4e80b84fd1b2fa1",
+   "size": 314108
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
