@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2026-12-31 23:10",
+ "packVersion": "2027-01-01 01:43",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -21,6 +21,11 @@
    "text": "Dès qu'un homme armé est vu aux murs ou qu'un coup de feu s'entend, l'alarme doit sonner et tous les gardes partent ensemble, en tenaille. S'il y a trop peu de gardes, les adultes valides prennent une arme, même arrivés le jour même ; les autres se cachent et ne passent plus devant toi. Si tu tombes sans avoir tué personne, on te relève, on te menotte et on t'enferme. Si tu as tué quelqu'un, on te laisse mourir ou on t'achève."
   },
   {
+   "date": "1 janvier 2027",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
    "date": "31 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Ajoutés : Fpm x compat. Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
@@ -37,11 +42,6 @@
   },
   {
    "date": "28 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
-  },
-  {
-   "date": "27 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
@@ -957,9 +957,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/c4de3cc7d7a3-aiguardian-1.0.0.jar",
-   "sha1": "c4de3cc7d7a34ed9a948fef594364a783cf53d1e",
-   "size": 42398911
+   "url": "mods/23f77a41ced0-aiguardian-1.0.0.jar",
+   "sha1": "23f77a41ced0b16fa2d6ba3cd6732a5158c17419",
+   "size": 42403349
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1251,9 +1251,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/258d9d40f057-infectes-1.0.0.jar",
-   "sha1": "258d9d40f057d76aed8ce75abf4e9ec91250c8f3",
-   "size": 803699
+   "url": "mods/93ccb9f0b468-infectes-1.0.0.jar",
+   "sha1": "93ccb9f0b468a08c2cdd9c179adae5e90ce94b5c",
+   "size": 803698
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1437,8 +1437,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/e38dd2ea8486-sacados-1.0.0.jar",
-   "sha1": "e38dd2ea84869432b145ce3f58eacc4147ae07c0",
+   "url": "mods/9f14c8198ac4-sacados-1.0.0.jar",
+   "sha1": "9f14c8198ac47325033d3f661fb4e5df8ccd1486",
    "size": 314108
   },
   {
