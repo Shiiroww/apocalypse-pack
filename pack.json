@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-01 17:03",
+ "packVersion": "2027-01-01 17:48",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "1 janvier 2027",
-   "title": "L'IA dit quand un ordre est impossible",
-   "text": "Un ordre impossible ne doit plus disparaître après un « Noté » : l'IA le refuse et dit pourquoi. Le poste que tu donnes à un garde doit tenir même après un redémarrage. La nuit, un blessé peut être relevé par un habitant si la cour est calme et qu'aucun garde ne peut le faire. Pendant une attaque, un habitant déjà à l'abri dans une pièce n'en sort plus. Un mordu n'est plus refusé d'une bonne pièce de quarantaine."
+   "title": "Les gardes tirent ensemble à la porte",
+   "text": "Quand des zombies forcent une porte, les gardes disponibles doivent se placer en face, viser, puis tirer ensemble. Un garde ne doit plus ignorer un zombie collé à lui, ni traverser la cour la nuit pour une porte. Face à une brute, ils gardent la porte en joue au lieu d'ouvrir. L'ingénieur ne dit plus qu'il manque du fer quand un coffre de la base en contient."
   },
   {
    "date": "1 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "28 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "1 janvier 2027",
+   "title": "L'IA dit quand un ordre est impossible",
+   "text": "Un ordre impossible ne doit plus disparaître après un « Noté » : l'IA le refuse et dit pourquoi. Le poste que tu donnes à un garde doit tenir même après un redémarrage. La nuit, un blessé peut être relevé par un habitant si la cour est calme et qu'aucun garde ne peut le faire. Pendant une attaque, un habitant déjà à l'abri dans une pièce n'en sort plus. Un mordu n'est plus refusé d'une bonne pièce de quarantaine."
   },
   {
    "date": "28 décembre 2026",
@@ -962,9 +967,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/5d38a4e05f3f-aiguardian-1.0.0.jar",
-   "sha1": "5d38a4e05f3f417e6019cbfa1690b53316fadac7",
-   "size": 42406658
+   "url": "mods/4286d3f6ebef-aiguardian-1.0.0.jar",
+   "sha1": "4286d3f6ebefbbb0f71a84580471ca1206557f9f",
+   "size": 42427363
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1256,9 +1261,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/2a07dd703b1f-infectes-1.0.0.jar",
-   "sha1": "2a07dd703b1fbda7394b4b84f2bb80300e7e0551",
-   "size": 803698
+   "url": "mods/b4bc474906bd-infectes-1.0.0.jar",
+   "sha1": "b4bc474906bdd358b701fd6d7d17c03496df7d2b",
+   "size": 803699
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1442,9 +1447,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/e2d1f6528179-sacados-1.0.0.jar",
-   "sha1": "e2d1f6528179bac68e625761f68e01e4411a98a5",
-   "size": 314107
+   "url": "mods/05ef43439257-sacados-1.0.0.jar",
+   "sha1": "05ef4343925756e05e2e40cf582f3ecd51b83750",
+   "size": 314108
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
