@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-01 01:43",
+ "packVersion": "2027-01-01 17:03",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -16,9 +16,9 @@
  },
  "news": [
   {
-   "date": "28 décembre 2026",
-   "title": "Une base bien plus dure à attaquer seul",
-   "text": "Dès qu'un homme armé est vu aux murs ou qu'un coup de feu s'entend, l'alarme doit sonner et tous les gardes partent ensemble, en tenaille. S'il y a trop peu de gardes, les adultes valides prennent une arme, même arrivés le jour même ; les autres se cachent et ne passent plus devant toi. Si tu tombes sans avoir tué personne, on te relève, on te menotte et on t'enferme. Si tu as tué quelqu'un, on te laisse mourir ou on t'achève."
+   "date": "1 janvier 2027",
+   "title": "L'IA dit quand un ordre est impossible",
+   "text": "Un ordre impossible ne doit plus disparaître après un « Noté » : l'IA le refuse et dit pourquoi. Le poste que tu donnes à un garde doit tenir même après un redémarrage. La nuit, un blessé peut être relevé par un habitant si la cour est calme et qu'aucun garde ne peut le faire. Pendant une attaque, un habitant déjà à l'abri dans une pièce n'en sort plus. Un mordu n'est plus refusé d'une bonne pièce de quarantaine."
   },
   {
    "date": "1 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "28 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "28 décembre 2026",
+   "title": "Une base bien plus dure à attaquer seul",
+   "text": "Dès qu'un homme armé est vu aux murs ou qu'un coup de feu s'entend, l'alarme doit sonner et tous les gardes partent ensemble, en tenaille. S'il y a trop peu de gardes, les adultes valides prennent une arme, même arrivés le jour même ; les autres se cachent et ne passent plus devant toi. Si tu tombes sans avoir tué personne, on te relève, on te menotte et on t'enferme. Si tu as tué quelqu'un, on te laisse mourir ou on t'achève."
   },
   {
    "date": "28 décembre 2026",
@@ -957,9 +962,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/23f77a41ced0-aiguardian-1.0.0.jar",
-   "sha1": "23f77a41ced0b16fa2d6ba3cd6732a5158c17419",
-   "size": 42403349
+   "url": "mods/5d38a4e05f3f-aiguardian-1.0.0.jar",
+   "sha1": "5d38a4e05f3f417e6019cbfa1690b53316fadac7",
+   "size": 42406658
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1251,8 +1256,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/93ccb9f0b468-infectes-1.0.0.jar",
-   "sha1": "93ccb9f0b468a08c2cdd9c179adae5e90ce94b5c",
+   "url": "mods/2a07dd703b1f-infectes-1.0.0.jar",
+   "sha1": "2a07dd703b1fbda7394b4b84f2bb80300e7e0551",
    "size": 803698
   },
   {
@@ -1437,9 +1442,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/9f14c8198ac4-sacados-1.0.0.jar",
-   "sha1": "9f14c8198ac47325033d3f661fb4e5df8ccd1486",
-   "size": 314108
+   "url": "mods/e2d1f6528179-sacados-1.0.0.jar",
+   "sha1": "e2d1f6528179bac68e625761f68e01e4411a98a5",
+   "size": 314107
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
