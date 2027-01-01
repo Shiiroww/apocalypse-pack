@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-01 17:48",
+ "packVersion": "2027-01-01 22:53",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "1 janvier 2027",
-   "title": "Les gardes tirent ensemble à la porte",
-   "text": "Quand des zombies forcent une porte, les gardes disponibles doivent se placer en face, viser, puis tirer ensemble. Un garde ne doit plus ignorer un zombie collé à lui, ni traverser la cour la nuit pour une porte. Face à une brute, ils gardent la porte en joue au lieu d'ouvrir. L'ingénieur ne dit plus qu'il manque du fer quand un coffre de la base en contient."
+   "title": "Combat et courage : des notes qui comptent",
+   "text": "Chaque habitant a une note de combat et une note de courage sur 10. Un bon tireur vise mieux et réagit plus vite, à l'arme à feu comme à l'épée. À partir de 7 de courage, seul un événement très grave peut lui faire peur. Sous 5, mieux vaut ne pas le mettre de garde. L'IA voit les notes des habitants de sa base et des visiteurs à la porte, et choisit ses gardes avec. Au calme, un garde trop peureux peut être remplacé par quelqu'un de bien plus courageux."
   },
   {
    "date": "1 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "28 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "1 janvier 2027",
+   "title": "Les gardes tirent ensemble à la porte",
+   "text": "Quand des zombies forcent une porte, les gardes disponibles doivent se placer en face, viser, puis tirer ensemble. Un garde ne doit plus ignorer un zombie collé à lui, ni traverser la cour la nuit pour une porte. Face à une brute, ils gardent la porte en joue au lieu d'ouvrir. L'ingénieur ne dit plus qu'il manque du fer quand un coffre de la base en contient."
   },
   {
    "date": "1 janvier 2027",
@@ -967,9 +972,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/4286d3f6ebef-aiguardian-1.0.0.jar",
-   "sha1": "4286d3f6ebefbbb0f71a84580471ca1206557f9f",
-   "size": 42427363
+   "url": "mods/035ece935a28-aiguardian-1.0.0.jar",
+   "sha1": "035ece935a2876729ed7bac3db9aab97ca878786",
+   "size": 42430457
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1261,8 +1266,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/b4bc474906bd-infectes-1.0.0.jar",
-   "sha1": "b4bc474906bdd358b701fd6d7d17c03496df7d2b",
+   "url": "mods/af34b1285584-infectes-1.0.0.jar",
+   "sha1": "af34b128558419091661d985940b612676ff3768",
    "size": 803699
   },
   {
@@ -1447,8 +1452,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/05ef43439257-sacados-1.0.0.jar",
-   "sha1": "05ef4343925756e05e2e40cf582f3ecd51b83750",
+   "url": "mods/95a18dabcd63-sacados-1.0.0.jar",
+   "sha1": "95a18dabcd63249e8568ec0566e5a86179a78184",
    "size": 314108
   },
   {
