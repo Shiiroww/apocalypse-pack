@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-02 16:43",
+ "packVersion": "2027-01-02 16:50",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -1022,9 +1022,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/bcd267d07e16-aiguardian-1.0.0.jar",
-   "sha1": "bcd267d07e1622ada30ab74f7ad06033bf0c020d",
-   "size": 42854072
+   "url": "mods/b690548e770f-aiguardian-1.0.0.jar",
+   "sha1": "b690548e770f10f0ad87fb731bce0412d54fa8ea",
+   "size": 42854595
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1316,8 +1316,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/f7cc23bcbc75-infectes-1.0.0.jar",
-   "sha1": "f7cc23bcbc755cade423494ce2cebf0f22bdc9de",
+   "url": "mods/6cba94a78720-infectes-1.0.0.jar",
+   "sha1": "6cba94a78720bf46f027d119b403ed6776dbe61f",
    "size": 803938
   },
   {
@@ -1502,8 +1502,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/1a123312576b-sacados-1.0.0.jar",
-   "sha1": "1a123312576ba9254d62d90fd33d9f30fc24a939",
+   "url": "mods/6e73713ae6c3-sacados-1.0.0.jar",
+   "sha1": "6e73713ae6c31cda1aed4df7fde9e98ad50ce92c",
    "size": 314108
   },
   {
