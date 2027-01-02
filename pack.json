@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-02 15:56",
+ "packVersion": "2027-01-02 16:43",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "2 janvier 2027",
-   "title": "Les caméras regardent aussi en haut et en bas",
-   "text": "En patrouille, une caméra tourne à gauche et à droite et monte et descend en même temps. Elle s'arrête à 45° vers le bas. Le mouvement ne doit plus avancer par à-coups, sur la caméra comme dans le moniteur. Au plafond, elle ne fait plus son demi-tour par l'arrière."
+   "title": "Les caméras font un petit bruit de moteur",
+   "text": "Quand une caméra tourne la tête, un petit moteur discret doit s'entendre, seulement à moins de 8 blocs. Caméra immobile, éteinte ou cassée : plus de bruit."
   },
   {
    "date": "2 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "29 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "2 janvier 2027",
+   "title": "Les caméras regardent aussi en haut et en bas",
+   "text": "En patrouille, une caméra tourne à gauche et à droite et monte et descend en même temps. Elle s'arrête à 45° vers le bas. Le mouvement ne doit plus avancer par à-coups, sur la caméra comme dans le moniteur. Au plafond, elle ne fait plus son demi-tour par l'arrière."
   },
   {
    "date": "2 janvier 2027",
@@ -1017,9 +1022,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/bac4d21cdb6e-aiguardian-1.0.0.jar",
-   "sha1": "bac4d21cdb6e097e7260f37d6cabb8a40ce54ee3",
-   "size": 42831160
+   "url": "mods/bcd267d07e16-aiguardian-1.0.0.jar",
+   "sha1": "bcd267d07e1622ada30ab74f7ad06033bf0c020d",
+   "size": 42854072
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1311,8 +1316,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/f16703d9936c-infectes-1.0.0.jar",
-   "sha1": "f16703d9936c1e076fd1bcd13246d5648fef1fc4",
+   "url": "mods/f7cc23bcbc75-infectes-1.0.0.jar",
+   "sha1": "f7cc23bcbc755cade423494ce2cebf0f22bdc9de",
    "size": 803938
   },
   {
@@ -1497,8 +1502,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/779234f8e002-sacados-1.0.0.jar",
-   "sha1": "779234f8e002a465057883f16960958b2cf2b67e",
+   "url": "mods/1a123312576b-sacados-1.0.0.jar",
+   "sha1": "1a123312576ba9254d62d90fd33d9f30fc24a939",
    "size": 314108
   },
   {
