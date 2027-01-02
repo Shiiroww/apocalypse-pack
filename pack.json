@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-02 14:04",
+ "packVersion": "2027-01-02 14:06",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "2 janvier 2027",
-   "title": "Une nouvelle caméra, usée par l'apocalypse",
-   "text": "La caméra murale et de plafond est refaite de zéro : une vraie caméra de surveillance rectangulaire, blanche, salie, écaillée, avec ses petites vis. Allumée, son voyant est vert. Quand elle voit quelqu'un, il doit passer au rouge et l'objectif avancer. La nuit, deux petites LED rouge sombre s'allument. Éteinte, elle baisse la tête. Cassée, elle pend de travers avec l'objectif fêlé. Les caméras sur poteau ne changent pas."
+   "title": "Plus personne ne traverse les murs",
+   "text": "Un habitant ou un villageois saisi par la Brute près d'un mur ne doit plus s'enfoncer dedans. Un habitant poussé dans un mur doit ressortir du côté d'où il vient, jamais de l'autre."
   },
   {
    "date": "2 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "29 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "2 janvier 2027",
+   "title": "Une nouvelle caméra, usée par l'apocalypse",
+   "text": "La caméra murale et de plafond est refaite de zéro : une vraie caméra de surveillance rectangulaire, blanche, salie, écaillée, avec ses petites vis. Allumée, son voyant est vert. Quand elle voit quelqu'un, il doit passer au rouge et l'objectif avancer. La nuit, deux petites LED rouge sombre s'allument. Éteinte, elle baisse la tête. Cassée, elle pend de travers avec l'objectif fêlé. Les caméras sur poteau ne changent pas."
   },
   {
    "date": "2 janvier 2027",
@@ -1007,9 +1012,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/f2cb7de3d925-aiguardian-1.0.0.jar",
-   "sha1": "f2cb7de3d925daa561672f37367c79dd4cb28bdf",
-   "size": 42791968
+   "url": "mods/16f92fadb728-aiguardian-1.0.0.jar",
+   "sha1": "16f92fadb728cf796d7b1f28b5f76e4d6cc5d9e0",
+   "size": 42792057
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1301,9 +1306,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/914a90d5d4bb-infectes-1.0.0.jar",
-   "sha1": "914a90d5d4bbe6fe57cae0e890779b7bb0053f72",
-   "size": 803698
+   "url": "mods/481673bc07d9-infectes-1.0.0.jar",
+   "sha1": "481673bc07d9f1c20c9d2712fd4fde7c224673be",
+   "size": 803938
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1487,8 +1492,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/0d30f6ae1d8a-sacados-1.0.0.jar",
-   "sha1": "0d30f6ae1d8a36251601f98d0e6940c1936dea8b",
+   "url": "mods/7781f3ad64f1-sacados-1.0.0.jar",
+   "sha1": "7781f3ad64f1c8b57adcc0996763ed41cca73170",
    "size": 314108
   },
   {
