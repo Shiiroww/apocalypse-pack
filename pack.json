@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-02 03:59",
+ "packVersion": "2027-01-02 04:33",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "2 janvier 2027",
-   "title": "Caméras : même look, plus de détails",
-   "text": "La caméra murale et de plafond garde sa forme et ses couleurs, avec plus de relief : capot, vis, ouïes d'aération, câble, vitre fêlée et vrai objectif derrière. La nuit, une couronne de petites LED rouges doit s'allumer autour de l'objectif. Quand la caméra voit quelqu'un, l'objectif doit avancer, puis reculer quand il n'y a plus personne. Cassée ou éteinte, plus rien ne brille ni ne bouge. Les caméras sur poteau ne changent pas."
+   "title": "AI Bridge : tes portes et tes meubles dessinés sur le plan",
+   "text": "Sur la page AI Bridge, chaque porte doit avoir sa vraie forme et sa vraie taille : simple, double, grand portail, rideau de garage. Ouverte en jeu, elle est dessinée ouverte. Les meubles ressemblent à ceux du jeu en version simple : râtelier, lits, casiers, tourelles, et le nouvel œil de l'IA. Une pièce que personne n'a encore vue reste grise."
   },
   {
    "date": "2 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "29 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "2 janvier 2027",
+   "title": "Caméras : même look, plus de détails",
+   "text": "La caméra murale et de plafond garde sa forme et ses couleurs, avec plus de relief : capot, vis, ouïes d'aération, câble, vitre fêlée et vrai objectif derrière. La nuit, une couronne de petites LED rouges doit s'allumer autour de l'objectif. Quand la caméra voit quelqu'un, l'objectif doit avancer, puis reculer quand il n'y a plus personne. Cassée ou éteinte, plus rien ne brille ni ne bouge. Les caméras sur poteau ne changent pas."
   },
   {
    "date": "2 janvier 2027",
@@ -992,9 +997,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/3aff7db79aee-aiguardian-1.0.0.jar",
-   "sha1": "3aff7db79aeed00198fe6b34254aa8b529415207",
-   "size": 42764691
+   "url": "mods/b9e1be76bc3c-aiguardian-1.0.0.jar",
+   "sha1": "b9e1be76bc3ca54ffccce0ee636b5020e7ba62bb",
+   "size": 42770982
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1286,8 +1291,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/8c8b3d269982-infectes-1.0.0.jar",
-   "sha1": "8c8b3d269982266a47b69f254d4da42a0b0f6f2a",
+   "url": "mods/2bb5cbf9be42-infectes-1.0.0.jar",
+   "sha1": "2bb5cbf9be420ad6487bed603931edf9da4bd7aa",
    "size": 803699
   },
   {
@@ -1472,8 +1477,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/45d52ec0ca1c-sacados-1.0.0.jar",
-   "sha1": "45d52ec0ca1c2cf2ab934bfd5747fe2b6721a29b",
+   "url": "mods/677675e1c237-sacados-1.0.0.jar",
+   "sha1": "677675e1c237174b450c4201a57e3a03517ed80a",
    "size": 314108
   },
   {
