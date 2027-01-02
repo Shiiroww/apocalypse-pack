@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-02 15:50",
+ "packVersion": "2027-01-02 15:56",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "2 janvier 2027",
-   "title": "Plus personne ne traverse les murs",
-   "text": "Un habitant ou un villageois saisi par la Brute près d'un mur ne doit plus s'enfoncer dedans. Un habitant poussé dans un mur doit ressortir du côté d'où il vient, jamais de l'autre."
+   "title": "Les caméras regardent aussi en haut et en bas",
+   "text": "En patrouille, une caméra tourne à gauche et à droite et monte et descend en même temps. Elle s'arrête à 45° vers le bas. Le mouvement ne doit plus avancer par à-coups, sur la caméra comme dans le moniteur. Au plafond, elle ne fait plus son demi-tour par l'arrière."
   },
   {
    "date": "2 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "29 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "2 janvier 2027",
+   "title": "Plus personne ne traverse les murs",
+   "text": "Un habitant ou un villageois saisi par la Brute près d'un mur ne doit plus s'enfoncer dedans. Un habitant poussé dans un mur doit ressortir du côté d'où il vient, jamais de l'autre."
   },
   {
    "date": "2 janvier 2027",
@@ -1012,9 +1017,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/dd372e761b3e-aiguardian-1.0.0.jar",
-   "sha1": "dd372e761b3e486b44813409cec9d08d79772445",
-   "size": 42829674
+   "url": "mods/bac4d21cdb6e-aiguardian-1.0.0.jar",
+   "sha1": "bac4d21cdb6e097e7260f37d6cabb8a40ce54ee3",
+   "size": 42831160
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1306,8 +1311,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/ab5351e15b73-infectes-1.0.0.jar",
-   "sha1": "ab5351e15b7322d4b272c4ae303af5163f38ac61",
+   "url": "mods/f16703d9936c-infectes-1.0.0.jar",
+   "sha1": "f16703d9936c1e076fd1bcd13246d5648fef1fc4",
    "size": 803938
   },
   {
@@ -1492,8 +1497,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/d28c3586c6ac-sacados-1.0.0.jar",
-   "sha1": "d28c3586c6acc13a256b5c4d4f385fa64a2e2012",
+   "url": "mods/779234f8e002-sacados-1.0.0.jar",
+   "sha1": "779234f8e002a465057883f16960958b2cf2b67e",
    "size": 314108
   },
   {
