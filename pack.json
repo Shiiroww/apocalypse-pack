@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-01 23:17",
+ "packVersion": "2027-01-02 02:16",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -16,9 +16,14 @@
  },
  "news": [
   {
-   "date": "1 janvier 2027",
-   "title": "Une vraie carte d'identité",
-   "text": "Papiers en main, clic droit dans le vide : ta carte doit s'ouvrir en grand, avec la photo de ton personnage, son nom, son âge, son métier, un numéro et un tampon. Clic droit sur un joueur : elle s'ouvre devant lui. Sur des papiers vierges, tu choisis le faux nom, l'âge et le métier, et tu vois la carte se remplir. Regarde bien celles qu'on te montre : une fausse a toujours un ou deux petits défauts."
+   "date": "2 janvier 2027",
+   "title": "La page AI Bridge suit la base en direct",
+   "text": "Sur la page AI Bridge, les habitants et les joueurs bougent sur le plan en même temps que dans le jeu, et les portes s'ouvrent et se ferment à l'écran presque tout de suite. Les murs et les pièces se mettent toujours à jour un peu plus lentement, en une vingtaine de secondes."
+  },
+  {
+   "date": "2 janvier 2027",
+   "title": "Mise à jour des mods",
+   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
   {
    "date": "1 janvier 2027",
@@ -41,9 +46,9 @@
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
   },
   {
-   "date": "28 décembre 2026",
-   "title": "Mise à jour des mods",
-   "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+   "date": "1 janvier 2027",
+   "title": "Une vraie carte d'identité",
+   "text": "Papiers en main, clic droit dans le vide : ta carte doit s'ouvrir en grand, avec la photo de ton personnage, son nom, son âge, son métier, un numéro et un tampon. Clic droit sur un joueur : elle s'ouvre devant lui. Sur des papiers vierges, tu choisis le faux nom, l'âge et le métier, et tu vois la carte se remplir. Regarde bien celles qu'on te montre : une fausse a toujours un ou deux petits défauts."
   },
   {
    "date": "1 janvier 2027",
@@ -982,9 +987,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/9a01ad79d471-aiguardian-1.0.0.jar",
-   "sha1": "9a01ad79d471d699245f2df58746d2b82aa65bff",
-   "size": 42453041
+   "url": "mods/6000ab031e12-aiguardian-1.0.0.jar",
+   "sha1": "6000ab031e12f52d8eb0abdf927fdea576c69d80",
+   "size": 42453968
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1276,9 +1281,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/923f9f4bc271-infectes-1.0.0.jar",
-   "sha1": "923f9f4bc2717c148df72201383d3e87d9d37b22",
-   "size": 803699
+   "url": "mods/adb5cb40d0ca-infectes-1.0.0.jar",
+   "sha1": "adb5cb40d0ca04dda3937e4adf7665ae08c78cf0",
+   "size": 803698
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1462,9 +1467,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/627d51f2b32b-sacados-1.0.0.jar",
-   "sha1": "627d51f2b32bb0aced46712de4e80b84fd1b2fa1",
-   "size": 314108
+   "url": "mods/f1fab553a138-sacados-1.0.0.jar",
+   "sha1": "f1fab553a1382fd7ff3389b6660470548ff2dead",
+   "size": 314107
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
