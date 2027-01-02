@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-02 04:33",
+ "packVersion": "2027-01-02 04:36",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "2 janvier 2027",
-   "title": "AI Bridge : tes portes et tes meubles dessinés sur le plan",
-   "text": "Sur la page AI Bridge, chaque porte doit avoir sa vraie forme et sa vraie taille : simple, double, grand portail, rideau de garage. Ouverte en jeu, elle est dessinée ouverte. Les meubles ressemblent à ceux du jeu en version simple : râtelier, lits, casiers, tourelles, et le nouvel œil de l'IA. Une pièce que personne n'a encore vue reste grise."
+   "title": "Une nouvelle caméra, usée par l'apocalypse",
+   "text": "La caméra murale et de plafond est refaite de zéro : une vraie caméra de surveillance rectangulaire, blanche, salie, écaillée, avec ses petites vis. Allumée, son voyant est vert. Quand elle voit quelqu'un, il doit passer au rouge et l'objectif avancer. La nuit, deux petites LED rouge sombre s'allument. Éteinte, elle baisse la tête. Cassée, elle pend de travers avec l'objectif fêlé. Les caméras sur poteau ne changent pas."
   },
   {
    "date": "2 janvier 2027",
@@ -44,6 +44,16 @@
    "date": "29 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "2 janvier 2027",
+   "title": "Une armoire à armes à la place du râtelier",
+   "text": "Le râtelier en bois devient une armoire en acier de deux blocs de haut. Clic droit : les deux portes s'ouvrent et quatre armes tiennent debout dedans, en vraie taille. Vise une arme, main vide, pour prendre celle-là ; une arme en main, clique à l'intérieur pour la ranger (touche O pour une arme à feu). Un clic sur une porte ou une place vide referme. Les habitants l'ouvrent aussi, et elle se referme derrière eux. Les râteliers déjà posés deviennent des armoires et doivent garder leurs armes. Recette : 8 lingots de fer autour d'un coffre."
+  },
+  {
+   "date": "2 janvier 2027",
+   "title": "AI Bridge : tes portes et tes meubles dessinés sur le plan",
+   "text": "Sur la page AI Bridge, chaque porte doit avoir sa vraie forme et sa vraie taille : simple, double, grand portail, rideau de garage. Ouverte en jeu, elle est dessinée ouverte. Les meubles ressemblent à ceux du jeu en version simple : râtelier, lits, casiers, tourelles, et le nouvel œil de l'IA. Une pièce que personne n'a encore vue reste grise."
   },
   {
    "date": "2 janvier 2027",
@@ -997,9 +1007,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/b9e1be76bc3c-aiguardian-1.0.0.jar",
-   "sha1": "b9e1be76bc3ca54ffccce0ee636b5020e7ba62bb",
-   "size": 42770982
+   "url": "mods/992f6e5bad05-aiguardian-1.0.0.jar",
+   "sha1": "992f6e5bad05faba39fbb29170a8122f66ac2f54",
+   "size": 42826709
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1291,8 +1301,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/2bb5cbf9be42-infectes-1.0.0.jar",
-   "sha1": "2bb5cbf9be420ad6487bed603931edf9da4bd7aa",
+   "url": "mods/64f198eb74e7-infectes-1.0.0.jar",
+   "sha1": "64f198eb74e79e24434261c177521adfc0cfbfe6",
    "size": 803699
   },
   {
@@ -1477,8 +1487,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/677675e1c237-sacados-1.0.0.jar",
-   "sha1": "677675e1c237174b450c4201a57e3a03517ed80a",
+   "url": "mods/1599a14ba348-sacados-1.0.0.jar",
+   "sha1": "1599a14ba34801356e36f1c34407eed256178239",
    "size": 314108
   },
   {
