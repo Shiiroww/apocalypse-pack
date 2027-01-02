@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-02 02:16",
+ "packVersion": "2027-01-02 03:19",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -17,8 +17,8 @@
  "news": [
   {
    "date": "2 janvier 2027",
-   "title": "La page AI Bridge suit la base en direct",
-   "text": "Sur la page AI Bridge, les habitants et les joueurs bougent sur le plan en même temps que dans le jeu, et les portes s'ouvrent et se ferment à l'écran presque tout de suite. Les murs et les pièces se mettent toujours à jour un peu plus lentement, en une vingtaine de secondes."
+   "title": "Caméras : même look, plus de détails",
+   "text": "La caméra murale et de plafond garde sa forme et ses couleurs, avec plus de relief : capot, vis, ouïes d'aération, câble, vitre fêlée et vrai objectif derrière. La nuit, une couronne de petites LED rouges doit s'allumer autour de l'objectif. Quand la caméra voit quelqu'un, l'objectif doit avancer, puis reculer quand il n'y a plus personne. Cassée ou éteinte, plus rien ne brille ni ne bouge. Les caméras sur poteau ne changent pas."
   },
   {
    "date": "2 janvier 2027",
@@ -44,6 +44,11 @@
    "date": "29 décembre 2026",
    "title": "Mise à jour des mods",
    "text": "Mis à jour : AI Guardian (mod fait maison), Infectés (mod fait maison), Sac à dos (mod fait maison)."
+  },
+  {
+   "date": "2 janvier 2027",
+   "title": "La page AI Bridge suit la base en direct",
+   "text": "Sur la page AI Bridge, les habitants et les joueurs bougent sur le plan en même temps que dans le jeu, et les portes s'ouvrent et se ferment à l'écran presque tout de suite. Les murs et les pièces se mettent toujours à jour un peu plus lentement, en une vingtaine de secondes."
   },
   {
    "date": "1 janvier 2027",
@@ -987,9 +992,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/6000ab031e12-aiguardian-1.0.0.jar",
-   "sha1": "6000ab031e12f52d8eb0abdf927fdea576c69d80",
-   "size": 42453968
+   "url": "mods/eb2eb9e72b55-aiguardian-1.0.0.jar",
+   "sha1": "eb2eb9e72b55d19436a3f1d60fd8deb86f3ef3cf",
+   "size": 42533212
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1281,8 +1286,8 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/adb5cb40d0ca-infectes-1.0.0.jar",
-   "sha1": "adb5cb40d0ca04dda3937e4adf7665ae08c78cf0",
+   "url": "mods/44a3afa18b3c-infectes-1.0.0.jar",
+   "sha1": "44a3afa18b3c649146389cefd83c045acf614be6",
    "size": 803698
   },
   {
@@ -1467,9 +1472,9 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/f1fab553a138-sacados-1.0.0.jar",
-   "sha1": "f1fab553a1382fd7ff3389b6660470548ff2dead",
-   "size": 314107
+   "url": "mods/6b2231c79027-sacados-1.0.0.jar",
+   "sha1": "6b2231c79027e47c43ef8bd4654d98169a102f6b",
+   "size": 314108
   },
   {
    "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
