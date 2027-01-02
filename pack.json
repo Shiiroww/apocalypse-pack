@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Last Night",
- "packVersion": "2027-01-02 14:32",
+ "packVersion": "2027-01-02 15:38",
  "launcherVersion": 12,
  "launcherUrl": "LastNight.exe",
  "launcherNotes": "Nouveaux sons pour l'intro, le bouton Jouer et tous les boutons. Le volume démarre à 20 %, il se règle dans les Réglages.",
@@ -1012,9 +1012,9 @@
   },
   {
    "path": "mods/aiguardian-1.0.0.jar",
-   "url": "mods/e649e8343563-aiguardian-1.0.0.jar",
-   "sha1": "e649e834356380124f73afacd42c7b5abec3e25c",
-   "size": 42793548
+   "url": "mods/6f5f732c4f68-aiguardian-1.0.0.jar",
+   "sha1": "6f5f732c4f689007b78345cbca71947d42fe330b",
+   "size": 42796813
   },
   {
    "path": "mods/alandlancoreme-1.1-1.20.1.jar",
@@ -1306,9 +1306,9 @@
   },
   {
    "path": "mods/infectes-1.0.0.jar",
-   "url": "mods/3e520dd99d3e-infectes-1.0.0.jar",
-   "sha1": "3e520dd99d3e9c7e27b2d8903f90b997b6950877",
-   "size": 803937
+   "url": "mods/7776eb390dfd-infectes-1.0.0.jar",
+   "sha1": "7776eb390dfdfc11b180758904a70dde96485195",
+   "size": 803938
   },
   {
    "path": "mods/itemphysicguns-1.0.3-7686b43.jar",
@@ -1492,8 +1492,8 @@
   },
   {
    "path": "mods/sacados-1.0.0.jar",
-   "url": "mods/ab34e6ea4a37-sacados-1.0.0.jar",
-   "sha1": "ab34e6ea4a3746f08abfb69b3790492a2026d7eb",
+   "url": "mods/f761280c9ce2-sacados-1.0.0.jar",
+   "sha1": "f761280c9ce2e3dbb123a2f6a105ae680a4acbf8",
    "size": 314108
   },
   {
